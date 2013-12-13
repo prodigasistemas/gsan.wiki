@@ -1,7 +1,7 @@
   **Módulos Gsan**  
 
 
-* Módulo  Atendimento ao Público*
+* Módulo  Atendimento ao Público*-
   O Módulo de Atendimento ao Público realiza o registro, acompanhamento e controle das solicitações e   
   reclamações, tanto do público externo quanto do interno (diversas unidades da empresa). A tramitação 
   eletrônica funciona de modo similar aos encaminhamentos manuais e permite acompanhar o andamento de cada 
