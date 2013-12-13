@@ -21,7 +21,8 @@ Exemplos de imóveis informativos
 Trata-se da leitura do arquivo de retorno do IS. São consideradas as seguintes situações:
 * Registro indica imóvel faturado e há impressão pelo próprio IS.<BR>
   Conta altera status de PF para NORMAL.
-* Ocorre anormalidade, indicando imóvel não faturado. Consequentemente não há impressão.<BR>
+* Imóveis retidos <BR>
+  Ocorre anormalidade, indicando imóvel não faturado. Consequentemente não há impressão.<BR>
   Conta continua com status NORMAL.
 * Imóvel com endereço alternativo, que foi faturado, mas não houve impressão.<BR>
   Conta altera status de PF para NORMAL.
