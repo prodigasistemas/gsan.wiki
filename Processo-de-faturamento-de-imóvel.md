@@ -5,14 +5,14 @@
 4. Processo de faturamento do grupo
 
 ### 1. Geração de rotas
-Nesta etapa, efetua-se a consulta de imóveis para geração do arquivo de rotas. Este arquivo será lido pelo IS (Impressão Simultânea).
+Nesta etapa, efetua-se a consulta de imóveis para geração do arquivo de rotas e as contas pré-faturadas dos imóveis que serão faturados durante o processo. Este arquivo será lido pelo IS (Impressão Simultânea).
 
-Serão incluídos no arquivo imóveis com as seguintes situações:
+Serão incluídos no arquivo, imóveis com as seguintes situações:
 * Ligados
 * Não ligados, mas que possuem débitos
 * [Informativos](https://github.com/prodigasistemas/gsan/wiki/Glossário#imóveis-informativos)
 
-Apenas para imóveis ligados ou que possuam débitos, é criada uma conta na situação PF (Pré-Faturada).
+****Apenas para imóveis ligados ou que possuam débitos, é criada uma conta na situação PF (Pré-Faturada).
 
 ### 2. Leitura de rotas
 Durante a leitura são consideradas as seguintes situações:
