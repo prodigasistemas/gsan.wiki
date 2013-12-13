@@ -1,4 +1,4 @@
-## Módulos do GSAN
+## Lista de Módulos
 
 * Módulo de Segurança
 * Módulo de Cadastro
