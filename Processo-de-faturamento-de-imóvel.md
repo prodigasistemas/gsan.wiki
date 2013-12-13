@@ -4,7 +4,7 @@
 3. Processamento do arquivo de retorno
 4. Processo de faturamento do grupo
 
-### Geração de rotas
+### 1. Geração de rotas
 Nesta etapa, efetua-se a leitura de imóveis para o IS (Impressão Simultânea).
 
 Para cada imóvel, é criada uma conta na situação PF (**Pré-Faturada**).
@@ -17,8 +17,8 @@ Exemplos de imóveis informativos
 * Em situação especial de faturamento: Quando, por algum motivo, um grupo de imóveis está impedido de receber água. Neste caso existe um período com datas inicial e final estabelecidas, e ao fim deste período, os imóveis voltam a ser passíveis de geração de contas com o status de pré-faturada.
 * suprimidos
 
-### Leitura de rotas
-Trata-se da leitura do arquivo de retorno do IS. São consideradas as seguintes situações:
+### 2. Leitura de rotas
+Durante a leitura são consideradas as seguintes situações:
 * Processamento normal<BR>
   Registro indica imóvel faturado e há impressão pelo próprio IS.<BR>
   Conta altera status de PF para NORMAL.
@@ -28,4 +28,11 @@ Trata-se da leitura do arquivo de retorno do IS. São consideradas as seguintes 
 * Com endereço alternativo<BR>
   Aquele que foi faturado, mas não houve impressão.<BR>
   Conta altera status de PF para NORMAL.
+
+### 3. Processamento do arquivo de retorno do IS
+Para todos os imóveis registra informações da leitura, sincronizando os status armazenados no arquivo com os da base de dados:
+* para contas no status PF, não precisa fazer alteração;
+* altera apenas as contas que foram para status NORMAL. 
+
+
 
