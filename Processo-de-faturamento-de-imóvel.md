@@ -15,6 +15,7 @@ No arquivo de rotas, também são incluídos **imóveis informativos**, aqueles 
 Exemplos de imóveis informativos
 * Cortados
 * Em situação especial de faturamento: Quando, por algum motivo, um grupo de imóveis está impedido de receber água. Neste caso existe um período com datas inicial e final estabelecidas, e ao fim deste período, os imóveis voltam a ser passíveis de geração de contas com o status de pré-faturada.
+* suprimidos
 
 
 
