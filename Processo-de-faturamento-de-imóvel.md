@@ -17,7 +17,12 @@ Exemplos de imóveis informativos
 * Em situação especial de faturamento: Quando, por algum motivo, um grupo de imóveis está impedido de receber água. Neste caso existe um período com datas inicial e final estabelecidas, e ao fim deste período, os imóveis voltam a ser passíveis de geração de contas com o status de pré-faturada.
 * suprimidos
 
-
-
-
 ### Leitura de rotas
+Trata-se da leitura do arquivo de retorno do IS. São consideradas as seguintes situações:
+* Registro indica imóvel faturado e há impressão pelo próprio IS.<BR>
+  Conta altera status de PF para NORMAL.
+* Ocorre anormalidade, indicando imóvel não faturado. Consequentemente não há impressão.<BR>
+  Conta continua com status NORMAL.
+* Imóvel com endereço alternativo, que foi faturado, mas não houve impressão.<BR>
+  Conta altera status de PF para NORMAL.
+
