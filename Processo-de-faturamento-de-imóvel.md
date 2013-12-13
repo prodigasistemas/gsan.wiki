@@ -14,12 +14,6 @@ Serão incluídos no arquivo imóveis com as seguintes situações:
 
 Apenas para imóveis ligados ou que possuam débitos, é criada uma conta na situação PF (Pré-Faturada).
 
-***
-Exemplos de imóveis informativos
-* Cortados
-* Em situação especial de faturamento: Quando, por algum motivo, um grupo de imóveis está impedido de receber água. Neste caso existe um período com datas inicial e final estabelecidas, e ao fim deste período, os imóveis voltam a ser passíveis de geração de contas com o status de pré-faturada.
-* suprimidos
-
 ### 2. Leitura de rotas
 Durante a leitura são consideradas as seguintes situações:
 * Processamento normal<BR>
