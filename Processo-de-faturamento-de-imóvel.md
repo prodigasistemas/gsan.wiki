@@ -19,11 +19,13 @@ Exemplos de imóveis informativos
 
 ### Leitura de rotas
 Trata-se da leitura do arquivo de retorno do IS. São consideradas as seguintes situações:
-* Registro indica imóvel faturado e há impressão pelo próprio IS.<BR>
+* Processamento normal<BR>
+  Registro indica imóvel faturado e há impressão pelo próprio IS.<BR>
   Conta altera status de PF para NORMAL.
 * Imóveis retidos <BR>
-  Ocorre anormalidade, indicando imóvel não faturado. Consequentemente não há impressão.<BR>
-  Conta continua com status NORMAL.
-* Imóvel com endereço alternativo, que foi faturado, mas não houve impressão.<BR>
+  Onde ocorre anormalidade, ou seja, o imóvel não foi faturado. E consequentemente não há impressão.<BR>
+  Conta continua com status PF.
+* Com endereço alternativo<BR>
+  Aquele que foi faturado, mas não houve impressão.<BR>
   Conta altera status de PF para NORMAL.
 
