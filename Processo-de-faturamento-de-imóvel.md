@@ -32,7 +32,12 @@ Durante a leitura são consideradas as seguintes situações:
 ### 3. Processamento do arquivo de retorno do IS
 Para todos os imóveis registra informações da leitura, sincronizando os status armazenados no arquivo com os da base de dados:
 * para contas no status PF, não precisa fazer alteração;
-* altera apenas as contas que foram para status NORMAL. 
+* altera apenas as contas que foram para status NORMAL.
+
+### 4. Faturamento de grupo
+Concilia as contas pré-faturadas com as informações do arquivo de leitura de campo. Após isso, fatura as contas e altera o status de PF para NORMAL.
+Consulta todas as contas não impressas (incluindo aquelas com endereço alternativo), e gera um arquivo para impressão.
+
 
 
 
