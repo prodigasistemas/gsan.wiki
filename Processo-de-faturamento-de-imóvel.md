@@ -12,7 +12,7 @@ Serão incluídos no arquivo, imóveis com as seguintes situações:
 * Não ligados, mas que possuem débitos
 * [Informativos](https://github.com/prodigasistemas/gsan/wiki/Glossário#imóveis-informativos)
 
-** Apenas para imóveis ligados ou que possuam débitos, é criada uma conta na situação PF (Pré-Faturada). **
+**Apenas para imóveis ligados ou que possuam débitos, é criada uma conta na situação PF (Pré-Faturada).**
 
 ### 2. Leitura de rotas
 Durante a leitura são consideradas as seguintes situações:
