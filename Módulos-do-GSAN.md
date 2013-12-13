@@ -53,7 +53,7 @@
 * Módulo  Operacional-
   Este módulo foi criado com objetivo de atender as necessidades de indicadores operacionais da Empresa, 
   para tanto, foram desenvolvidas funcionalidades Quantitativas de Produtos  Químicos , Energia Elétrica, 
-  Volume de Água, Horas Trabalhadas ,Tratamentos de Esgoto,Unidades Operacionais,Análises Laboratoríais , 
+  Volume de Água, Horas Trabalhadas,Tratamentos de Esgoto,Unidades Operacionais,Análises Laboratoríais , 
   Indicadores , etc....
 
 
