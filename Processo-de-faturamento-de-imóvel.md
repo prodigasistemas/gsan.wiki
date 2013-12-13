@@ -5,5 +5,6 @@
 4. Processo de faturamento do grupo
 
 ### Geração de rotas
-Nesta etapa, efetua-se a leitura de imóveis para o IS (Impressão Simultânea)
+Nesta etapa, efetua-se a leitura de imóveis para o IS (Impressão Simultânea).
+
 Para cada imóvel, é criada uma conta na situação PF (Pré-Faturada)
