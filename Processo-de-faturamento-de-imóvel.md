@@ -12,9 +12,7 @@ Serão incluídos no arquivo imóveis com as seguintes situações:
 * Não ligados, mas que possuem débitos
 * [Informativos](https://github.com/prodigasistemas/gsan/wiki/Glossário#imóveis-informativos)
 
-Para imóveis ligados ou que possuam débitos, é criada uma conta na situação PF (Pré-Faturada).
-
-Os imóveis informativos, aqueles onde não serão criados registros de contas PF e, portanto, não podem ser cobrados.
+Apenas para imóveis ligados ou que possuam débitos, é criada uma conta na situação PF (Pré-Faturada).
 
 ***
 Exemplos de imóveis informativos
