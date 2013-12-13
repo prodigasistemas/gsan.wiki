@@ -10,7 +10,7 @@ Nesta etapa, efetua-se a consulta de imóveis para geração do arquivo de rotas
 Serão incluídos no arquivo imóveis com as seguintes situações:
 * Ligados
 * Não ligados, mas que possuem débitos
-* [Imóveis informativos](https://github.com/prodigasistemas/gsan/wiki/Glossário#imóveis-informativos)
+* [Informativos](https://github.com/prodigasistemas/gsan/wiki/Glossário#imóveis-informativos)
 
 Para imóveis ligados ou que possuam débitos, é criada uma conta na situação PF (Pré-Faturada).
 
