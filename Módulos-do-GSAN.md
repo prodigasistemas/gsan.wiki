@@ -58,35 +58,39 @@
 
 **ESCOPO DOS MÓDULOS**
 
-Atendimento ao Público:  Gsan > Atendimento ao Público
+**Atendimento ao Público**:  Gsan > Atendimento ao Público
 - Consultar Imóvel 
 - Emitir Segunda Via de Conta sem Taxa 
 - Gerar Certidão Negativa por Cliente
 - Gerar Certidão Negativa de Imóvel
 
-Registro de Atendimento: - Inserir Registro de Atendimento
-                         - Manter Registro de Atendimento      
-                         - Tramitar Registro de Atendimento
-                         - Manter Tipo de Solicitações com Especificações
-                         - Comandar Encerramento de Registro de Atendimento
+Registro de Atendimento:
+- Inserir Registro de Atendimento
+- Manter Registro de Atendimento      
+- Tramitar Registro de Atendimento
+- Manter Tipo de Solicitações com Especificações
+- Comandar Encerramento de Registro de Atendimento
                                            
-Ligação de Esgoto:       - Inserir Situação de Ligação de Esgoto
-                         - Filtrar Situação de Ligação de Esgoto
-                         - Exibir Atualizar Situação de Ligação de Esgoto
-                         - Efetuar Ligação de Esgoto
-                         - Atualizar Ligação de esgoto
-                         - Atualizar Volume Mínimo da Ligação de Esgoto
+Ligação de Esgoto:
+- Inserir Situação de Ligação de Esgoto
+- Filtrar Situação de Ligação de Esgoto
+- Exibir Atualizar Situação de Ligação de Esgoto
+- Efetuar Ligação de Esgoto
+- Atualizar Ligação de esgoto
+- Atualizar Volume Mínimo da Ligação de Esgoto
 
-Hidrômetro:              - Efetuar Instalação de Hidrômetro
-                         - Efetuar Substituição de Hidrômetro
-                         - Efetuar Remanejamento de Hidrômetro
-                         - Efetuar Retirada de  Hidrômetro
+Hidrômetro:
+- Efetuar Instalação de Hidrômetro
+- Efetuar Substituição de Hidrômetro
+- Efetuar Remanejamento de Hidrômetro
+- Efetuar Retirada de  Hidrômetro
 
-Ligação de Água:          Efetuar Ligação de Água
-                          Atualizar Ligação de Água
-                          Efetuar Ligação de Água com Instalação de Hidrômetro
-                          Efetuar Ligação de Água com/sem Instalação de Hidrômetro Sem RA       
-                          Efetuar Corte de Ligação de Água
+Ligação de Água:  
+- Efetuar Ligação de Água
+- Atualizar Ligação de Água
+- Efetuar Ligação de Água com Instalação de Hidrômetro
+- Efetuar Ligação de Água com/sem Instalação de Hidrômetro Sem RA       
+- Efetuar Corte de Ligação de Água
                           Efetuar Religação de Água
                           Efetuar Restabelecimento Ligação  Água
                           Efetuar Restabelecimento Ligação Água Instalação de               
