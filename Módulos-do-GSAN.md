@@ -117,147 +117,167 @@ Categoria/Subcategoria:
 - Categoria: Manter Categoria
 - Subcategoria: Manter Subcategoria
 
-Cliente:                  Inserir Ramo de Atividade 
-                          Inserir Cliente
-                          Manter Ramo de Atividade 
-                          Manter Cliente
+Cliente: 
+- Inserir Ramo de Atividade 
+- Inserir Cliente
+- Manter Ramo de Atividade 
+- Manter Cliente
 
 Endereço: 
- Logradouro:              Manter Logradouro
+- Logradouro: Manter Logradouro
 
-Bairro:                   Inserir Bairro
-                          Manter Bairro
+Bairro: 
+- Inserir Bairro
+- Manter Bairro
 
-CEP:                      Inserir CEP
+CEP:
+- Inserir CEP
 
-Geográfico:               Manter Município
+Geográfico: 
+- Manter Município
 
 Imóvel:                  
- Situação do Imóvel:      Consultar situação do Imóvel
+- Situação do Imóvel: Consultar situação do Imóvel
 
-Tabelas  auxiliares:      Manter motivo de Corte
-                          Manter Imóvel 
-                          Consultar Relação Cliente e  Imóvel
-                          Alterar Inscrição do Imóvel 
-                          Informar Situação de Cobrança do Imóvel
+Tabelas  auxiliares: 
+- Manter motivo de Corte
+- Manter Imóvel 
+- Consultar Relação Cliente e  Imóvel
+- Alterar Inscrição do Imóvel 
+- Informar Situação de Cobrança do Imóvel
                
-Localização:               
- Unidade de Negocio:      Manter Unidade de Negócio
- Gerencia Regional:       Manter Gerencia Regional
- Localidade:              Manter Localidade
- Setor Comercial:         Manter Setor Comercial
- Quadra:                  Manter Quadra
- Sistema Parâmetro:       Consultar Sistema Alteração Histórico
- Tarifa Social:           Dados da Tarifa Social
-                          Manter Dados Tarifa Social
+Localização:  
+- Unidade de Negocio: Manter Unidade de Negócio
+- Gerencia Regional:  Manter Gerencia Regional
+- Localidade:         Manter Localidade
+- Setor Comercial:    Manter Setor Comercial
+- Quadra:             Manter Quadra
+- Sistema Parâmetro:  Consultar Sistema Alteração Histórico
+- Tarifa Social:      Dados da Tarifa Social // Manter Dados Tarifa Social
 
 
-Micromedição: Gsan > Micromedição
-Informar Leitura por Rota
-Informar Rotas do Leiturísta
-Atualizar Leitura e Anormalidades
-Alterar Leiturísta do Arquivo Texto  Leitura
-Consultar Arquivo Texto Roteiro Empresa
+**Micromedição**: Gsan > Micromedição
+- Informar Leitura por Rota
+- Informar Rotas do Leiturísta
+- Atualizar Leitura e Anormalidades
+- Alterar Leiturísta do Arquivo Texto  Leitura
+- Consultar Arquivo Texto Roteiro Empresa
+
+Hidrômetro : 
+- Inserir Hidrômetro
+- Manter Hidrômetro
+- Movimentar Hidrômetro
+- Consultar Movimentação de Hidrômetro
+- Consultar Histórico de Instalação do Hidrômetro 
+- Inserir Anormalidade de  Consumo 
+- Manter Anormalidade de Consumo 
+- Inserir Diâmetro do Hidrômetro
+- Manter Diâmetro do Hidrômetro
+- Inserir Capacidade de Hidrômetro 
+- Manter Capacidade de Hidrômetro
+- Gerar Contas
 
 
-Hidrômetro :              Inserir Hidrômetro
-                          Manter Hidrômetro
-                          Movimentar Hidrômetro
-                          Consultar Movimentação de Hidrômetro
-                          Consultar Histórico de Instalação do Hidrômetro 
-                          Inserir Anormalidade de  Consumo 
-                          Manter Anormalidade de Consumo 
-                          Inserir Diâmetro do Hidrômetro
-                          Manter Diâmetro do Hidrômetro
-                          Inserir Capacidade de Hidrômetro 
-                          Manter Capacidade de Hidrômetro
-                          Gerar Contas
-
-
-Leitura:                  Inserir Leiturísta
-                          Manter Leiturista 
-                          Informar Leitura de Fiscalização
-                          Manter Anormalidade Leitura
-                          Inserir Roteiro Empresa  
+Leitura: 
+- Inserir Leiturísta
+- Manter Leiturista 
+- Informar Leitura de Fiscalização
+- Manter Anormalidade Leitura
+- Inserir Roteiro Empresa  
          
-Medição Individualizada:  Consultar Imóveis com Medição    
-                            Individualizada                                             
-                          Consultar Histórico de Medição Individualizada 
+Medição Individualizada: 
+- Consultar Imóveis com Medição Individualizada   
+- Consultar Histórico de Medição Individualizada 
                                              
-                                            
+**Faturamento**:  Gsan > Faturamento
+- Informar Situação Especial de Faturamento
+- Consultar Histórico de Faturamento
+- Consultar Posição do Faturamento
 
-Faturamento:  Gsan > Faturamento
-Informar Situação Especial de Faturamento
-Consultar Histórico de Faturamento
-Consultar Posição do Faturamento
+Leituras e consumos: 
+- Registrar Leituras e Anormalidades
+- Analisar Exceções de Leituras e Consumos
+- Substituir Consumos Anteriores
 
-Leituras e consumos:      Registrar Leituras e Anormalidades
-                          Analisar Exceções de Leituras e Consumos
-                          Substituir Consumos Anteriores
-
-Débito:                   Inserir tipo de Débito 
-                          Manter tipo de Débito
+Débito:   
+- Inserir tipo de Débito 
+- Manter tipo de Débito
                         
-Debito a Cobrar:          Inserir Débito a Cobrar 
-                          Cancelar Débito a Cobrar
+Debito a Cobrar:
+- Inserir Débito a Cobrar 
+- Cancelar Débito a Cobrar
 
-Credito a Realizar:       Inserir Crédito a Realizar 
-                          Cancelar Crédito a Realizar
+Credito a Realizar: 
+- Inserir Crédito a Realizar 
+- Cancelar Crédito a Realizar
 
-Guia de Pagamento:        Inserir Guia de Pagamento
+Guia de Pagamento:
+- Inserir Guia de Pagamento
 
-Conta :                   Emitir Contas Impressora Térmica
+Conta :
+- Emitir Contas Impressora Térmica
 
-Mensagem de Conta :       Inserir Mensagem de Conta 
-                          Manter Mensagem de Conta 
-                          Inserir Conta
-                          Manter Conta
-                          Desfazer Cancelamento ou Retificação
-                          Informar Vencimento Alternativo 
-                          Simular Cálculo da Conta
+Mensagem de Conta :
+- Inserir Mensagem de Conta 
+- Manter Mensagem de Conta 
+- Inserir Conta
+- Manter Conta
+- Desfazer Cancelamento ou Retificação
+- Informar Vencimento Alternativo 
+- Simular Cálculo da Conta
 
-Cobrança :  Gsan > Cobrança
-Informar Índices de Acréscimo de Impontualidade
-Consultar Débitos
-Extrato de Débitos
-Simulador de Débitos
-Consultar Transferências
-Consultar Documentos de Cobrança
-Transferências de Débitos/Créditos
+**Cobrança** :  Gsan > Cobrança
+- Informar Índices de Acréscimo de Impontualidade
+- Consultar Débitos
+- Extrato de Débitos
+- Simulador de Débitos
+- Consultar Transferências
+- Consultar Documentos de Cobrança
+- Transferências de Débitos/Créditos
 
-Cartão Credito/Débito:    Registrar Movimento Cartão de Crédito 
-                          Confirmar Parcelamento Cartão de Crédito                
+Cartão Credito/Débito:  
+- Registrar Movimento Cartão de Crédito 
+- Confirmar Parcelamento Cartão de Crédito                
                           
-Resolução de Diretoria:   Inserir Resolução 
-                          Manter Resolução
+Resolução de Diretoria:
+- Inserir Resolução 
+- Manter Resolução
 
-Ação de Cobrança:         Inserir Ação de Cobrança
-                          Manter Ação de Cobrança
+Ação de Cobrança:
+- Inserir Ação de Cobrança
+- Manter Ação de Cobrança
 
-Comando de Atividade de Ação de Cobrança: Consultar Comando de Atividade de Ação de Cobrança 
-                                          Inserir Comando de Atividade de Ação de Cobrança              
+Comando de Atividade de Ação de Cobrança: 
+- Consultar Comando de Atividade de Ação de Cobrança 
+- Inserir Comando de Atividade de Ação de Cobrança              
                                                                                                            
-Parcelamento :            Efetuar Parcelamento de Débitos 
-                          Consultar Parcelamento de Débitos  
-Perfil do Parcelamento:   Inserir Perfil de Parcelamento 
-                          Manter Perfil de Parcelamento
+Parcelamento :  
+- Efetuar Parcelamento de Débitos 
+- Consultar Parcelamento de Débitos  
+
+Perfil do Parcelamento: 
+- Inserir Perfil de Parcelamento 
+- Manter Perfil de Parcelamento
                                                                                                            
-Negativação :             Pesquisar Comando de Negativação 
-                          Gerar Relatório Acompanhamento de Clientes Negativados
+Negativação : 
+- Pesquisar Comando de Negativação 
+- Gerar Relatório Acompanhamento de Clientes Negativados
 
-Arrecadação : Gsan > Arrecadação
-Emitir 2ª Via Declaração Anual de Quitação de Débitos
-Manter Situação de Pagamento
-Manter Forma de Arrecadação 
-Manter Débito Automático 
-Consultar Dados Diários de Arrecadação.
+**Arrecadação **: Gsan > Arrecadação
+- Emitir 2ª Via Declaração Anual de Quitação de Débitos
+- Manter Situação de Pagamento
+- Manter Forma de Arrecadação 
+- Manter Débito Automático 
+- Consultar Dados Diários de Arrecadação.
 
-Banco:                    Manter Banco 
-                          Manter Conta Bancaria
+Banco: 
+- Manter Banco 
+- Manter Conta Bancaria
 
-Pagamento:                Inserir
-                          Manter 
-                          Consultar Pagamento
+Pagamento:   
+- Inserir
+- Manter 
+- Consultar Pagamento
 
 Devolução:
  Guia Devolução:          Inserir Guia de Devolução 
