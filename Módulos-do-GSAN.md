@@ -263,7 +263,7 @@ Negativação :
 - Pesquisar Comando de Negativação 
 - Gerar Relatório Acompanhamento de Clientes Negativados
 
-**Arrecadação **: Gsan > Arrecadação
+**Arrecadação** : Gsan > Arrecadação
 - Emitir 2ª Via Declaração Anual de Quitação de Débitos
 - Manter Situação de Pagamento
 - Manter Forma de Arrecadação 
