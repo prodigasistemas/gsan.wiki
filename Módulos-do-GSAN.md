@@ -280,7 +280,8 @@ Pagamento:
 - Consultar Pagamento
 
 Devolução:
- Guia Devolução:          Inserir Guia de Devolução 
+- Guia Devolução: 
+  - Inserir Guia de Devolução 
                           Inserir  Devoluções 
                           Manter Devoluções
                           Consultar Devoluções
