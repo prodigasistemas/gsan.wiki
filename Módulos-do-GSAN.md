@@ -153,7 +153,8 @@ Localização:
 - Setor Comercial:    Manter Setor Comercial
 - Quadra:             Manter Quadra
 - Sistema Parâmetro:  Consultar Sistema Alteração Histórico
-- Tarifa Social:      Dados da Tarifa Social // Manter Dados Tarifa Social
+- Tarifa Social:    - Dados da Tarifa Social 
+                    - Manter Dados Tarifa Social
 
 
 **Micromedição**: Gsan > Micromedição
@@ -282,9 +283,9 @@ Pagamento:
 Devolução:
 - Guia Devolução: 
   - Inserir Guia de Devolução 
-                          Inserir  Devoluções 
-                          Manter Devoluções
-                          Consultar Devoluções
+  - Inserir  Devoluções 
+  - Manter Devoluções
+  - Consultar Devoluções
 
 Arrecadador:              Manter Contrato de Arrecadador 
                           Inserir Arrecadador 
