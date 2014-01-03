@@ -59,10 +59,10 @@
 **ESCOPO DOS MÓDULOS**
 
 Atendimento ao Público:  Gsan > Atendimento ao Público
-> Consultar Imóvel 
-> Emitir Segunda Via de Conta sem Taxa 
-> Gerar Certidão Negativa por Cliente
-> Gerar Certidão Negativa de Imóvel
+-Consultar Imóvel 
+ Emitir Segunda Via de Conta sem Taxa 
+ Gerar Certidão Negativa por Cliente
+ Gerar Certidão Negativa de Imóvel
 
 Registro de Atendimento:  Inserir Registro de Atendimento
                           Manter Registro de Atendimento      
