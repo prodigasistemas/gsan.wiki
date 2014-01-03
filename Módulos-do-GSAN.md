@@ -111,10 +111,8 @@ Fiscalização:
 - Inserir Retorno da OS Referida
 - Manter Retorno da OS Referida.
 
-Cadastro:  Gsan > Cadastro
-
-Projeto:                  Inserir Projeto 
-                          Manter Projeto
+**Cadastro**:  Gsan > Cadastro
+- Projeto:  Inserir Projeto //   Manter Projeto
 
 Categoria/Subcategoria: 
  Categoria:               Manter Categoria
