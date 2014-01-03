@@ -3,7 +3,7 @@
 
 * **Módulo  Atendimento ao Público**-
   O Módulo de Atendimento ao Público realiza o registro, acompanhamento e controle das solicitações e    
-  reclamações, tanto do Público externo quanto do interno(diversas unidades da empresa).A tramitação 
+  reclamações,tanto do Público externo quanto do interno(diversas unidades da empresa).A tramitação 
   eletrônica funciona de modo similar aos encaminhamentos manuais e permite acompanhar o andamento de cada 
   solicitação até a sua conclusão. O sistema também permite a programação e acompanhamento da execução dos 
   serviços, bem como o registro dos materiais utilizados.
