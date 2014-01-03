@@ -287,170 +287,190 @@ Devolução:
   - Manter Devoluções
   - Consultar Devoluções
 
-Arrecadador:              Manter Contrato de Arrecadador 
-                          Inserir Arrecadador 
-                          Manter Arrecadador
+Arrecadador:  
+- Manter Contrato de Arrecadador 
+- Inserir Arrecadador 
+- Manter Arrecadador
 
-Movimento dos Arrecadadores: Registrar Movimento dos Arrecadadores
-                             Efetuar Análise do Movimento dos Arrecadadores
+Movimento dos Arrecadadores: 
+- Registrar Movimento dos Arrecadadores
+- Efetuar Análise do Movimento dos Arrecadadores
 
-Aviso Bancário:           Inserir Aviso Bancário 
-                          Manter Aviso Bancário
-                          Inserir Agência Bancária
-                          Manter Agência Bancária
-                          Efetuar Análise Aviso Bancário
-                          Selecionar Pagamentos/Devoluções entre Aviso Bancário
+Aviso Bancário:
+- Inserir Aviso Bancário 
+- Manter Aviso Bancário
+- Inserir Agência Bancária
+- Manter Agência Bancária
+- Efetuar Análise Aviso Bancário
+- Selecionar Pagamentos/Devoluções entre Aviso Bancário
 
-Relatórios :  Gsan > Relatórios
+**Relatórios** :  Gsan > Relatórios
 
-Cadastro :                Relatório de Clientes 
-                          Relatório das Economias dos Imóveis
-                          R0728- Relatórios de Imóveis Ativos e Não Medidos 
-                          Relatório de Imóveis por Endereço
-                          Relatório de Imóveis por Situação da Ligação de Água
-                          Relatório Cadastro Consumidores Inscrição 
-                          Relatório dos Imóveis na Tarifa Social
-                          Gerar Relatório Clientes Especiais
-                          R0729 – Relatório de Imóveis por Tipo de Consumo 
-                          Emitir Boletim de Cadastro
+Cadastro :  
+- Relatório de Clientes 
+- Relatório das Economias dos Imóveis
+- R0728- Relatórios de Imóveis Ativos e Não Medidos 
+- Relatório de Imóveis por Endereço
+- Relatório de Imóveis por Situação da Ligação de Água
+- Relatório Cadastro Consumidores Inscrição 
+- Relatório dos Imóveis na Tarifa Social
+- Gerar Relatório Clientes Especiais
+- R0729 – Relatório de Imóveis por Tipo de Consumo 
+- Emitir Boletim de Cadastro
 
-Atendimento ao Público:   R0497- Relatório Resumo de Solicitações de RA por Unidade                
-                          R0499 – Relatório de Gestão  de Solicitações de RA por Chefia
-                          R0732- Relatório Acompanhamento OS de Hidrômetro      
-                          R0492-Relatório Acompanhamento Execução OS 
-                          Gerar Relatório Boletim de Ordens de Serviços Concluídas                         
-                          Relatório de RA por Unidade por Usuário
+Atendimento ao Público:  
+- R0497- Relatório Resumo de Solicitações de RA por Unidade                
+- R0499 – Relatório de Gestão  de Solicitações de RA por Chefia
+- R0732- Relatório Acompanhamento OS de Hidrômetro      
+- R0492-Relatório Acompanhamento Execução OS 
+- Gerar Relatório Boletim de Ordens de Serviços Concluídas                         
+- Relatório de RA por Unidade por Usuário
 
-Faturamento:              Relatório Histograma de Água por Ligação 
-                          Gerar Fatura Cliente Responsável  
-                          R0938 – Faturas Agrupadas 
-                          Relatório de Contas Retidas 
-                          R0554- Gerar Arquivo Texto do Faturamento 
-                          R0638 – Relatório de Anormalidades Informadas por Imóvel
-                          Relatório de Contas Emitidas
-                          Relatório de Imóveis com os Últimos Consumos de Água  
-                          R0604 – Relatório Histograma de Água por Economia 
-                          Relatório Histograma de Esgoto por Economia 
-                          Relatório Histograma de Esgoto por Ligação 
-                          Resumo do Faturamento
-                          Relatório Analítico do  Faturamento 
-                          R0727- Relatório de Imóveis por Consumo Médio  
-                          R0342- Resumo das Situações Especiais de Faturamento
-                          Relatório  Contas em Revisão
-                          Relatório Volumes Faturados  
-                          Relatório de Acompanhamento do Faturamento 
-                          Resumo da Analise do Faturamento 
-                          R0764- Relatório Contas Canceladas ou Retificadas 
-                          R0939- Relatório de Leituras e Anormalidades Informadas
+Faturamento:  
+- Relatório Histograma de Água por Ligação 
+- Gerar Fatura Cliente Responsável  
+- R0938 – Faturas Agrupadas 
+- Relatório de Contas Retidas 
+- R0554- Gerar Arquivo Texto do Faturamento 
+- R0638 – Relatório de Anormalidades Informadas por Imóvel
+- Relatório de Contas Emitidas
+- Relatório de Imóveis com os Últimos Consumos de Água  
+- R0604 – Relatório Histograma de Água por Economia 
+- Relatório Histograma de Esgoto por Economia 
+- Relatório Histograma de Esgoto por Ligação 
+- Resumo do Faturamento
+- Relatório Analítico do  Faturamento 
+- R0727- Relatório de Imóveis por Consumo Médio  
+- R0342- Resumo das Situações Especiais de Faturamento
+- Relatório  Contas em Revisão
+- Relatório Volumes Faturados  
+- Relatório de Acompanhamento do Faturamento 
+- Resumo da Analise do Faturamento 
+- R0764- Relatório Contas Canceladas ou Retificadas 
+- R0939- Relatório de Leituras e Anormalidades Informadas
 
-Arrecadação:              R0826 - Relatório Aviso Bancário por Conta Corrente
-                          R0827-   Relatório de Analise dos Avisos Bancários
-                          R0826- Relatório de Analise da Arrecadação 
-                          R0345- Resumos Arrecadação 
-                          R0955- Acompanhar Movimento  Arrecadadores
-                          R0350- Comparativo do Faturamento, Arrecadação,Pendência                         
-                          R0744- Comparativo do Faturamento, Arrecadação e Expurgo 
-                          Gerar Relação de Acomp. dos Movimentos Arrecadadores por  NSA               
+Arrecadação:   
+- R0826 - Relatório Aviso Bancário por Conta Corrente
+- R0827-   Relatório de Analise dos Avisos Bancários
+- R0826- Relatório de Analise da Arrecadação 
+- R0345- Resumos Arrecadação 
+- R0955- Acompanhar Movimento  Arrecadadores
+- R0350- Comparativo do Faturamento, Arrecadação,Pendência                         
+- R0744- Comparativo do Faturamento, Arrecadação e Expurgo 
+- Gerar Relação de Acomp. dos Movimentos Arrecadadores por  NSA               
                                                    
-Micromedição:             R0882- Relatório de Dados para Leitura
-                          Relatório de Leituras Realizadas
-                          R0821- Relatório Dados para Leitura do Arquivo
+Micromedição:    
+- R0882- Relatório de Dados para Leitura
+- Relatório de Leituras Realizadas
+- R0821- Relatório Dados para Leitura do Arquivo
 
-
-Cobrança:                 R0868-Relatório Pagamentos Contas Cobrança Empresa
-                          R0891-Relatório de Imóveis com Acordo 
-                          R0594-Relação de Parcelamento 
-                          Gerar Aviso de Débito 
-                          Gerar Ordem de Corte
-                          R0610-Relação de Débitos
-                          R0726-Relatório de Imóveis com Faturas em Aberto 
-                          R0748-Relação dos Índices de Acréscimos de Impontualidades
-                          R0622- Gerar Curva ABC de Débitos 
-                          Relatório de Imóveis com Faturas Recentes em Dia
-                          R0347- Resumo das Situações Especiais de Cobrança 
-                          Relatório Ordem de Fiscalização  
-                          R0990- Relatório Documentos a Receber
-                          R0906- Relatório da Supressões , Religações e  Reestabelecimento              
+Cobrança: 
+- R0868-Relatório Pagamentos Contas Cobrança Empresa
+- R0891-Relatório de Imóveis com Acordo 
+- R0594-Relação de Parcelamento 
+- Gerar Aviso de Débito 
+- Gerar Ordem de Corte
+- R0610-Relação de Débitos
+- R0726-Relatório de Imóveis com Faturas em Aberto 
+- R0748-Relação dos Índices de Acréscimos de Impontualidades
+- R0622- Gerar Curva ABC de Débitos 
+- Relatório de Imóveis com Faturas Recentes em Dia
+- R0347- Resumo das Situações Especiais de Cobrança 
+- Relatório Ordem de Fiscalização  
+- R0990- Relatório Documentos a Receber
+- R0906- Relatório da Supressões , Religações e  Reestabelecimento              
                                                     
-Gerencial:                R0752- Relatório Quadro Metas Exercício
-                          R0733- Quadro de Metas Acumulado
-                          Relatório Orçamento e SINP
+Gerencial:   
+- R0752- Relatório Quadro Metas Exercício
+- R0733- Quadro de Metas Acumulado
+- Relatório Orçamento e SINP
 
-Financeiro:               R0824- Relatório dos Parâmetros Contábeis
-                          R0717- Relatório do Saldo de Contas a Receber Contábil  
-                          R0718- Relatório da Evolução de Contas a Receber Contábil 
-                          R0487- Relatório Resumo de Devedores Duvidosos
-                          R0726- Relatório de Contas Baixadas Contabilmente 
-                          R0165- Relatório de Imóveis
+Financeiro:  
+- R0824- Relatório dos Parâmetros Contábeis
+- R0717- Relatório do Saldo de Contas a Receber Contábil  
+- R0718- Relatório da Evolução de Contas a Receber Contábil 
+- R0487- Relatório Resumo de Devedores Duvidosos
+- R0726- Relatório de Contas Baixadas Contabilmente 
+- R0165- Relatório de Imóveis
 
 
+**Gerêncial** : Gsan > Gerêncial
 
-Gerêncial: Gsan > Gerêncial
+Atendimento ao Público: 
+- Resumo Registro Atendimento Vários Anos
 
-Atendimento ao Público:   Resumo Registro Atendimento Vários Anos
+Cadastro:
+- Resumo Ligações Economias Vários Anos
+- Resumo Indicador Ligação Economia Vários Anos
+- Quadro de Acompanhamento da Comercialização Vários Anos
 
-Cadastro:                 Resumo Ligações Economias Vários Anos
-                          Resumo Indicador Ligação Economia Vários Anos
-                          Quadro de Acompanhamento da Comercialização Vários Anos
+Micromedição: 
+- Resumo Leitura Anormalidade Vários Anos
+- Resumo  Indicador Desempenho Micromedição Vários Anos
+- Resumo  Hidrômetro Instalado / Substituído /Retirado Vários Anos    
+- Resumo dos Hidrômetros Não Instalados Vários  Anos
+- Quadro de Acompanhamento  da Micromedição Vários Anos
+- Resumo  Coleta Esgoto Vários Anos
+- Resumo Consumo Água Vários Anos
+- Indicadores de Desempenho da Micromedição Por Ano
 
-Micromedição:             Resumo Leitura Anormalidade Vários Anos
-                          Resumo  Indicador Desempenho Micromedição Vários Anos
-                          Resumo  Hidrômetro Instalado / Substituído /Retirado Vários Anos    
-                          Resumo dos Hidrômetros Não Instalados Vários  Anos
-                          Quadro de Acompanhamento  da Micromedição Vários Anos
-                          Resumo  Coleta Esgoto Vários Anos
-                          Resumo Consumo Água Vários Anos
-                          Indicadores de Desempenho da Micromedição Por Ano
+Faturamento:  
+- Resumo Faturamento Vários Anos
+- Resumo do Faturamento Gerencial Vários Anos
+- Resumo de Indicadores Desempenho do Faturamento Vários  Anos  
+- Quadro de Acompanhamento do Faturamento Vários Anos
 
-Faturamento:              Resumo Faturamento Vários Anos
-                          Resumo do Faturamento Gerencial Vários Anos
-                          Resumo de Indicadores Desempenho do Faturamento Vários  Anos  
-                          Quadro de Acompanhamento do Faturamento Vários Anos
+Cobrança: 
+- Resumo Parcelamento Vários Anos
+- Resumo Pendência sem Quadra Vários Anos
+- Resumo Pendência Vários Anos
 
-Cobrança:                 Resumo Parcelamento Vários Anos
-                          Resumo Pendência sem Quadra Vários Anos
-                          Resumo Pendência Vários Anos
+Arrecadação:    
+- Resumo de Arrecadação Vários Anos
 
-Arrecadação:              Resumo de Arrecadação Vários Anos
-
-Informações do SINP :     Gerar arquivo Texto para Orçamento e SINP 
+Informações do SINP :
+- Gerar arquivo Texto para Orçamento e SINP 
  
 
-Segurança:  Gsan > Segurança
+**Segurança** :  Gsan > Segurança
 
-Transação:                Consultar Operação Efetuada
+Transação:  
+- Consultar Operação Efetuada
 
-Acesso :                  Usuário
+Acesso :  
+- Usuário
 
-Batch:                    Inserir Processo
-                          Filtrar Processo
-                          Exibir Status Relatório
+Batch:  
+- Inserir Processo
+- Filtrar Processo
+- Exibir Status Relatório
 
-Operacional :             Operacional
-                          Inserir Bacia 
-                          Manter Bacia 
-                          Inserir Distrito Operacional 
-                          Manter Distrito Operacional  
-                          Inserir Divisão Esgoto
-                          Manter Divisão Esgoto  
-                          Inserir Fonte de Captação
-                          Manter Fonte de Captação 
-                          Inserir Produção de Água 
-                          Manter Produção de Água 
-                          Inserir Setor de abastecimento  
-                          Manter Setor de abastecimento  
-                          Inserir Sistema de Esgoto
-                          Manter Sistema de Esgoto
-                          Inserir Sistema de abastecimento
-                          Manter Sistema de abastecimento 
-                          Atualizar Sistema de Abastecimento
-                          Inserir Tipo de Tratamento de Sistema de Esgoto
-                          Manter Tipo de Tratamento de Sistema de Esgoto
-                          Inserir Zona de Abastecimento
-                          Manter Zona de Abastecimento
-                          Inserir Zona de Pressão
-                          Manter Zona de Pressão
-                          Exibir Log       
+Operacional :   
+- Operacional
+- Inserir Bacia 
+- Manter Bacia 
+- Inserir Distrito Operacional 
+- Manter Distrito Operacional  
+- Inserir Divisão Esgoto
+- Manter Divisão Esgoto  
+- Inserir Fonte de Captação
+- Manter Fonte de Captação 
+- Inserir Produção de Água 
+- Manter Produção de Água 
+- Inserir Setor de abastecimento  
+- Manter Setor de abastecimento  
+- Inserir Sistema de Esgoto
+- Manter Sistema de Esgoto
+- Inserir Sistema de abastecimento
+- Manter Sistema de abastecimento 
+- Atualizar Sistema de Abastecimento
+- Inserir Tipo de Tratamento de Sistema de Esgoto
+- Manter Tipo de Tratamento de Sistema de Esgoto
+- Inserir Zona de Abastecimento
+- Manter Zona de Abastecimento
+- Inserir Zona de Pressão
+- Manter Zona de Pressão
+- Exibir Log       
 
 
 
