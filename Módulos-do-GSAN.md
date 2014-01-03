@@ -97,11 +97,7 @@ Ligação de Água:
 - Efetuar Supressão Ligação Água.
 
 Ordem de Serviço: 
-- Roteiro: 
-
-  Exibir Calendário Para Elaboração de Roteiro
-
-  Exibir Calendário Para Acompanhamento de Roteiro
+- Roteiro: Exibir Calendário Para Elaboração de Roteiro// Exibir Calendário Para Acompanhamento de Roteiro
 
 Fiscalização:
 - Manter Ordem de Serviço
@@ -112,11 +108,14 @@ Fiscalização:
 - Manter Retorno da OS Referida.
 
 **Cadastro**:  Gsan > Cadastro
-- Projeto:  Inserir Projeto //   Manter Projeto
+
+Projeto:  
+- Inserir Projeto 
+- Manter Projeto
 
 Categoria/Subcategoria: 
- Categoria:               Manter Categoria
- Subcategoria:            Manter Subcategoria
+- Categoria: Manter Categoria
+- Subcategoria: Manter Subcategoria
 
 Cliente:                  Inserir Ramo de Atividade 
                           Inserir Cliente
