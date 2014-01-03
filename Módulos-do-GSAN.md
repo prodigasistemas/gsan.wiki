@@ -91,15 +91,14 @@ Ligação de Água:
 - Efetuar Ligação de Água com Instalação de Hidrômetro
 - Efetuar Ligação de Água com/sem Instalação de Hidrômetro Sem RA       
 - Efetuar Corte de Ligação de Água
-                          Efetuar Religação de Água
-                          Efetuar Restabelecimento Ligação  Água
-                          Efetuar Restabelecimento Ligação Água Instalação de               
-                                  Hidrômetro                                    
-                          Efetuar Supressão Ligação Água.
+- Efetuar Religação de Água
+- Efetuar Restabelecimento Ligação  Água
+- Efetuar Restabelecimento Ligação Água Instalação de Hidrômetro              
+- Efetuar Supressão Ligação Água.
 
 Ordem de Serviço: 
-Roteiro:                  Exibir Calendário Para Elaboração de Roteiro
-                          Exibir Calendário Para Acompanhamento de Roteiro
+- Roteiro:Exibir Calendário Para Elaboração de Roteiro
+          Exibir Calendário Para Acompanhamento de Roteiro
 
 Fiscalização:             Manter Ordem de Serviço
                           Emissão de Ordens Seletivas
