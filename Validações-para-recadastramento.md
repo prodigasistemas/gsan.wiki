@@ -48,4 +48,16 @@ No processo de carga de arquivos, é necessário realizar determinadas críticas
   Se existir proprietário preenchido, e o seu cep está em branco ou preenchido com zeros
 * CEP de responsável inválido <br/>
   Se existir responsável preenchido, e o seu cep está em branco ou preenchido com zeros
+* Usuário não é pessoa física ou jurídica <br/>
+  O cpf/cnpj de usuário está preenchido, porém o campo tipo de pessoa não está preenchido ou possui valor diferente de física (1) ou jurídica (2)
+* Proprietário não é pessoa física ou jurídica <br/>
+  O nome de proprietário está preenchido, porém o campo tipo de pessoa não está preenchido ou possui valor diferente de física (1) ou jurídica (2)
+* Responsável não é pessoa física ou jurídica <br/>
+  O nome de responsável está preenchido, porém o campo tipo de pessoa não está preenchido ou possui valor diferente de física (1) ou jurídica (2)
+* Cpf ou Cnpj incompatível com tipo do Usuário <br/>
+  O cpf/cnpj de usuário não corresponde ao tipo de pessoa assinalado
+* Cpf ou Cnpj incompatível com tipo do Proprietário <br/>
+  O cpf/cnpj de proprietário não corresponde ao tipo de pessoa assinalado
+* Cpf ou Cnpj incompatível com tipo do Responsável <br/>
+  O cpf/cnpj de responsável não corresponde ao tipo de pessoa assinalado
   
