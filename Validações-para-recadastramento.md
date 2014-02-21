@@ -64,4 +64,8 @@ No processo de carga de arquivos, é necessário realizar determinadas críticas
   Tipo de endereço de proprietário não é nem comercial (1), nem residencial (2)
 * Tipo de Endereço do responsável inválido <br/>
   Tipo de endereço de responsável não é nem comercial (1), nem residencial (2)
+* Número do hidrômetro não está preenchido
+* Tipo de caixa de proteção não está preenchida
+* Tipo de caixa de proteção inexistente
+  O campo tipo de caixa está preenchido, porém não existe cadastro da base de dados
   
