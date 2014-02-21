@@ -60,4 +60,8 @@ No processo de carga de arquivos, é necessário realizar determinadas críticas
   O cpf/cnpj de proprietário não corresponde ao tipo de pessoa assinalado
 * Cpf ou Cnpj incompatível com tipo do Responsável <br/>
   O cpf/cnpj de responsável não corresponde ao tipo de pessoa assinalado
+* Tipo de Endereço do proprietário inválido <br/>
+  Tipo de endereço de proprietário não é nem comercial (1), nem residencial (2)
+* Tipo de Endereço do responsável inválido <br/>
+  Tipo de endereço de responsável não é nem comercial (1), nem residencial (2)
   
