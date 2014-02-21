@@ -38,9 +38,14 @@ No processo de carga de arquivos, é necessário realizar determinadas críticas
   O campo cpf/cnpj de proprietário está preenchido, porém não possui um número válido
 * Formato do CPF/CNPJ de responsável inválido <br/>
   O campo cpf/cnpj de responsável está preenchido, porém não possui um número válido
-* Usuário possui CPF/CNPJ na base de dados <br/>
+* Não é possível apagar cpf/cnpj do Usuário <br/>
   O campo cnpf/cnpj de usuário está vazio, porém o usuário deste imóvel possui cpf/cnpj preenchido na base de dados
-* Proprietário possui CPF/CNPJ na base de dados <br/>
+* Não é possível apagar cpf/cnpj do Proprietário <br/>
   O campo cnpf/cnpj de proprietário está vazio, porém o proprietário deste imóvel possui cpf/cnpj preenchido na base de dados
-* Responsável possui CPF/CNPJ na base de dados <br/>
+* Não é possível apagar cpf/cnpj do Responsável <br/>
   O campo cnpf/cnpj de responsável está vazio, porém o responsável deste imóvel possui cpf/cnpj preenchido na base de dados
+* CEP de proprietário inválido <br/>
+  Se existir proprietário preenchido, e o seu cep está em branco ou preenchido com zeros
+* CEP de responsável inválido <br/>
+  Se existir responsável preenchido, e o seu cep está em branco ou preenchido com zeros
+  
