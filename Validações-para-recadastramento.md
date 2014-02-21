@@ -64,8 +64,11 @@ No processo de carga de arquivos, é necessário realizar determinadas críticas
   Tipo de endereço de proprietário não é nem comercial (1), nem residencial (2)
 * Tipo de Endereço do responsável inválido <br/>
   Tipo de endereço de responsável não é nem comercial (1), nem residencial (2)
-* Número do hidrômetro não está preenchido
-* Tipo de caixa de proteção não está preenchida
-* Tipo de caixa de proteção inexistente
+* Número do hidrômetro não está preenchido <br/>
+* Tipo de caixa de proteção não está preenchida <br/>
+* Tipo de caixa de proteção inexistente <br/>
   O campo tipo de caixa está preenchido, porém não existe cadastro da base de dados
-  
+* Categoria residencial não permite ramo de atividade <br/>
+  Imóveis apenas residenciais não devem ter informações preenchidas para ramo de atividade
+* Ramo de atividade com código inválido <br/>
+  Ramo de atividade não está cadastrado na base de dados  
