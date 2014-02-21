@@ -32,3 +32,15 @@ No processo de carga de arquivos, é necessário realizar determinadas críticas
   Se existir proprietário preenchido, e o nome do proprietário possui um ou mais caracteres diferentes de letras e espaço em branco
 * Nome de responsável inválido <br/>
   Se existir responsável preenchido, e o nome do responsável possui um ou mais caracteres diferentes de letras e espaço em branco
+* Formato do CPF/CNPJ de usuário inválido <br/>
+  O campo cpf/cnpj de usuário está preenchido, porém não possui um número válido
+* Formato do CPF/CNPJ de proprietário inválido <br/>
+  O campo cpf/cnpj de proprietário está preenchido, porém não possui um número válido
+* Formato do CPF/CNPJ de responsável inválido <br/>
+  O campo cpf/cnpj de responsável está preenchido, porém não possui um número válido
+* Usuário possui CPF/CNPJ na base de dados <br/>
+  O campo cnpf/cnpj de usuário está vazio, porém o usuário deste imóvel possui cpf/cnpj preenchido na base de dados
+* Proprietário possui CPF/CNPJ na base de dados <br/>
+  O campo cnpf/cnpj de proprietário está vazio, porém o proprietário deste imóvel possui cpf/cnpj preenchido na base de dados
+* Responsável possui CPF/CNPJ na base de dados <br/>
+  O campo cnpf/cnpj de responsável está vazio, porém o responsável deste imóvel possui cpf/cnpj preenchido na base de dados
