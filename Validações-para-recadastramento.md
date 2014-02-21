@@ -25,4 +25,10 @@ No processo de carga de arquivos, é necessário realizar determinadas críticas
 * Sexo de proprietário inválido <br/>
   Se existir proprietário preenchido, e o sexo do proprietário não está preenchido ou possui valor diferente de 1 ou 2 
 * Sexo de responsável inválido <br/>
-  Se existir responsável preenchido, e o sexo do responsável não está preenchido ou possui valor diferente de 1 ou 2 
+  Se existir responsável preenchido, e o sexo do responsável não está preenchido ou possui valor diferente de 1 ou 2
+* Nome de usuário inválido
+  O nome do usuário possui um ou mais caracteres diferentes de letras e espaço em branco
+* Nome de proprietário inválido
+  Se existir proprietário preenchido, e o nome do proprietário possui um ou mais caracteres diferentes de letras e espaço em branco
+* Nome de responsável inválido
+  Se existir responsável preenchido, e o nome do responsável possui um ou mais caracteres diferentes de letras e espaço em branco
