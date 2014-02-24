@@ -2,7 +2,7 @@ No processo de carga de arquivos, é necessário realizar determinadas críticas
 
 * <b>Tipo da operação é inválida</b> <br/>
   O tipo de operação não está preenchido ou não é numérico
-* Tipo do logradouro do imóvel inválido <br/>
+* <b>Tipo do logradouro do imóvel inválido <br/>
   O tipo de logradouro não está preenchido
 * Tipo do logradouro do imóvel inexistente <br/>
   O tipo do logradouro não está cadastrado na base de dados
