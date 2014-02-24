@@ -2,33 +2,33 @@ No processo de carga de arquivos, é necessário realizar determinadas críticas
 
 * <b>Tipo da operação é inválida</b> <br/>
   O tipo de operação não está preenchido ou não é numérico
-* <b>Tipo do logradouro do imóvel inválido <br/>
+* <b>Tipo do logradouro do imóvel inválido</b> <br/>
   O tipo de logradouro não está preenchido
-* Tipo do logradouro do imóvel inexistente <br/>
+* <b>Tipo do logradouro do imóvel inexistente</b> <br/>
   O tipo do logradouro não está cadastrado na base de dados
-* Código do logradouro é inválido <br/>
+* <b>Código do logradouro é inválido</b> <br/>
   O código do logradouro não está preenchido ou não é numérico
-* Logradouro inexistente <br/>
+* <b>Logradouro inexistente</b> <br/>
   O código do logradouro não está cadastrado na base de dados
-* Código do logradouro não pode ser alterado <br/>
+* <b>Código do logradouro não pode ser alterado</b> <br/>
   O código do logradouro no arquivo não é o mesmo que existe na base de dados para o imóvel
-* Latitude inválida <br/>
+* <b>Latitude inválida</b> <br/>
   Latidude não está preenchida ou não é numérico
-* Longitude inválida <br/>
+* <b>Longitude inválida</b> <br/>
   Longitude não está preenchida ou não é numérico
-* Imóvel deve possuir ao menos uma economia <br/>
+* <b>Imóvel deve possuir ao menos uma economia</b> <br/>
   Significa que nem um campo de subcategoria (residencial, comercial, pública, industrial) está preenchido
-* Imóvel com situação 'APROVADO' <br/>
+* <b>Imóvel com situação 'APROVADO'</b> <br/>
   Na tentativa de carregar um imóvel que já foi aprovado pelo analista do Gsan
-* Sexo de usuário inválido <br/>
+* <b>Sexo de usuário inválido</b> <br/>
   O sexo do usuário não está preenchido ou possui valor diferente de 1 ou 2
-* Sexo de proprietário inválido <br/>
+* <b>Sexo de proprietário inválido</b> <br/>
   Se existir proprietário preenchido, e o sexo do proprietário não está preenchido ou possui valor diferente de 1 ou 2 
-* Sexo de responsável inválido <br/>
+* <b>Sexo de responsável inválido</b> <br/>
   Se existir responsável preenchido, e o sexo do responsável não está preenchido ou possui valor diferente de 1 ou 2
-* Nome de usuário inválido <br/>
+* <b>Nome de usuário inválido</b> <br/>
   O nome do usuário possui um ou mais caracteres diferentes de letras e espaço em branco
-* Nome de proprietário inválido <br/>
+* <b>Nome de proprietário inválido</b> <br/>
   Se existir proprietário preenchido, e o nome do proprietário possui um ou mais caracteres diferentes de letras e espaço em branco
 * Nome de responsável inválido <br/>
   Se existir responsável preenchido, e o nome do responsável possui um ou mais caracteres diferentes de letras e espaço em branco
