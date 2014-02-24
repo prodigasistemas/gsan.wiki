@@ -1,6 +1,6 @@
 No processo de carga de arquivos, é necessário realizar determinadas críticas para garantir a integridade dos dados levantados em campo. De forma sucinta, segue a descrição das validações:
 
-* Tipo da operação é inválida <br/>
+* <b>Tipo da operação é inválida</b> <br/>
   O tipo de operação não está preenchido ou não é numérico
 * Tipo do logradouro do imóvel inválido <br/>
   O tipo de logradouro não está preenchido
