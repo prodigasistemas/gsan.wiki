@@ -55,7 +55,6 @@ Após descompactar o arquivo mybatis-migrations-3.2.0.zip, copie as bibliotecas 
 
   Para desfazer uma migração, use o comando **migrate down**.
 
-OBS: 
-Mybatis adota o ambiente de desenvolvimento como padrão.
+OBS: Mybatis adota o ambiente de desenvolvimento como padrão.
 
-Caso queira definir o ambiente de homologação, por exemplo, use o parâmetro --env=stage.
+     Caso queira definir o ambiente de homologação, por exemplo, use o parâmetro --env=stage.
