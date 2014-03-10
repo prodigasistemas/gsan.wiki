@@ -25,6 +25,10 @@ Após descompactar o arquivo mybatis-migrations-3.2.0.zip, copie as bibliotecas 
 
   Copie o arquivo migrate.sh para a pasta bin usando o usuário root
 
+### Teste da instalação
+  
+  Para saber se a instalação foi bem sucedida, abra uma tela do terminal e execute o commando **migrate**. O resultado deve ser um guia de uso do programa.
+
 ## Configuração das bases de dados
 
   O GSAN possui as bases de dados comercial e gerencial. No momento, cada uma das bases possuem três arquivos de configuração para os ambientes de desenvolvimento, homologação e produção.
@@ -33,6 +37,23 @@ Após descompactar o arquivo mybatis-migrations-3.2.0.zip, copie as bibliotecas 
 
   O desenvolvedor deve copiar estes arquivos para outros sem o nome 'exemplo', resultando em development.properties, stage.properties e production.properties. E nestes arquivos, colocar caminho do banco, usuário e senha, de acordo com os ambientes.
 
-## Criando migrações
+  É necessário fazer o mesmo com a base [gerencial](https://github.com/prodigasistemas/gsan/migrations/gerencial).
 
-  Se tudo 
+  Agora, em uma janela do terminal, acesse a pasta de migrações do comercial e digite o comando **migrate status**. Este comando exibe quais migrações já foram executadas ou estão pendentes.
+
+## Migrações
+
+* Criando migrações (**migrate new**)
+
+  O comando **migrate new 'nome da migração'** cria um novo arquivo para escrever os scripts de alteração do banco de dados. Importante ressaltar a necessidade de escrever o script de desfazimento (UNDO) da alteração.
+
+ Observe que no nome do arquivo, é inserido um timestamp para controle da ordem das migrações.
+ 
+* Executando migrações (**migrate up** e **migrate down**)
+
+  Para executar todas as migrações pendentes, digite o comando **migrate up**.
+
+  Para desfazer uma migração, use o comando **migrate down**.
+
+OBS: Mybatis adota o ambiente de desenvolvimento como padrão.
+  Caso queira definir o ambiente de homologação, por exemplo, use o parâmetro --env=stage.
