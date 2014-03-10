@@ -6,6 +6,6 @@ A fim de tornar essa tarefa simples e eficiente, optou-se pelo uso da ferramenta
 * permite que os desenvolvedores trabalhem independentemente sem que ocorram conflitos;
 * trabalha com base de dados existentes
 
-# Configuração do ambiente
-## Instale o programa baixando o arquivo contido no [repositório](https://github.com/prodigasistemas/gsan/migrations).
+## Configuração do ambiente
+### Instale o programa baixando o arquivo contido no [repositório](https://github.com/prodigasistemas/gsan/migrations).
 ## 
