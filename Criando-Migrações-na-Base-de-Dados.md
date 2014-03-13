@@ -11,7 +11,7 @@ A fim de tornar essa tarefa simples e eficiente, optou-se pelo uso da ferramenta
 Descompacte o [arquivo](https://github.com/prodigasistemas/gsan/migrations) contido no repositório.
 ### Registrando as bibliotecas
 Após descompactar o arquivo mybatis-migrations-3.2.0.zip, copie as bibliotecas mybatis-3.2.4.jar e mybatis-migrations-3.2.0.jar para os seguintes destinos, de acordo com o sistema operacional:
-* Windows: copie para a pasta lib/ext da instalação do java
+* Windows: copie para a pasta jre/lib/ext da instalação do java
 * Mac/OS: copie para a pasta /Library/Java/Extensions
 
 ### Instalando o programa
