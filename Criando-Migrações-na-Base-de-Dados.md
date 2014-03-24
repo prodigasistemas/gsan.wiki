@@ -14,6 +14,7 @@ Após descompactar o arquivo mybatis-migrations-3.2.0.zip, copie as bibliotecas 
 * Windows: copie para a pasta jre/lib/ext da instalação do java
 * Mac/OS: copie para a pasta /Library/Java/Extensions
 * Linux: copie para a pasta <instalacao_java>/jre/lib/ext. Normalmente, a pasta fica em /usr/lib/
+  
   Dica: java -version mostra qual a versão em uso
 
 ### Instalando o programa
