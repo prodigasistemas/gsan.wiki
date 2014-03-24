@@ -34,8 +34,9 @@ Após descompactar o arquivo mybatis-migrations-3.2.0.zip, copie as bibliotecas 
 
 Observação: Caso apareça a mensagem
 `Unrecognized VM option '-UseGCOverheadLimit'
-Could not create the Java virtual machine.`
-Edite o arquivo contendo o script, retirando este parâmetro.
+
+Could not create the Java virtual machine.`,
+edite o arquivo contendo o script, retirando este parâmetro.
 
 ## Configuração das bases de dados
 
