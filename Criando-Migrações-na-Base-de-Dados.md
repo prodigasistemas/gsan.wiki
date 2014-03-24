@@ -32,11 +32,7 @@ Após descompactar o arquivo mybatis-migrations-3.2.0.zip, copie as bibliotecas 
   
   Para saber se a instalação foi bem sucedida, abra uma tela do terminal e execute o commando **migrate**. O resultado deve ser um guia de uso do programa.
 
-Observação: Caso apareça a mensagem
-`Unrecognized VM option '-UseGCOverheadLimit'
-
-Could not create the Java virtual machine.`,
-edite o arquivo contendo o script, retirando este parâmetro.
+Observação: Caso apareça a mensagem `Unrecognized VM option '-UseGCOverheadLimit' Could not create the Java virtual machine.`, edite o arquivo contendo o script, retirando este parâmetro.
 
 ## Configuração das bases de dados
 
