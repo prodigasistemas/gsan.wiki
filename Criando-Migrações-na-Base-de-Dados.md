@@ -46,6 +46,10 @@ Observação: Caso apareça a mensagem `Unrecognized VM option '-UseGCOverheadLi
 
   Agora, em uma janela do terminal, acesse a pasta de migrações do comercial e digite o comando **migrate status**. Este comando exibe quais migrações já foram executadas ou estão pendentes.
 
+OBS: Mybatis adota o ambiente de desenvolvimento como padrão.
+
+  Caso queira definir o ambiente de homologação, por exemplo, use o parâmetro --env=stage.
+
 ## Migrações
 
 * Criando migrações (**migrate new**)
@@ -59,7 +63,3 @@ Observação: Caso apareça a mensagem `Unrecognized VM option '-UseGCOverheadLi
   Para executar todas as migrações pendentes, digite o comando **migrate up**.
 
   Para desfazer uma migração, use o comando **migrate down**.
-
-OBS: Mybatis adota o ambiente de desenvolvimento como padrão.
-
-  Caso queira definir o ambiente de homologação, por exemplo, use o parâmetro --env=stage.
