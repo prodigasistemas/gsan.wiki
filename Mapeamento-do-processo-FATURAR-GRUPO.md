@@ -2,7 +2,7 @@ O processo Faturar Grupo, é executado pelo método faturarGrupoFaturamento, que
 
 Para cada rota a ser processada, são executados alguns métodos para preparar o ambiente para faturar o grupo. Esses passos são os seguintes:
 
-* Apagar os dados das contas nas situações NORMAL e PRE FATURADA
+* Apagar os dados das contas da referência atual (NORMAL e PRE FATURADA)
 * Apagar os dados de Simulação de Faturamento para referência atual
 * Se for faturamento antecipado, apaga contas e dados de simulação do faturamento, para o mês corrente e o próximo.
 
