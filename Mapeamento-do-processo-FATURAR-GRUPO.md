@@ -1,6 +1,4 @@
-O processo Faturar Grupo, é executado pelo método faturarGrupoFaturamento, que se encontra na classe ControladorFaturamentoFINAL. 
-
-Esse método, recebe como parâmetro, a lista de rotas a serem processadas (Rotas vinculadas ao processo, através da classe FaturamentoAtivCronRota, para a atividade Faturar Grupo - id 5 - para a referência e grupo a faturar), o grupo de faturamento a ser processado, e outros parâmetros.
+O processo Faturar Grupo, é executado pelo método faturarGrupoFaturamento, que se encontra na classe ControladorFaturamentoFINAL. Esse processo é executado por Grupo, porém a unidade de processamento dele é por Rota.
 
 Para cada rota a ser processada, são executados alguns métodos para preparar o ambiente para faturar o grupo. Esses passos são os seguintes:
 
