@@ -38,11 +38,11 @@ Observação: Caso apareça a mensagem `Unrecognized VM option '-UseGCOverheadLi
 
   O GSAN possui as bases de dados comercial e gerencial. No momento, cada uma das bases possuem três arquivos de configuração para os ambientes de desenvolvimento, homologação e produção.
 
-  Na  pasta [environments](https://github.com/prodigasistemas/gsan/migrations/comercial/environments) da base comercial existem os arquivos development.exemplo.properties, stage.exemplo.properties e production.exemplo.properties.
+  Na  pasta [environments](https://github.com/prodigasistemas/gsan/tree/master/migrations/comercial/environments) da base comercial existem os arquivos development.exemplo.properties, stage.exemplo.properties e production.exemplo.properties.
 
   O desenvolvedor deve copiar estes arquivos para outros sem o nome 'exemplo', resultando em development.properties, stage.properties e production.properties. E nestes arquivos, colocar caminho do banco, usuário e senha, de acordo com os ambientes.
 
-  É necessário fazer o mesmo com a base [gerencial](https://github.com/prodigasistemas/gsan/migrations/gerencial).
+  É necessário fazer o mesmo com a base [gerencial](https://github.com/prodigasistemas/gsan/tree/master/migrations/gerencial).
 
   Agora, em uma janela do terminal, acesse a pasta de migrações do comercial e digite o comando **migrate status**. Este comando exibe quais migrações já foram executadas ou estão pendentes.
 
