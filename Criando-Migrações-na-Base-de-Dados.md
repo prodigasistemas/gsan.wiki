@@ -10,7 +10,7 @@ A fim de tornar essa tarefa simples e eficiente, optou-se pelo uso da ferramenta
 
 Descompacte o arquivo [mybatis-migrations-3.2.0.zip](https://github.com/prodigasistemas/gsan/tree/master/migrations) contido no repositório.
 ### Registrando as bibliotecas
-Após descompactar o arquivo mybatis-migrations-3.2.0.zip, copie as bibliotecas mybatis-3.2.4.jar e mybatis-migrations-3.2.0.jar para os seguintes destinos, de acordo com o sistema operacional:
+Após descompactar o arquivo mybatis-migrations-3.2.0.zip, adicione o caminho dos arquivos .jar no seu CLASSPATH, ou copie as bibliotecas mybatis-3.2.4.jar e mybatis-migrations-3.2.0.jar para os seguintes destinos, de acordo com o sistema operacional:
 * Windows: copie para a pasta jre/lib/ext da instalação do java
 * Mac/OS: copie para a pasta /Library/Java/Extensions
 * Linux: copie para a pasta <instalacao_java>/jre/lib/ext. Normalmente, a pasta fica em /usr/lib/
@@ -18,6 +18,9 @@ Após descompactar o arquivo mybatis-migrations-3.2.0.zip, copie as bibliotecas 
   Dica: java -version mostra qual a versão em uso
 
 ### Instalando o programa
+
+Adicione o caminho da basta bin do mybatis na variável de ambiente PATH do seu sistema operacional, ou siga as instruções abaixo:
+
 * Windows
   
   Crie uma variável de ambiente MIGRATIONS_HOME apontando para a pasta onde o arquivo mybatis-migrations-3.2.0.zip foi descompactado
