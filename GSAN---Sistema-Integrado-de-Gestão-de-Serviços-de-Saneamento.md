@@ -14,12 +14,12 @@ O GSAN é um software é livre e foi desenvolvido e disponibilizado pelo Minist�
 [Módulos do GSAN](https://github.com/prodigasistemas/gsan/wiki/M%C3%B3dulos-do-GSAN)
 [Versões do GSAN](https://github.com/prodigasistemas/gsan/wiki/Vers%C3%B5es-GSAN)
 
-## Informações dos processos do Sistema
+## Processos do Sistema
 
 [Mapeamento do Processo Faturar Grupo](https://github.com/prodigasistemas/gsan/wiki/Mapeamento-do-processo-FATURAR-GRUPO)
 [Processo de Faturamento do Imóvel](https://github.com/prodigasistemas/gsan/wiki/Processo-de-faturamento-de-im%C3%B3vel)
 [Validações do Recadastramento](https://github.com/prodigasistemas/gsan/wiki/Valida%C3%A7%C3%B5es-para-recadastramento)
 
-## Informações de processos de Desenvolvimento
+## Processos de Desenvolvimento
 
 [Criação de Migração de Dados](https://github.com/prodigasistemas/gsan/wiki/Criando-Migra%C3%A7%C3%B5es-na-Base-de-Dados)
