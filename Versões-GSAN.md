@@ -1,5 +1,5 @@
 ### **GSAN-6.1.1** (em produção)
-* Nova Funcionalidades
+* Novas Funcionalidades
   * Módulo de Recadastramento totalmente re-projetado com novo fluxo e funções.
   * Recuperação de Crédito
 * Melhorias no Código-Fonte
