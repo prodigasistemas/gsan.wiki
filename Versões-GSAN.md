@@ -1,5 +1,7 @@
 ### **GSAN-6.1.1** (em produção)
-* Módulo de Recadastramento totalmente re-projetado com novo fluxo e funções.
+* Nova Funcionalidades
+  * Módulo de Recadastramento totalmente re-projetado com novo fluxo e funções.
+  * Recuperação de Crédito
 * Melhorias no Código-Fonte
   * retirada de comentários defasados e/ou desnecessários
 * Melhorias nos módulos
