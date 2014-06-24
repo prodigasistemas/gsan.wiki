@@ -53,9 +53,9 @@ OBS: Mybatis adota o ambiente de desenvolvimento como padrão.
 
   Caso queira definir o ambiente de homologação, por exemplo, use o parâmetro --env=stage.
 
-* Inicialização do ambiente
+## Inicialização do ambiente
   
-  Como estamos trabalhando com uma base de dados existente, precisamos definir um ponto de partida para nossa API. O arquivo **bootstrap.sql** possui o script com a estrutura inicial das bases. Portanto, antes de executar qualquer migração, execute o comando **migrate bootstrap**
+  Como estamos trabalhando com uma base de dados existente, precisamos definir um ponto de partida para nossa API. O arquivo **bootstrap.sql** possui o script com a estrutura inicial das bases. Portanto, antes de executar qualquer migração, execute o comando **migrate bootstrap**.
 
 ## Migrações
 
