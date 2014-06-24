@@ -1,12 +1,12 @@
 ### **GSAN-6.3.2** (em desenvolvimento)
 
-### **GSAN-6.2.1** (em homologação)
+### **GSAN-6.2.1** (em produção)
 * Novas Funcionalidades
   * Recadastramento - Visualização das fotos dos imóveis na Tela de Análise
 * Correções
   * Recadastramento - Correção de problemas ao emitir relatório de Imóveis por Período e Situação
 
-### **GSAN-6.1.1** (em produção)
+### **GSAN-6.1.1**
 * Novas Funcionalidades
   * Módulo de Recadastramento totalmente re-projetado com novo fluxo e funções.
   * Recuperação de Crédito
