@@ -1,9 +1,8 @@
 ### **GSAN-6.2.1** (em homologação)
 * Novas Funcionalidades
-  * Recadastramento - Criar tabela para visualizar as fotos dos imóveis na Tela de Análise
-  * Criar tabela para visualizar as fotos dos imóveis recadastrados
+  * Recadastramento - Visualização das fotos dos imóveis na Tela de Análise
 * Correções
-  * Recadastramento - Erro ao emitir relatório de Imóveis por Período e Situação
+  * Recadastramento - Correção de problemas ao emitir relatório de Imóveis por Período e Situação
 
 ### **GSAN-6.1.1** (em produção)
 * Novas Funcionalidades
