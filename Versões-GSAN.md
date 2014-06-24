@@ -1,3 +1,5 @@
+### **GSAN-6.3.2** (em desenvolvimento)
+
 ### **GSAN-6.2.1** (em homologação)
 * Novas Funcionalidades
   * Recadastramento - Visualização das fotos dos imóveis na Tela de Análise
