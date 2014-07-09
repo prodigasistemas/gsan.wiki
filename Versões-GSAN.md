@@ -13,7 +13,7 @@
   * Recadastramento - Erro ao abrir tela de análise para imóvel
   * Pesquisa incorreta ao informar imóvel na tela de Inserir Guia de Pagamento
 
-### **GSAN-6.2.1** (em produção)
+### **GSAN-6.2.1**
 * Novas Funcionalidades
   * Recadastramento - Visualização das fotos dos imóveis na Tela de Análise
 * Correções
