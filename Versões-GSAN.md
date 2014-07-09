@@ -1,12 +1,16 @@
-### **GSAN-6.3.2** (em desenvolvimento)
+### **GSAN-6.3.2** (em produção)
 * Versão homologada para o PostgreSQL 9.3.4
 * Melhorias  
   * Recadastramento - Melhoria no relatório de Imóveis por Situação e Período para permitir pesquisar por todas as situações
   * Recadastramento - Atualizar situação de imóveis ao rodar o Batch de Atualização Cadastral
   * Alteração do parâmetro de lançamento contábil
   * Incluir Campos totalizadores no relatório de resumo de documentos a receber
+  * Recadastramento - Inclusão da situação dos imóveis no consultar movimento e tela de análise
+  * Consultar Imóvel - Inclusão dos Créditos a Realizar na aba de Documentos de Cobrança
+  * Cobrança - Identificar o usuário no Documento de Cobrança do tipo Extrato de Débito
 * Correções
   * Recadastramento - Corrigir problema de duplicação de rotas
+  * Recadastramento - Erro ao abrir tela de análise para imóvel
   * Pesquisa incorreta ao informar imóvel na tela de Inserir Guia de Pagamento
 
 ### **GSAN-6.2.1** (em produção)
