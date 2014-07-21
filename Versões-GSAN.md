@@ -1,3 +1,24 @@
+### **GSAN-6.4.1** (em desenvolvimento)
+* Novas Funcionalidades
+  * Novo Relatório
+* Melhorias
+  * Inclusão do processo de classificar pagamentos com diferença de R$ 2,00 no processo de Classificar Pagamentos
+* Correções
+  * Correção dos totalizadores dos relatórios de Contas a Receber e Documentos a Receber
+
+### **GSAN-6.3.2.4** (em produção)
+* Novas Funcionalidades
+  * Faturamento Seletivo do Imóvel - Construção da tela de seleção dos imóveis
+  * Recuperação de Crédito - No faturamento a contabilização da recuperação de créditos em relação aos créditos realizados
+  * Recuperação de Crédito - No faturamento a contabilização da recuperação de créditos em relação aos créditos a realizar
+  * Recuperação de Crédito - Na arrecadação a contabilização da recuperação de créditos em relação aos créditos realizados
+* Melhorias
+  * Período de vencimento final agora utiliza parâmetro de número de dias de vencimento para cobrança
+* Correção
+  * Salva retorno do IS quando o tipo de finalização é Finaliza Leitura
+  * Inclusão de filtro para contas em débito automático na funcionalidade Manter Conta
+  * Alterar funcionalidade desfazer parcelamento para excluir extrato e itens quando estes são parcelamento
+
 ### **GSAN-6.3.2** (em produção)
 * Versão homologada para o PostgreSQL 9.3.4
 * Melhorias  
