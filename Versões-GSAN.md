@@ -1,4 +1,4 @@
-### **GSAN-6.4.1** (em desenvolvimento) - 
+### **GSAN-6.4.1** (em desenvolvimento)
 * Novas Funcionalidades
   * Novo Relatório
 * Melhorias
@@ -6,7 +6,7 @@
 * Correções
   * Correção dos totalizadores dos relatórios de Contas a Receber e Documentos a Receber
 
-### **GSAN-6.3.2.4** (em produção)
+### **GSAN-6.3.2.4** (em produção) - 21/07/2014
 * Novas Funcionalidades
   * Faturamento Seletivo do Imóvel - Construção da tela de seleção dos imóveis
   * Recuperação de Crédito - No faturamento a contabilização da recuperação de créditos em relação aos créditos realizados
@@ -19,7 +19,7 @@
   * Inclusão de filtro para contas em débito automático na funcionalidade Manter Conta
   * Alterar funcionalidade desfazer parcelamento para excluir extrato e itens quando estes são parcelamento
 
-### **GSAN-6.3.2** (em produção)
+### **GSAN-6.3.2** - 18/07/2014
 * Versão homologada para o PostgreSQL 9.3.4
 * Melhorias  
   * Recadastramento - Melhoria no relatório de Imóveis por Situação e Período para permitir pesquisar por todas as situações
@@ -34,7 +34,7 @@
   * Recadastramento - Erro ao abrir tela de análise para imóvel
   * Pesquisa incorreta ao informar imóvel na tela de Inserir Guia de Pagamento
 
-### **GSAN-6.2.1**
+### **GSAN-6.2.1** - 24/06/2014
 * Novas Funcionalidades
   * Recadastramento - Visualização das fotos dos imóveis na Tela de Análise
 * Correções
