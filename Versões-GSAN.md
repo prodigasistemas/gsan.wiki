@@ -1,4 +1,4 @@
-### **GSAN-6.4.1** (em desenvolvimento)
+### **GSAN-6.4.1** (em desenvolvimento) - 
 * Novas Funcionalidades
   * Novo Relatório
 * Melhorias
@@ -40,7 +40,7 @@
 * Correções
   * Recadastramento - Correção de problemas ao emitir relatório de Imóveis por Período e Situação
 
-### **GSAN-6.1.1**
+### **GSAN-6.1.1** - 06/06/2014
 * Novas Funcionalidades
   * Módulo de Recadastramento totalmente re-projetado com novo fluxo e funções.
   * Recuperação de Crédito
