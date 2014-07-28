@@ -1,3 +1,5 @@
+### **GSAN-6.4.1.1** (em desenvolvimento) - 28/07/2014
+
 ### **GSAN-6.4.1** (em produção) - 28/07/2014
 * Correções
   * Correção dos totalizadores dos relatórios de Contas a Receber e Documentos a Receber
