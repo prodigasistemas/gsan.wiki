@@ -1,8 +1,4 @@
-### **GSAN-6.4.1** (em desenvolvimento)
-* Novas Funcionalidades
-  * Novo Relatório
-* Melhorias
-  * Inclusão do processo de classificar pagamentos com diferença de R$ 2,00 no processo de Classificar Pagamentos
+### **GSAN-6.4.1** (em produção) - 28/07/2014
 * Correções
   * Correção dos totalizadores dos relatórios de Contas a Receber e Documentos a Receber
 
