@@ -1,4 +1,4 @@
-### **GSAN-6.4.1.1** (em desenvolvimento) - 28/07/2014
+### **GSAN-6.4.1.1** (em desenvolvimento)
 
 ### **GSAN-6.4.1** (em produção) - 28/07/2014
 * Correções
