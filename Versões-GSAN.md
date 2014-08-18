@@ -1,4 +1,17 @@
-### **GSAN-6.4.1.1** (em desenvolvimento)
+### **GSAN-6.4.2.1** (em desenvolvimento)
+
+### **GSAN-6.4.2** (em produção) - 18/08/2014
+* Novas Funcionalidades
+  * Faturamento Seletivo do Imóvel - Envio dos imóveis para processamento
+* Melhorias
+  * Melhoria no código do relatório Resumo de Documentos a Receber
+  * Alteração na consulta do relatório de parcelamento, para não pesquisar contas com situação cancelada por retificação
+  * Alteração no relatório resumo de documentos a receber para incluir valores de crédito e parcela sem a parcela do mês de referência
+  * Retificar contas de pagamentos processados no classificar pagamentos com diferença de R$2,00
+* Correções
+  * Correção na geração da segunda via de contas, que estão vindo com consumos anteriores com o valor NULO, mesmo tendo consumo
+  * Correção no totalizador (Valor Líquido a Receber) do relatório de Saldo de Contas a Receber está com o valor muito acima do correto
+  * Corrigir problema no valor gerado do Extrato de Débito - limpeza do cache ao gerar um extrato
 
 ### **GSAN-6.4.1** (em produção) - 28/07/2014
 * Correções
