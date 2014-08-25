@@ -1,6 +1,6 @@
 ### **GSAN-6.4.2.1** (em desenvolvimento)
 
-### **GSAN-6.4.2** (em produção) - 18/08/2014
+### **GSAN-6.4.2** - 18/08/2014
 * Novas Funcionalidades
   * Faturamento Seletivo do Imóvel - Envio dos imóveis para processamento
 * Melhorias
@@ -13,11 +13,11 @@
   * Correção no totalizador (Valor Líquido a Receber) do relatório de Saldo de Contas a Receber está com o valor muito acima do correto
   * Corrigir problema no valor gerado do Extrato de Débito - limpeza do cache ao gerar um extrato
 
-### **GSAN-6.4.1** (em produção) - 28/07/2014
+### **GSAN-6.4.1** - 28/07/2014
 * Correções
   * Correção dos totalizadores dos relatórios de Contas a Receber e Documentos a Receber
 
-### **GSAN-6.3.2.4** (em produção) - 21/07/2014
+### **GSAN-6.3.2.4** - 21/07/2014
 * Novas Funcionalidades
   * Faturamento Seletivo do Imóvel - Construção da tela de seleção dos imóveis
   * Recuperação de Crédito - No faturamento a contabilização da recuperação de créditos em relação aos créditos realizados
