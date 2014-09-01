@@ -1,7 +1,7 @@
 ### **GSAN-6.4.2.1** (em desenvolvimento)
 * Melhorias
   * Inclusão de verificação no total de contas do Imóvel ao gerar Ação de Cobrança #144
-  * Alteração no Relatórios de Parâmetros Contábeis de Faturamento e Arrecadação para aumento dos campos de descrição #147
+  * Alteração no Relatórios de Parâmetros Contábeis de Faturamento e Arrecadação para aumento dos campos de descrição #147 
   * Alteração para exibir valor de acréscimos (cbdo_vlacrescimos) nas telas que apresentam os itens do documento de cobrança #146
   * Alteração para mover registros de Extrato e Itens para Histórico ao invés de deletar no momento de Desfazer Parcelamento #142
 * Correções:
