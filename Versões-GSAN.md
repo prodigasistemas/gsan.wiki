@@ -4,6 +4,7 @@
   * Alteração no Relatórios de Parâmetros Contábeis de Faturamento e Arrecadação para aumento dos campos de descrição
   * Alteração para exibir valor de acréscimos nas telas que apresentam os itens do documento de cobrança
   * Alteração para mover registros de Extrato e Itens para Histórico ao invés de deletar no momento de Desfazer Parcelamento
+  * Inclusão de quantitativo de imóveis e informações referentes a Localidade, Setor Comercial e Rota na tela de Consultar Movimento do Recadastramento.
 * Correções
   * Correção no filtro para a exibição dos subtotais de contas e guias de pagamento no Relatório de Documentos a Receber
 
