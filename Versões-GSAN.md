@@ -1,4 +1,6 @@
-### **GSAN-6.4.2.1** (em desenvolvimento)
+### **GSAN-6.5.0** (em desenvolvimento)
+
+### **GSAN-6.4.2.1** - 02/09/2014 
 * Melhorias
   * Inclusão de verificação no total de contas do Imóvel ao gerar Ação de Cobrança
   * Alteração no Relatórios de Parâmetros Contábeis de Faturamento e Arrecadação para aumento dos campos de descrição
