@@ -2,7 +2,7 @@
 
 ### **GSAN-6.4.2.3** - 11/09/2014 
 * Melhorias
-   * Não permitir finalizar OD de substituição de hidrômetros de imóveis que estejam em campo. (#160)
+   * Não permitir finalizar OS de substituição de hidrômetros de imóveis que estejam em campo. (#160)
    * Correção na pesquisa de Parcelamento para Relatório (Emitir Termo) (#161)
 
 
