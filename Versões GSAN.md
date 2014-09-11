@@ -1,0 +1,90 @@
+### **GSAN-6.5.0** (em desenvolvimento)
+
+### **GSAN-6.4.2.3** - 11/09/2014 
+* Melhorias
+   * Não permitir finalizar OD de substituição de hidrômetros de imóveis que estejam em campo. (#160)
+   * Correção na pesquisa de Parcelamento para Relatório (Emitir Termo) (#161)
+
+
+### **GSAN-6.4.2.1** - 02/09/2014 
+* Melhorias
+  * Inclusão de verificação no total de contas do Imóvel ao gerar Ação de Cobrança
+  * Alteração no Relatórios de Parâmetros Contábeis de Faturamento e Arrecadação para aumento dos campos de descrição
+  * Alteração para exibir valor de acréscimos nas telas que apresentam os itens do documento de cobrança
+  * Alteração para mover registros de Extrato e Itens para Histórico ao invés de deletar no momento de Desfazer Parcelamento
+  * Inclusão de quantitativo de imóveis e informações referentes a Localidade, Setor Comercial e Rota na tela de Consultar Movimento do Recadastramento.
+* Correções
+  * Correção no filtro para a exibição dos subtotais de contas e guias de pagamento no Relatório de Documentos a Receber
+
+### **GSAN-6.4.2** - 18/08/2014
+* Novas Funcionalidades
+  * Faturamento Seletivo do Imóvel - Envio dos imóveis para processamento
+* Melhorias
+  * Melhoria no código do relatório Resumo de Documentos a Receber
+  * Alteração na consulta do relatório de parcelamento, para não pesquisar contas com situação cancelada por retificação
+  * Alteração no relatório resumo de documentos a receber para incluir valores de crédito e parcela sem a parcela do mês de referência
+  * Retificar contas de pagamentos processados no classificar pagamentos com diferença de R$2,00
+* Correções
+  * Correção na geração da segunda via de contas, que estão vindo com consumos anteriores com o valor NULO, mesmo tendo consumo
+  * Correção no totalizador (Valor Líquido a Receber) do relatório de Saldo de Contas a Receber está com o valor muito acima do correto
+  * Corrigir problema no valor gerado do Extrato de Débito - limpeza do cache ao gerar um extrato
+
+### **GSAN-6.4.1** - 28/07/2014
+* Correções
+  * Correção dos totalizadores dos relatórios de Contas a Receber e Documentos a Receber
+
+### **GSAN-6.3.2.4** - 21/07/2014
+* Novas Funcionalidades
+  * Faturamento Seletivo do Imóvel - Construção da tela de seleção dos imóveis
+  * Recuperação de Crédito - No faturamento a contabilização da recuperação de créditos em relação aos créditos realizados
+  * Recuperação de Crédito - No faturamento a contabilização da recuperação de créditos em relação aos créditos a realizar
+  * Recuperação de Crédito - Na arrecadação a contabilização da recuperação de créditos em relação aos créditos realizados
+* Melhorias
+  * Período de vencimento final agora utiliza parâmetro de número de dias de vencimento para cobrança
+* Correção
+  * Salva retorno do IS quando o tipo de finalização é Finaliza Leitura
+  * Inclusão de filtro para contas em débito automático na funcionalidade Manter Conta
+  * Alterar funcionalidade desfazer parcelamento para excluir extrato e itens quando estes são parcelamento
+
+### **GSAN-6.3.2** - 18/07/2014
+* Versão homologada para o PostgreSQL 9.3.4
+* Melhorias  
+  * Recadastramento - Melhoria no relatório de Imóveis por Situação e Período para permitir pesquisar por todas as situações
+  * Recadastramento - Atualizar situação de imóveis ao rodar o Batch de Atualização Cadastral
+  * Alteração do parâmetro de lançamento contábil
+  * Incluir Campos totalizadores no relatório de resumo de documentos a receber
+  * Recadastramento - Inclusão da situação dos imóveis no consultar movimento e tela de análise
+  * Consultar Imóvel - Inclusão dos Créditos a Realizar na aba de Documentos de Cobrança
+  * Cobrança - Identificar o usuário no Documento de Cobrança do tipo Extrato de Débito
+* Correções
+  * Recadastramento - Corrigir problema de duplicação de rotas
+  * Recadastramento - Erro ao abrir tela de análise para imóvel
+  * Pesquisa incorreta ao informar imóvel na tela de Inserir Guia de Pagamento
+
+### **GSAN-6.2.1** - 24/06/2014
+* Novas Funcionalidades
+  * Recadastramento - Visualização das fotos dos imóveis na Tela de Análise
+* Correções
+  * Recadastramento - Correção de problemas ao emitir relatório de Imóveis por Período e Situação
+
+### **GSAN-6.1.1** - 06/06/2014
+* Novas Funcionalidades
+  * Módulo de Recadastramento totalmente re-projetado com novo fluxo e funções.
+  * Recuperação de Crédito
+* Melhorias no Código-Fonte
+  * retirada de comentários defasados e/ou desnecessários
+* Melhorias nos módulos
+  * Relatórios - campo de localidade no relatório BIG.
+  * Recadastramento
+  * Não permitir imóveis com situação de água POTENCIAL nas rotas geradas para recadastramento
+  * Melhoria na exclusão do Débito Automático
+  * Alterar a data de vencimento de contas não impressas
+* Correções
+  * Inserir Registro de Atendimento
+  * Correções no Recadastramento
+  * Não incluir boletos bancários no extrato de débito
+  * Baixar créditos que já foram realizados no extrato de débito
+  * Correção na emissão de extrato de débito por Cliente
+  * Problemas na geração dos dados diários da arrecadação
+
+  
