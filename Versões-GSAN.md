@@ -1,7 +1,6 @@
 ### **GSAN-6.5.0** (15/09/2014)
 * Melhorias
    * Merge com a versão CAEMA e Refatoração da funcionalidade de Registrar Retorno do Movimento dos Negativadores. (#164)
-   * Merge da funcionalidade Gerar Movimento de Exclusão de Negativação com a versão CAEMA. (#159)
    * Criar novos Parâmetros para Negativação (#157)
    * Incluir dados no log para facilitar a solução de futuros problemas com retificação de contas. (#155)
    * Incluir link na tela de Consultar Movimento do Recadastramento para abrir o Consultar Imóvel em outra tela. (#154)
