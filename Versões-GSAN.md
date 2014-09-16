@@ -1,4 +1,20 @@
-### **GSAN-6.5.0** (em desenvolvimento)
+### **GSAN-6.5.0** (15/09/2014)
+* Melhorias
+   * Merge com a versão CAEMA e Refatoração da funcionalidade de Registrar Retorno do Movimento dos Negativadores. (#164)
+   * Merge da funcionalidade Gerar Movimento de Exclusão de Negativação com a versão CAEMA. (#159)
+   * Criar novos Parâmetros para Negativação (#157)
+   * Incluir dados no log para facilitar a solução de futuros problemas com retificação de contas. (#155)
+   * Incluir link na tela de Consultar Movimento do Recadastramento para abrir o Consultar Imóvel em outra tela. (#154)
+   * Melhorias nas funcionalidades de Inserir e Executar Comando de Negativação. (#153)
+   * Mudar classificação de Guia de Pagamento e Débito à Cobrar que são arrecadados na mesma referência. (#152)
+
+* Correções
+   * Correção do Código de Barras das contas impressas normal para incluir o Valor do Rateio. (#162)
+   * Correção na pesquisa de Parcelamento para Relatório (Emitir Termo). (#161)
+   * Não permitir substituir hidrômetros quando o imóvel estiver em campo. (#160)
+   * Correção no objeto Cliente para setar o campo indicadorNegativacaoPeriodo (#158)
+   * Corrigir a funcionalidade de Desfazer Parcelamento. (#156)
+   * Erro na tela de gerar extrato de débito, que implica na geração dos acréscimos errados. (#150)
 
 ### **GSAN-6.4.2.3** - 11/09/2014 
 * Melhorias
