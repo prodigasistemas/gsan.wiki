@@ -15,7 +15,6 @@
    * Incluir link na tela de Consultar Movimento do Recadastramento para abrir o Consultar Imóvel em outra tela. (#154)
    * Melhorias nas funcionalidades de Inserir e Executar Comando de Negativação. (#153)
    * Mudar classificação de Guia de Pagamento e Débito à Cobrar que são arrecadados na mesma referência. (#152)
-
 * Correções
    * Correção do Código de Barras das contas impressas normal para incluir o Valor do Rateio. (#162)
    * Correção na pesquisa de Parcelamento para Relatório (Emitir Termo). (#161)
