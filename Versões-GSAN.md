@@ -2,7 +2,6 @@
 * Melhorias
    * Alteração para não permitir o parcelamento de contas cuja referência não tenha sido encerrada. (#168)
    * Alteração na funcionalidade de Manter Contas de um Conjunto de Imóveis,para alterar só os vencimentos das contas cujos vencimentos sejam menores que a nova data de vencimento. (#166)
-
 * Correções
    * Correção na geração de extratos com valores de acréscimo errados. (#167)
    * Correção na geração do registro Trailler do arquivo de Inclusão de Negativação. (#165)
