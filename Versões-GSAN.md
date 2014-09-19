@@ -1,3 +1,8 @@
+### **GSAN-6.5.1** (19/09/2014)
+* Correções
+   * Exibição do valor total de água sem rateio, para contas em histórico.
+   * Correção na geração de extratos com valores de acréscimo errados (#167)
+
 ### **GSAN-6.5.0** (15/09/2014)
 * Melhorias
    * Merge com a versão CAEMA e Refatoração da funcionalidade de Registrar Retorno do Movimento dos Negativadores. (#164)
