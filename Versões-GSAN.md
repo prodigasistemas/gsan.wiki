@@ -1,7 +1,12 @@
 ### **GSAN-6.5.1** (19/09/2014)
+* Melhorias
+   * Alteração para não permitir o parcelamento de contas cuja referência não tenha sido encerrada. (#168)
+   * Alteração na funcionalidade de Manter Contas de um Conjunto de Imóveis,para alterar só os vencimentos das contas cujos vencimentos sejam menores que a nova data de vencimento. (#166)
+
 * Correções
-   * Exibição do valor total de água sem rateio, para contas em histórico.
-   * Correção na geração de extratos com valores de acréscimo errados (#167)
+   * Correção na geração de extratos com valores de acréscimo errados. (#167)
+   * Correção na geração do registro Trailler do arquivo de Inclusão de Negativação. (#165)
+   * Correção do valor do rateio na 2via das contas, e exibição do valor total da conta na tela Consultar Imóvel. (#163)
 
 ### **GSAN-6.5.0** (15/09/2014)
 * Melhorias
