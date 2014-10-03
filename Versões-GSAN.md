@@ -6,6 +6,7 @@
 * Correções
   * Não permitir que pagamentos classificados pela recuperação de crédito sejam reclassificados (#176)
   * Correção no botão Gerar OS Fiscalização na tela de Análise de Leituras e Consumo (#175)
+  * Cálculo de leitura faturada com erro em imóveis com histórico de medição anterior com mais de 2 meses de diferença da referência atual (#172)
 
 
 
