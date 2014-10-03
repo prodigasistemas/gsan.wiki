@@ -1,6 +1,12 @@
 ### **GSAN-6.5.2** (03/10/2014)
+* Melhorias
+  * Não exibir botão Fiscalizar na tela de Análise do Recadastramento caso o imóvel seja NOVO (#174)
+  * OS de Recadastramento: Incluir as informações de Quadra, Setor Comercial e Local de Inst. de Ramal enhancement (#170)
+
 * Correções
   * Não permitir que pagamentos classificados pela recuperação de crédito sejam reclassificados (#176)
+  * Correção no botão Gerar OS Fiscalização na tela de Análise de Leituras e Consumo (#175)
+
 
 
 ### **GSAN-6.5.1** (19/09/2014)
