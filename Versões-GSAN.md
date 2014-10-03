@@ -1,3 +1,8 @@
+### **GSAN-6.5.2** (03/10/2014)
+* Correções
+  * Não permitir que pagamentos classificados pela recuperação de crédito sejam reclassificados (#176)
+
+
 ### **GSAN-6.5.1** (19/09/2014)
 * Melhorias
    * Alteração para não permitir o parcelamento de contas cuja referência não tenha sido encerrada. (#168)
