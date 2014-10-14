@@ -1,4 +1,4 @@
-### **GSAN-6.6.0 - Próxima Versão**
+### **GSAN-6.6.0 (Próxima Versão)**
 * Melhorias
   * Inclusão do campo Setor Comercial na tela de Consultar Arquivo Texto para Atualização Cadastral (#178)
 * Correções
