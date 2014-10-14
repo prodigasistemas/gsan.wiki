@@ -1,10 +1,8 @@
 ### **Próxima Versão**
 * Melhorias
   * Inclusão do campo Setor Comercial na tela de Consultar Arquivo Texto para Atualização Cadastral (#178)
-
 * Correções
   * Correção da pesquisa de Tipos de Serviço (Especificações) na tela de Inserir RA (#177)
-
 * Novas Funcionalidades
   * Criação do relatório de Relação de Imóveis por Rota do Recadastramento (#173)
 
@@ -13,7 +11,6 @@
 * Melhorias
   * Não exibir botão Fiscalizar na tela de Análise do Recadastramento caso o imóvel seja NOVO (#174)
   * OS de Recadastramento: Incluir as informações de Quadra, Setor Comercial e Local de Inst. de Ramal (#170)
-
 * Correções
   * Não permitir que pagamentos classificados pela recuperação de crédito sejam reclassificados (#176)
   * Correção no botão Gerar OS Fiscalização na tela de Análise de Leituras e Consumo (#175)
