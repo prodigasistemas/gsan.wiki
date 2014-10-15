@@ -2,7 +2,6 @@
 * Melhorias
   * Inclusão do campo Setor Comercial na tela de Consultar Arquivo Texto para Atualização Cadastral (#178)
 * Correções
-  * Correção da pesquisa de Tipos de Serviço (Especificações) na tela de Inserir RA (#177)
   * Remoção da validação das Coordenadas Geográficas do arquivo de retorno do Recadastramento (#181)
 * Novas Funcionalidades
   * Criação do relatório de Relação de Imóveis por Rota do Recadastramento (#173)
