@@ -1,4 +1,6 @@
 ### **GSAN-6.6.1 (17/10/2014)**
+* Correções
+  * Correção da funcionalidade de Alterar Vencimento de Conjunto de Contas (#183)
 * Novas Funcionalidades
   * Criação do Relatório de Receitas a Faturar (Sintético e Analítico) (#179)
 
