@@ -1,3 +1,8 @@
+### **GSAN-6.6.1 (17/10/2014)**
+* Novas Funcionalidades
+  *Criação do Relatório de Receitas a Faturar (Sintético e Analítico) #179
+
+
 ### **GSAN-6.6.0 (15/10/2014)**
 * Melhorias
   * Inclusão do campo Setor Comercial na tela de Consultar Arquivo Texto para Atualização Cadastral (#178)
