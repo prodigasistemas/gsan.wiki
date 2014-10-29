@@ -1,3 +1,9 @@
+### **Próxima Versão (6.6.2)**
+* Correções
+  * Correção do processo de Atualização Cadastral (#180)
+  * Não permitir o parcelamento de contas cuja referência não tenha sido faturada. (#168)
+
+
 ### **GSAN-6.6.1 (17/10/2014)**
 * Correções
   * Correção da funcionalidade de Alterar Vencimento de Conjunto de Contas (#183)
