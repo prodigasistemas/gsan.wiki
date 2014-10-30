@@ -2,6 +2,8 @@
 * Correções
   * Correção do processo de Atualização Cadastral (#180)
   * Não permitir o parcelamento de contas cuja referência não tenha sido faturada. (#168)
+* Melhorias
+  * Inclusão da Leitura de Instalação do Hidrômetro na funcionalidade de Consultar Imóvel. (#184)
 
 
 ### **GSAN-6.6.1 (17/10/2014)**
