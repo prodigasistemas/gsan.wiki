@@ -1,4 +1,4 @@
-### **Próxima Versão (6.6.2)**
+### **GSAN-6.6.2 (31/10/2014)**
 * Correções
   * Correção do processo de Atualização Cadastral (#180)
   * Não permitir o parcelamento de contas cuja referência não tenha sido faturada. (#168)
