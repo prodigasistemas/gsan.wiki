@@ -4,6 +4,7 @@
   * Não permitir o parcelamento de contas cuja referência não tenha sido faturada. (#168)
 * Melhorias
   * Inclusão da Leitura de Instalação do Hidrômetro na funcionalidade de Consultar Imóvel. (#184)
+  * Inclusão de contabilização da Recuperação de Crédito para pagamentos com Contas em Histórico. (#185)
 
 
 ### **GSAN-6.6.1 (17/10/2014)**
