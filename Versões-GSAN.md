@@ -1,3 +1,8 @@
+### **Próxima versão (6.6.3)**
+* Melhorias
+  * Inclusão de contabilização da Recuperação de Crédito para pagamentos com Contas em Histórico. (#185)
+
+
 ### **GSAN-6.6.2 (31/10/2014)**
 * Correções
   * Correção do processo de Atualização Cadastral (#180)
