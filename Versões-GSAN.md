@@ -1,4 +1,6 @@
 ### **Próxima versão (6.6.3)**
+* Correção
+  * Correção na funcionalidade de Manter RA que não está limpando os dados da consulta anterior. (#186)
 * Melhorias
   * Inclusão de contabilização da Recuperação de Crédito para pagamentos com Contas em Histórico. (#185)
 
