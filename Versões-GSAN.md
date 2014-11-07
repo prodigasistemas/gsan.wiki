@@ -1,4 +1,4 @@
-### **Próxima versão (6.6.3)**
+### **Gsan-6.6.3 (07/11/2014)**
 * Correção
   * Correção na funcionalidade de Manter RA que não está limpando os dados da consulta anterior. (#186)
   * Correção no processo de classificar pagamento. (#187)
