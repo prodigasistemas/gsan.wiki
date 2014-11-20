@@ -1,3 +1,12 @@
+### **Gsan-6.6.4 ONLINE (20/11/2014)**
+* Correção
+  * Correção na alteração/inclusão de Endereço de Correspondência na tela de Manter Cliente (#191)
+  * Correção na pesquisa de funcionário ao imprimir Termo de Parcelamento (#192)
+* Melhorias
+  * Inversão na ordenação da pesquisa de Processos Batch (#189)
+  * Não permitir gerar Movimento de Débito Automático para um grupo que ainda não tenha sido faturado (#190)
+
+
 ### **Gsan-6.6.3 (07/11/2014)**
 * Correção
   * Correção na funcionalidade de Manter RA que não está limpando os dados da consulta anterior. (#186)
