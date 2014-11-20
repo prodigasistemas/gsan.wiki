@@ -1,4 +1,4 @@
-### **Gsan-6.6.4 ONLINE (20/11/2014)**
+### **Gsan-6.6.4 Online (20/11/2014)**
 * Correção
   * Correção na alteração/inclusão de Endereço de Correspondência na tela de Manter Cliente (#191)
   * Correção na pesquisa de funcionário ao imprimir Termo de Parcelamento (#192)
