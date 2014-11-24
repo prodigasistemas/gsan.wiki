@@ -5,6 +5,7 @@
 * Melhorias
   * Inversão na ordenação da pesquisa de Processos Batch (#189)
   * Não permitir gerar Movimento de Débito Automático para um grupo que ainda não tenha sido faturado (#190)
+  * [24-11-2014] Alteracao do context root do operacional de GoperaWeb para gsan-operacional
 
 
 ### **Gsan-6.6.3 (07/11/2014)**
