@@ -1,3 +1,9 @@
+### **Gsan-6.6.5 (25/11/2014)**
+* Correção
+  * Correção no Manter Contas de um Conjunto de Imóveis por Grupo. (#193)
+  * Correção na contabilização da Recuperação de Crédito. (#194)
+
+
 ### **Gsan-6.6.4 Online (20/11/2014)**
 * Correção
   * Correção na alteração/inclusão de Endereço de Correspondência na tela de Manter Cliente (#191)
