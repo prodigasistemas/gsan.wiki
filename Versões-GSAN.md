@@ -1,3 +1,14 @@
+### **Gsan-6.6.6 (01/12/2014)**
+* Correção
+  * Não permitir alterar categoria de imóveis que estiverem em campo. (#199)
+  * Correção do cálculo da média para imóveis com leitura confirmada na análise do faturamento (#198)
+  * Corrigir consulta de imóvel na tela de Análise do Recadastramento (#195)
+
+* Melhoria
+  * Alteracao do valor default, para sim, do campo 'Com Valores de Debito e Credito Sem A Parcela Atual?', em Gsan -> Relatorios -> Cobranca -> R0990 - Relatorio Documentos (#197)
+  * Imprimir valores de rateio de contas em histórico (#196)
+
+
 ### **Gsan-6.6.5 (25/11/2014)**
 * Correção
   * Correção no Manter Contas de um Conjunto de Imóveis por Grupo. (#193)
