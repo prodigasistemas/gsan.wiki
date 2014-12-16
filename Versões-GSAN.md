@@ -1,3 +1,13 @@
+### **Gsan-6.6.7 (15/12/2014)**
+* Correção
+  * Correção no encerramento do Faturamento e Arrecadação mensal. (#203)
+
+* Melhoria
+  * Melhoria na legibilidade do relatório de Faturas Agrupadas. (#188)
+  * Alteração do valor default do campo Responsável para "Indicado na Conta" na tela de Consultar Débitos. (#200)
+  * Criação do processo para gerar Resumo do Receitas a Faturar no Encerrar Arrecadação Parte 2. (#201)
+  * Adição da data de inclusão do imóvel na Situação Especial de Faturamento no Consultar Imóvel. (#202)
+
 ### **Gsan-6.6.6 (01/12/2014)**
 * Correção
   * Não permitir alterar categoria de imóveis que estiverem em campo. (#199)
