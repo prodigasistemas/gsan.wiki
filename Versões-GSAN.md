@@ -1,3 +1,11 @@
+### **Gsan-6.6.8 (17/12/2014)**
+* Correção
+  * Correção do erro no processo de Atualização Cadastral ao inserir imagens. (#206)
+
+* Melhoria
+  * Melhoria para relacionar uma Operação à um Tipo de Serviço através do Manter ou Inserir Tipo de Serviço. (#205)
+
+
 ### **Gsan-6.6.7 (15/12/2014)**
 * Correção
   * Correção no encerramento do Faturamento e Arrecadação mensal. (#203)
