@@ -1,0 +1,1 @@
+Condições para faturamento antecipado:
