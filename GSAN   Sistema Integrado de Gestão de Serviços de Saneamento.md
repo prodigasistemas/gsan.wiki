@@ -1,5 +1,3 @@
-## Wiki
-
 Esse é o Wiki do GSAN, uma maneira colaborativa de documentarmos e informarmos tudo a respeito do projeto e facilitar que novos membros da comunidade GSAN tenham acesso e instruções que auxiliem na instalação, no entendimento, e no acompanhamento do projeto junto a outros desenvolvedores da comunidade.
 
 ## Projeto GSAN
