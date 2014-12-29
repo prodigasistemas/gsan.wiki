@@ -18,3 +18,17 @@ Exemplos: emissão do aviso de débito, emissão do aviso de corte, emissão do 
 Orienta a tomada de decisão para que que seja executada a ação de cobrança, atingindo um grupo específico de imóveis.
 
 São as normas que podem ser utilizadas pela empresa para efetuar a cobrança dos débitos dos clientes associados aos imóveis.
+
+### Comando de Ação de Cobrança
+
+Forma que a empresa direciona o cliente a efetuar o pagamento dos débitos.
+
+Permite comandar a execução da ação de cobrança e suas respectivas atividades, previamente cadastradas.
+
+* Tipo de Comando
+
+** Cronograma: As ações que são periodicamente efetuadas poderão ser previamente agendadas em um cronograma das atividades de cobrança. 
+
+** Eventual: Existem  atividades que podem ocorrer esporadicamente, sem a possibilidade de um planejamento. Exemplo: Emissão de comunicados.
+
+Após definir qual o tipo do comando, deve-se definir a ação e para qual grupo de cobrança.
