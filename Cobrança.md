@@ -25,10 +25,10 @@ Forma que a empresa direciona o cliente a efetuar o pagamento dos débitos.
 
 Permite comandar a execução da ação de cobrança e suas respectivas atividades, previamente cadastradas.
 
-* Tipo de Comando
+Os comandos se dividem em dois tipos:
 
-** Cronograma: As ações que são periodicamente efetuadas poderão ser previamente agendadas em um cronograma das atividades de cobrança. 
+* Cronograma: As ações que são periodicamente efetuadas poderão ser previamente agendadas em um cronograma das atividades de cobrança. 
 
-** Eventual: Existem  atividades que podem ocorrer esporadicamente, sem a possibilidade de um planejamento. Exemplo: Emissão de comunicados.
+* Eventual: Existem  atividades que podem ocorrer esporadicamente, sem a possibilidade de um planejamento. Exemplo: Emissão de comunicados.
 
 Após definir qual o tipo do comando, deve-se definir a ação e para qual grupo de cobrança.
