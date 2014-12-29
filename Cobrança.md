@@ -8,16 +8,16 @@ A responsabilidade pelo débito pode ser atribuída ao inquilino, proprietário 
 
 ## Funcionalidades
 
-### Ação de Cobrança
-Define as situações de cobrança para um imóvel, visando flexibilizar as condições firmadas entre a empresa e os consumidores.
-
-Exemplos: emissão do aviso de débito, emissão do aviso de corte, emissão do aviso de tamponamento, corte administrativo, corte físico, supressão parcial, supressão total, tamponamento do esgoto, registro no SPC, registro no SERASA e cartas de comunicação de cobrança bancária.
-
 ### Critérios de Cobrança
 
 Orienta a tomada de decisão para que que seja executada a ação de cobrança, atingindo um grupo específico de imóveis.
 
 São as normas que podem ser utilizadas pela empresa para efetuar a cobrança dos débitos dos clientes associados aos imóveis.
+
+### Ação de Cobrança
+Define as situações de cobrança para um imóvel, visando flexibilizar as condições firmadas entre a empresa e os consumidores.
+
+Exemplos: emissão do aviso de débito, emissão do aviso de corte, emissão do aviso de tamponamento, corte administrativo, corte físico, supressão parcial, supressão total, tamponamento do esgoto, registro no SPC, registro no SERASA e cartas de comunicação de cobrança bancária.
 
 ### Comando de Ação de Cobrança
 
