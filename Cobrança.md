@@ -8,11 +8,13 @@ A responsabilidade pelo débito pode ser atribuída ao inquilino, proprietário 
 
 ## Atividades previstas
 Compreende as atividades de responsabilidade da área de cobrança de uma empresa de saneamento de água e esgoto:
-* Controle dos documentos que não foram entregues aos clientes no prazo;
-* Controle os imóveis cujo responsável pelos pagamentos das contas mensais é um cliente responsável, ao invés do proprietário ou até mesmo do usuário do ambiente físico;
-* Monitoramento das ações de cobranças que podem ser efetuadas, como extrato de débito, avisa de corte, corte administrativo, corte físico, supressão, tamponamento, cobrança administrativa, cobrança judicial, fiscalização, entre outras;
-* Estabelecimento do ciclo de cobrança por grupos de clientes e a definição dos critérios de cobrança, por exemplo: regiões, valor do débito, quantidade de documentos em atraso;
-* O parcelamento de débito é uma operação efetuada no intuito de possibilitar a quitação do débito por parte do cliente. Este efetuará um pagamento no valor da entrada do acordo, o valor do saldo a ser pago deverá ser atualizado de acordo com os índices monetários, e também serão cobrados juros. Assim, o valor será parcelado facilitando o pagamento completo do débito;
+* Controle dos documentos que não foram entregues aos clientes no prazo
+* Controle os imóveis cujo responsável pelos pagamentos das contas mensais é um cliente responsável, ao invés do proprietário ou até mesmo do usuário do ambiente físico
+* Monitoramento das ações de cobranças que podem ser efetuadas, como extrato de débito, avisa de corte, corte administrativo, corte físico, supressão, tamponamento, cobrança administrativa, cobrança judicial, fiscalização, entre outras
+* Estabelecimento do ciclo de cobrança por grupos de clientes e a definição dos critérios de cobrança, por exemplo: regiões, valor do débito, quantidade de documentos em atraso
+* O parcelamento de débito é uma operação efetuada no intuito de possibilitar a quitação do débito por parte do cliente. Este efetuará um pagamento no valor da entrada do acordo, o valor do saldo a ser pago deverá ser atualizado de acordo com os índices monetários, e também serão cobrados juros. Assim, o valor será parcelado facilitando o pagamento completo do débito
+* Transferência de débitos entre os imóveis, desde que seja autorizado por um usuário responsável pela operação
+* Controle dos pagamentos antecipados referentes a financiamentos e parcelamentos
 
 ## O que compõe a cobrança
 
@@ -69,5 +71,4 @@ Deve existir
 2. todos os registros de CobrancaAcaoAtividadeCronograma devem ter data de realizacao nula
 3. Atividade não possuir predecessora
    ou se possuir, que a predecessora tenha registro em CobrancaAcaoAtividadeCronograma, mas que data de realizacao NÃO seja nula
-
 
