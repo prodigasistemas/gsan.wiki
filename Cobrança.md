@@ -55,7 +55,7 @@ Os comandos se dividem em dois tipos:
 
 Para criar o comando de cobrança baseado em um cronograma, primeiramente, é necessário definir o grupo e a referência desta cobrança.
 
-Estas duas informações são recuperadas no cadastro de Cronogramas de Cobrança
+Estas duas informações são recuperadas no cadastro de [Cronogramas de Cobrança](https://github.com/prodigasistemas/gsan/wiki/Cobrança#cronograma-de-cobrança)
 
 Após definir qual o tipo do comando, deve-se definir a ação e para qual grupo de cobrança.
 
