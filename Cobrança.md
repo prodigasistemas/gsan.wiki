@@ -6,7 +6,7 @@ O início das atividades da cobrança ocorre quando o documento faturado, seja u
 
 A responsabilidade pelo débito pode ser atribuída ao inquilino, proprietário ou outro responsável, como também é permitido transferências de débitos e parcelamentos através de cartões de créditos, notas promissórias, boleto bancário e etc.
 
-## Funcionalidades
+## O que compõe a cobrança
 
 ### Critérios de Cobrança
 
@@ -32,3 +32,8 @@ Os comandos se dividem em dois tipos:
 * Eventual: Existem  atividades que podem ocorrer esporadicamente, sem a possibilidade de um planejamento. Exemplo: Emissão de comunicados.
 
 Após definir qual o tipo do comando, deve-se definir a ação e para qual grupo de cobrança.
+
+## Cronograma de Cobrança
+Um cronograma de cobrança é direcionado a um grupo em referência específica.
+
+Além disso, são estabelecidas as ações e as atividades com as datas prováveis para realização.
