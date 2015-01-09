@@ -1,3 +1,7 @@
+### **Gsan-6.6.9 (09/01/2015)**
+* Correções
+  * Correção para atualizar corretamente a quantidade de economias dos imóveis no processo de Atualização Cadastral. (#207)
+
 ### **Gsan-6.6.8 (17/12/2014)**
 * Correção
   * Correção do erro no processo de Atualização Cadastral ao inserir imagens. (#206)
