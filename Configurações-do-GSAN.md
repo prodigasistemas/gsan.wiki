@@ -1,0 +1,1 @@
+Configurar o parâmetro emitirContaCodigoFebraban;
