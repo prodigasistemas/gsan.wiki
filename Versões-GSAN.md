@@ -1,6 +1,9 @@
-### **Gsan-6.6.10 (Próxima Versão)**
+### **Gsan-6.6.11 (Próxima Versão)**
 * Correções
   * Correção no processo de Atualização Cadastral que estava duplicando Registros de Atendimento. (#208)
+
+### **Gsan-6.6.10 (10/02/2015)**
+* Correções
   * Correção do problema no batch para finalizar funcionalidades iniciadas. (#209)
 
 ### **Gsan-6.6.9 (09/01/2015)**
