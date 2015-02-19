@@ -1,6 +1,11 @@
+### **Gsan-6.6.10 (Próxima Versão)**
+* Correções
+  * Correção no processo de Atualização Cadastral que estava duplicando Registros de Atendimento. (#208)
+  * Correção do problema no batch para finalizar funcionalidades iniciadas. (#209)
+
 ### **Gsan-6.6.9 (09/01/2015)**
 * Melhoria
-  * Alteração no fluxo de contabilização do Aviso Bancário.(#182)
+  * Alteração no fluxo de contabilização do Aviso Bancário. (#182)
 * Correções
   * Correção para atualizar corretamente a quantidade de economias dos imóveis no processo de Atualização Cadastral. (#207)
 
