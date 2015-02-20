@@ -1,4 +1,4 @@
-### **Gsan-6.6.11 (Próxima Versão)**
+### **Gsan-6.6.11 (20/02/2015)**
 * Correções
   * Correção no processo de Atualização Cadastral que estava duplicando Registros de Atendimento. (#208)
   * Correção no Relatório de Imóveis por Período e Situação da Atualização Cadastral. (#210)
