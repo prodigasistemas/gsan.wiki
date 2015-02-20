@@ -1,8 +1,9 @@
 ### **Gsan-6.6.11 (Próxima Versão)**
 * Correções
-  * Correção parcial do Crédito Residual.
   * Correção no processo de Atualização Cadastral que estava duplicando Registros de Atendimento. (#208)
   * Correção no Relatório de Imóveis por Período e Situação da Atualização Cadastral. (#210)
+  * Correção do Manter Conta de um Conjunto de Imóveis para a situação de Débito Automático. (#211)
+  * Correção parcial do Crédito Residual.
 
 ### **Gsan-6.6.10 (11/02/2015)**
 * Correções
