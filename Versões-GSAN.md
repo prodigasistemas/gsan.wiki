@@ -1,3 +1,7 @@
+### Próxima versão
+* Melhoria
+  * ALteração na tela de 'Consultar Débitos' quando a preenchimento de cliente superior. (#212)
+
 ### **Gsan-6.6.11 (20/02/2015)**
 * Correções
   * Correção no processo de Atualização Cadastral que estava duplicando Registros de Atendimento. (#208)
