@@ -1,6 +1,8 @@
 ### Próxima versão
 * Melhoria
   * Alteração na tela de 'Consultar Débitos' quando a preenchimento de cliente superior. (#212)
+* Correções
+  * Correção na mensagem de quitação de débitos da segunda via de contas. (#215)
 
 ### **Gsan-6.6.11 (20/02/2015)**
 * Correções
