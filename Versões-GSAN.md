@@ -1,4 +1,4 @@
-### Próxima versão
+### **Gsan-6.6.12 (25/03/2015)**
 * Melhoria
   * Alteração na tela de 'Consultar Débitos' quando a preenchimento de cliente superior. (#212)
 * Correções
