@@ -1,5 +1,9 @@
 ### **Gsan-6.6.12 (25/03/2015)**
 * Melhoria
+  * Adição de filtro no Consultar Movimento do Recadastramento. (#218)
+
+### **Gsan-6.6.12 (25/03/2015)**
+* Melhoria
   * Alteração na tela de 'Consultar Débitos' quando a preenchimento de cliente superior. (#212)
 * Correções
   * Correção na mensagem de quitação de débitos da segunda via de contas. (#215)
