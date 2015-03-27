@@ -1,4 +1,4 @@
-### **Gsan-6.6.12 (25/03/2015)**
+### **Próxima Versão**
 * Melhoria
   * Adição de filtro no Consultar Movimento do Recadastramento. (#218)
 
