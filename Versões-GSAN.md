@@ -1,6 +1,11 @@
 ### **Próxima Versão**
 * Melhoria
   * Adição de filtro no Consultar Movimento do Recadastramento. (#218)
+*Correção
+  * Correção ao carregar arquivos do Recadastramento para setar corretamente o ClienteTipo de ClienteRetorno. (#220)
+  * Correção para não permitir que o processo de Atualização Cadastral atualize informações da situação da ligação de água e esgoto. (#221)
+  * Correção para o problema de transmissão de alguns imóveis sem os dados de retorno. (#222)
+  * Correção para não permitir que imóveis com ocorrências que não permitam atualização sejam atualizados na funcionalidade Aprovação em Lote. (#223)
 
 ### **Gsan-6.6.12 (25/03/2015)**
 * Melhoria
