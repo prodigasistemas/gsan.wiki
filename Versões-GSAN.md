@@ -1,7 +1,7 @@
 ### **Próxima Versão**
 * Melhoria
   * Adição de filtro no Consultar Movimento do Recadastramento. (#218)
-*Correção
+* Correção
   * Correção ao carregar arquivos do Recadastramento para setar corretamente o ClienteTipo de ClienteRetorno. (#220)
   * Correção para não permitir que o processo de Atualização Cadastral atualize informações da situação da ligação de água e esgoto. (#221)
   * Correção para o problema de transmissão de alguns imóveis sem os dados de retorno. (#222)
