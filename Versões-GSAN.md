@@ -1,6 +1,7 @@
 ### **Gsan-6.6.13 (06/04/2015 - Online / 08/04/2015 - Batch)**
 * Melhoria
   * Adição de filtro no Consultar Movimento do Recadastramento. (#218)
+  * Adequar a referência arrecadação dos avisos bancários para refletir a referência dos pagamentos. (#219) Obs.: Essa melhoria foi para produção no dia 01/04/2015 as 12h. 
 * Correção
   * Correção ao carregar arquivos do Recadastramento para setar corretamente o ClienteTipo de ClienteRetorno. (#220)
   * Correção para não permitir que o processo de Atualização Cadastral atualize informações da situação da ligação de água e esgoto. (#221)
