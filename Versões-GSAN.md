@@ -1,4 +1,4 @@
-### **Gsan-6.6.13.2 - Online (09/04/2015)**
+### **Gsan-6.6.13.2 - Online (15/04/2015)**
 * Melhoria
   * Incluir na aba débitos do consultar imóvel informação do valor e quantidade de débitos pretéritos.(#224)
 
