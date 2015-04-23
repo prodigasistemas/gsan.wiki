@@ -1,6 +1,9 @@
 ###Próxima versão
 * Melhoria
   * Inclusão de logs no Efetuar Parcelamento de Débitos (#225)
+  * Adição de mensagem de débito nas contas para impressão térmica. (#227)
+* Correção
+  * Correção na máscara dos campos de coordenadas em Inserir e Manter Imóvel. (#226)
 
 ### **Gsan-6.6.13.2 - Online (15/04/2015)**
 * Melhoria
