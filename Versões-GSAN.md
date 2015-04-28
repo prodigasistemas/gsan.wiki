@@ -1,4 +1,4 @@
-###Próxima versão
+### **Gsan-6.6.14 (28/04/2015)**
 * Melhoria
   * Inclusão de logs no Efetuar Parcelamento de Débitos (#225)
   * Adição de mensagem de débito nas contas para impressão térmica. (#227)
