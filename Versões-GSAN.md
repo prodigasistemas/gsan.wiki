@@ -1,3 +1,7 @@
+### **Gsan-6.6.15 BATCH (11/05/2015)**
+* Correção
+  * Correção do erro de imagens no processo de Atualização Cadastral. (#238)
+
 ### **Gsan-6.6.14 (28/04/2015)**
 * Melhoria
   * Inclusão de logs no Efetuar Parcelamento de Débitos (#225)
