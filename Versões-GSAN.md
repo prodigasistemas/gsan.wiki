@@ -2,7 +2,11 @@
 * Correção
   * Correção do erro de imagens no processo de Atualização Cadastral. (#238)
   * Correção para impedir que RAs geralmente durante do processo de atualização cadastral sejam apagadas indevidamente.(#240)
+  * Correção na pesquisa de imóveis da aprovação em lote do Recadastramento. (#241)
   * Correção de exibição de débitos pretéritos (#242)
+  * Correção de inconsistência na apresentação de débitos pretéritos. (#232)
+* Melhoria
+  * Inclusão de novo lançamento item na contabilização do bônus social. (#231)
 
 ### **Gsan-6.6.15 BATCH (11/05/2015)**
 * Correção
