@@ -1,3 +1,8 @@
+### **Gsan-6.6.15.1 **
+* Correção
+  * Correção do erro de imagens no processo de Atualização Cadastral. (#238)
+  * Correção para impedir que RAs geralemnte durante do processo de atualização cadastral sejam apagadas indevidamente.
+
 ### **Gsan-6.6.15 BATCH (11/05/2015)**
 * Correção
   * Correção do erro de imagens no processo de Atualização Cadastral. (#238)
