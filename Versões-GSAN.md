@@ -1,4 +1,4 @@
-### **Gsan-6.6.15.1**
+### **Gsan-6.6.16**
 * Correção
   * Correção do erro de imagens no processo de Atualização Cadastral. (#238)
   * Correção para impedir que RAs geralmente durante do processo de atualização cadastral sejam apagadas indevidamente.(#240)
@@ -8,7 +8,7 @@
 * Melhoria
   * Inclusão de novo lançamento item na contabilização do bônus social. (#231)
 
-### **Gsan-6.6.15 BATCH (11/05/2015)**
+### **Gsan-6.6.15 Batch (11/05/2015)**
 * Correção
   * Correção do erro de imagens no processo de Atualização Cadastral. (#238)
 
