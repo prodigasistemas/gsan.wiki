@@ -7,6 +7,7 @@
   * Correção de inconsistência na apresentação de débitos pretéritos. (#232)
 * Melhoria
   * Inclusão de novo lançamento item na contabilização do bônus social. (#231)
+  * Nova funcionalidade para contabilizar a quantidade de documentos da Impressão Térmica. (#230)
 
 ### **Gsan-6.6.15 Batch (11/05/2015)**
 * Correção
