@@ -10,6 +10,7 @@
   * Nova funcionalidade para contabilizar a quantidade de documentos da Impressão Térmica. (#230)
   * Incluir usuario nos imoveis aprovados em lote (#245)
   * Vinculacao do usuario no cadastro de RA (#244)
+  * Adição de logs no processamento do Credito a Realizar(#247)
 
 ### **Gsan-6.6.15 Batch (11/05/2015)**
 * Correção
