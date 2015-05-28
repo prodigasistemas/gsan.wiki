@@ -5,6 +5,7 @@
   * Correção na pesquisa de imóveis da aprovação em lote do Recadastramento. (#241)
   * Correção de exibição de débitos pretéritos (#242)
   * Correção de inconsistência na apresentação de débitos pretéritos. (#232)
+  * Correção nos extratos emitidos pelo Consultar Imóvel, Consultar Débitos por Imóvel e Parcelamento. (#249) (6.6.16.1 Online)
 * Melhoria
   * Inclusão de novo lançamento item na contabilização do bônus social. (#231)
   * Nova funcionalidade para contabilizar a quantidade de documentos da Impressão Térmica. (#230)
