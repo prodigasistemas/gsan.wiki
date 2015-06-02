@@ -1,3 +1,7 @@
+### **Próxima versão**
+* Correção
+  * Problema de cache na visualização dos créditos. (#252)
+ 
 ### **Gsan-6.6.16 (27/05/2015 18:10 - Online | 28/05/2015 09:25 - Batch)**
 * Correção
   * Correção do erro de imagens no processo de Atualização Cadastral. (#238)
