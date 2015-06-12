@@ -1,6 +1,12 @@
-### **Próxima versão**
+### **Gsan-6.7.0 (em homologação)**
+* Melhoria
+  * Novo relatório de Resumo de Créditos dos Avisos Bancários. (#248)
+
+### **Gsan-6.6.17 (09/06/2015)**
 * Correção
   * Problema de cache na visualização dos créditos. (#252)
+  * Ajuste na tela de Consultar Débitos no campo Responsável. (#251)
+  * Créditos realizados de contas retificadas são apagados no fechamento do faturamento. (#250)
  
 ### **Gsan-6.6.16 (27/05/2015 18:10 - Online | 28/05/2015 09:25 - Batch)**
 * Correção
