@@ -1,8 +1,10 @@
-### **Gsan-6.7.0 (Próxima versão)**
+### **Gsan-6.7.0 (19/06/2015)**
 * Melhoria
   * Novo relatório de Resumo de Créditos dos Avisos Bancários. (#248)
 * Correção:
   * Erro ao emitir Relatório de Débito Cobrado na Conta. (#254)
+  * Erro ao inserir Anormalidade de Leitura. (#255)
+  * Erro ao obter Mensagem de Quitação de Débitos para Segunda Via de Conta. (#256)
 
 ### **Gsan-6.6.17 (09/06/2015)**
 * Correção
