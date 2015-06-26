@@ -1,3 +1,7 @@
+### **Próxima Versão**
+* Correções
+  * Correções nas telas de Extrato, Consultar e Simulador de Débitos. (#257)
+
 ### **Gsan-6.7.0 (19/06/2015)**
 * Melhoria
   * Novo relatório de Resumo de Créditos dos Avisos Bancários. (#248)
