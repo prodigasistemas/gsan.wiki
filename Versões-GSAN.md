@@ -1,4 +1,6 @@
 ### **Próxima Versão**
+
+### **Gsan-6.7.1 (26/06/2015)**
 * Correções
   * Correções nas telas de Extrato, Consultar e Simulador de Débitos. (#257)
 
