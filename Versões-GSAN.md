@@ -1,4 +1,6 @@
 ### [Gsan-6.7.2 (06/07/2015)](https://github.com/prodigasistemas/gsan/issues?q=milestone%3A6.7.2+is%3Aclosed)
+* Correções
+  * Correção na funcionalidade de processar pagamento com diferença de ate 2 reais. #258
 
 ### **Gsan-6.7.1 (26/06/2015)**
 * Correções
