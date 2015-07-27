@@ -1,5 +1,5 @@
 
-### [Gsan-6.7.3 (27/07/2015) (https://github.com/prodigasistemas/gsan/issues?q=is%3Aissue+milestone%3A%22Vers%C3%A3o+6.7.3%22+is%3Aclosed)
+### [Gsan-6.7.3 (27/07/2015)] (https://github.com/prodigasistemas/gsan/issues?q=is%3Aissue+milestone%3A%22Vers%C3%A3o+6.7.3%22+is%3Aclosed)
 
 ### [Gsan-6.7.2 Batch (08/07/2015) | Online (23/07/2015)](https://github.com/prodigasistemas/gsan/issues?q=milestone%3A%22Versão+6.7.2%22)
 
