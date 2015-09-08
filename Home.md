@@ -21,3 +21,7 @@ O GSAN é um software é livre e foi desenvolvido e disponibilizado pelo Minist�
 ## Processos de Desenvolvimento
 
 * [Criação de Migração de Dados](https://github.com/prodigasistemas/gsan/wiki/Criando-Migra%C3%A7%C3%B5es-na-Base-de-Dados)
+
+## Instruções de Instalação do GSAN
+
+* [Instalação GSAN](https://github.com/prodigasistemas/gsan/wiki/InstalacaoGSAN)
