@@ -20,7 +20,7 @@ sudo service jenkins start
 
 sudo usermod -a -G jenkins suporte # adiciona o usuario suporte ao grupo jenkins
 
-# no navegador: http://<ip-do-servidor>:8085/pluginManager/
+# no navegador: http://[ip-do-servido]:8085/pluginManager/
 - Atualizar todos os plugins
 - Instalar os plugins:
   https://wiki.jenkins-ci.org/display/JENKINS/GitLab+Plugin
@@ -40,15 +40,15 @@ ssh-keygen
 
 cat /var/lib/jenkins/.ssh/id_rsa.pub
 
-[ ssh <servidor-de-homologacao>, ssh <servidor-de-producao> ]
+[ ssh [servidor-de-homologacao], ssh [servidor-de-producao] ]
 
 sudo su - jenkins
 
-echo "<CHAVE SSH PUBLICA DO USUARIO JENKINS>" >> .ssh/authorized_keys
+echo "[CHAVE SSH PUBLICA DO USUARIO JENKINS]" >> .ssh/authorized_keys
 
 # Habilitar segurança
 
-http://<ip-do-servidor>:8085/configureSecurity/
+http://[ip-do-servidor]:8085/configureSecurity/
 
 Marcar: Habilitar segurança
 
@@ -63,11 +63,11 @@ Adicionar o usuário jenkins e marcar todas as permissões para ele
 Obs.: Ao salvar ele pedirá para cadastrar o novo usuário jenkins, e informe uma senha
 
 # Configurações globais do Jenkins
-http://<ip-do-servidor>:8085/configure
+http://[ip-do-servidor]:8085/configure
 
 Jenkins Location
-URL do Jenkins: http://jenkins.<ip-do-servidor>/
-Endereço de e-mail do administrador do sistema: <e-mail-do-admin>
+URL do Jenkins: http://jenkins.[ip-do-servidor]/
+Endereço de e-mail do administrador do sistema: [email-do-admin]
 
 JDK
 Nome: jdk8
@@ -77,11 +77,11 @@ Nome: jdk6
 JAVA_HOME: /usr/lib/jvm/java-6
 
 Notificação de E-mail
-Servidor SMTP: mail.<dominio>
+Servidor SMTP: mail.[dominio]
 
 Clicar no ‘botão Avançado’
 Marcar o checkbox ‘Usar autenticação SMTP’
-Nome do Usuário: <usuario>
+Nome do Usuário: [usuario]
 Senha: ‘senha do usuário redmine fornecida’
 Porta SMTP: 25
 
@@ -108,7 +108,7 @@ sudo apt-get install postgresql postgresql-contrib postgresql-server-dev-9.3
 
 sudo -u postgres psql
 
-alter user postgres with encrypted password '<senha>';
+alter user postgres with encrypted password '[senha]';
 
 \q
 
@@ -119,9 +119,9 @@ sudo service postgresql restart
 
 # Importar o banco de testes do gsan no postgresql
 
-scp gsan_test.backup <ip-do-servidor>:~
+scp gsan_test.backup [usuario@ip-do-servidor]:~
 
-ssh <servidor>
+ssh [usuario@ip-do-servidor]
 
 sudo su - postgres
 
@@ -148,7 +148,7 @@ vim /etc/nginx/conf.d/jenkins.conf
 
 server {
 	listen 80;
-	server_name jenkins.<dominio>;
+	server_name jenkins.[dominio];
 
 	access_log        	/var/log/nginx/jenkins.access.log;
 	error_log         	/var/log/nginx/jenkins.error.log;
@@ -163,7 +163,7 @@ server {
   		proxy_pass      	http://localhost:8085;
   		proxy_read_timeout  90;
 
-  		proxy_redirect  	http://localhost:8085 http://jenkins.<dominio>;
+  		proxy_redirect  	http://localhost:8085 http://jenkins.[dominio];
 	}
 }
 
@@ -175,7 +175,7 @@ http://doc.gitlab.com/ee/integration/jenkins.html
 http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
 
 # Adicionar credenciais do usuário jenkins
-http://jenkins.cosanpa.pa.gov.br/credential-store/domain/_/newCredentials
+http://jenkins.[dominio]/credential-store/domain/_/newCredentials
 Kind: SSH Username with private key
 Scope: Global (Jenkins, nodes, items, all child items, etc)
 Username: jenkins
@@ -190,9 +190,7 @@ sudo adduser jenkins
 sudo passwd jenkins # troque a senha
 
 sudo usermod -a -G acesso jenkins
-
 sudo usermod -a -G jboss jenkins
-
 sudo usermod -a -G jenkins jboss
 
 sudo service sshd restart
@@ -357,15 +355,15 @@ sudo apt-get install zip ant maven2
 
 sudo su - jenkins
 
-ssh -p <porta-ssh> jenkins@<ip-do-servidor> 'mkdir .ssh'
+ssh -p [porta-ssh] jenkins@<ip-do-servidor> 'mkdir .ssh'
 
-scp -P <porta-ssh> .ssh/id_rsa.pub jenkins@<ip-do-servidor>:~/.ssh/authorized_keys
+scp -P [porta-ss] .ssh/id_rsa.pub jenkins@[ip-do-servidor]:~/.ssh/authorized_keys
 
-ssh -p <porta-ssh> jenkins@<ip-do-servidor> 'chmod 700 .ssh'
+ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'chmod 700 .ssh'
 
-ssh -p <porta-ssh> jenkins@<ip-do-servidor> 'chmod 600 .ssh/*'
+ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'chmod 600 .ssh/*'
 
-ssh -p <porta-ssh> jenkins@<ip-do-servidor> 'ls -a' # para testar o acesso sem senha
+ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'ls -a' # para testar o acesso sem senha
 
 # Criar diretório de libs do jboss no CI
 
