@@ -1,0 +1,1 @@
+http://www.redmine.org/projects/redmine/wiki/RedmineInstall
