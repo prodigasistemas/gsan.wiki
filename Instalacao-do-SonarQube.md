@@ -1,0 +1,128 @@
+Sonar WebApp
+
+http://docs.sonarqube.org/display/SONAR/Installing
+
+# Instalação
+http://sonar-pkg.sourceforge.net/
+
+sudo su -
+
+echo "deb http://downloads.sourceforge.net/project/sonar-pkg/deb binary/" > /etc/apt/sources.list.d/sonar.list
+
+exit
+
+sudo apt-get install sonar # instala em /opt/sonar
+
+# Configurar o usuário no mysql
+
+mysql -u [usuario] -p # informar a senha do usuario
+
+CREATE USER 'sonar'@'localhost' IDENTIFIED BY 'sonar';
+
+GRANT ALL PRIVILEGES ON *.* TO 'sonar'@'localhost' WITH GRANT OPTION;
+
+exit
+
+mysql -u sonar -p # senha: sonar
+
+create database sonar;
+
+exit
+
+# Configurar o acesso ao banco de dados
+sudo vim /opt/sonar/conf/sonar.properties
+
+sonar.jdbc.username=sonar
+sonar.jdbc.password=sonar
+
+sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
+
+sudo update-rc.d sonar defaults
+
+sudo service sonar restart
+
+http://[ip-do-servidor]:9000/
+
+user: admin
+password: admin
+
+http://[ip-do-servidor]:9000/account/index
+
+senha alterada para: [nova-senha]
+
+sudo vim /etc/nginx/conf.d/sonar.conf
+
+server {
+	listen 80;
+	server_name sonar.[dominio];
+
+	access_log      	/var/log/nginx/sonar.access.log;
+	error_log         	/var/log/nginx/sonar.error.log;
+
+	location / {
+  	proxy_set_header    	Host $host;
+  	proxy_set_header    	X-Real-IP $remote_addr;
+  	proxy_set_header    	X-Forwarded-For $proxy_add_x_forwarded_for;
+  	proxy_set_header    	X-Forwarded-Proto $scheme;
+
+  	# Fix the "It appears that your reverse proxy set up is broken" error.
+  	proxy_pass               http://localhost:9000;
+  	proxy_read_timeout  90;
+
+  	proxy_redirect  	http://localhost:9000 http://sonar.[dominio];
+	}
+}
+
+sudo service nginx restart
+
+# Se perder a senha de admin, entre no banco e a resete
+
+update users set crypted_password = '88c991e39bb88b94178123a849606905ebf440f5', salt='6522f3c5007ae910ad690bb1bdbf264a34884c6d' where login = 'admin'
+
+Sonar Runner
+
+http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Runner
+
+ssh [usuario@ip-do-servidor] 
+
+wget http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/sonar-runner-dist-2.4.zip
+
+unzip sonar-runner-dist-2.4.zip
+
+sudo mv sonar-runner-2.4 /opt/sonar-runner
+
+vim /opt/sonar-runner/conf/sonar-runner.properties
+
+sonar.host.url=http://localhost:9000
+
+sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&amp;characterEncoding=utf8
+
+sonar.jdbc.username=sonar
+sonar.jdbc.password=sonar
+
+sonar.login=admin
+sonar.password=‘senha do usuário admin fornecida’
+
+http://docs.sonarqube.org/display/SONAR/Analyzing+with+SonarQube+Runner
+
+Settings
+http://sonar.[dominio]/settings?category=general&subcategory=general
+  Server base URL: http://sonar.[dominio]
+  Clicar no botão ‘Save General Settings’
+
+http://sonar.[dominio]/settings?category=general&subcategory=email
+  SMTP host: smtp.[dominio]
+  SMTP port: 25
+  SMTP username: [usuario]
+  SMTP password: ‘[senha do usuário fornecida]’
+  From address: noreply@[dominio]
+  Clicar no botão ‘Save Email Settings’
+
+http://sonar.[dominio]/settings?category=security
+  Allow users to sign up online: true (Se desejar que usuários se cadastrem)
+
+http://sonar.[dominio]/users
+  Para cadastrar usuários
+
+http://sonar.[dominio]/updatecenter
+  Para instalar plugins no sonar
