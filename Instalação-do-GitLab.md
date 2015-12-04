@@ -2,7 +2,7 @@ https://about.gitlab.com/downloads/#ubuntu1404
 
 OBS.: Liberar portas 80 e 443 no firewall do servidor
 
-ssh <servidor>
+ssh [usuario@ip-do-servidor]
 
 sudo apt-get install curl openssh-server ca-certificates sendmail
 
@@ -29,12 +29,12 @@ sudo chown www-data.www-data /etc/nginx/ssl
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/gitlab.key -out /etc/nginx/ssl/gitlab.crt
 
 Country Name (2 letter code) [AU]: BR
-State or Province Name (full name) [Some-State]: <estado>
-Locality Name (eg, city) []: <cidade>
-Organization Name (eg, company) [Internet Widgits Pty Ltd]: <nome da companhia>
+State or Province Name (full name) [Some-State]: [estado]
+Locality Name (eg, city) []: [cidade]
+Organization Name (eg, company) [Internet Widgits Pty Ltd]: [nome da companhia]
 Organizational Unit Name (eg, section) []:
-Common Name (e.g. server FQDN or YOUR name) []: gitlab.<domínio>
-Email Address []: <e-mail>
+Common Name (e.g. server FQDN or YOUR name) []: gitlab.[domínio]
+Email Address []: [e-mail]
 
 sudo chmod 700 /etc/nginx/ssl
 
@@ -55,15 +55,15 @@ sudo vim /etc/gitlab/gitlab.rb
 
 # Desativar o nginx embarcado para usar o do servidor
 gitlab_rails['internal_api_url'] = 'http://127.0.0.1:8080' # url do unicorn
-gitlab_rails['gitlab_host'] = 'gitlab.<domínio>'
+gitlab_rails['gitlab_host'] = 'gitlab.[domínio]'
 gitlab_rails['gitlab_https'] = true
 gitlab_rails['gitlab_port'] = 443
 
 gitlab_rails['gitlab_email_enabled'] = true
-gitlab_rails['gitlab_email_from'] = 'gitlab@<domínio>'
+gitlab_rails['gitlab_email_from'] = 'gitlab@[domínio]'
 gitlab_rails['gitlab_email_display_name'] = 'gitlab'
 
-gitlab_rails['gitlab_shell_ssh_port'] = <número da porta ssh utilizada>
+gitlab_rails['gitlab_shell_ssh_port'] = [número da porta ssh utilizada]
 
 unicorn['socket'] = '/sockets/gitlab.socket'
 
@@ -76,11 +76,11 @@ postgresql['shared_buffers'] = "2GB"
 # Configurar o envio de e-mail via SMTP
 https://gitlab.com/gitlab-org/omnibus-gitlab/blob/master/doc/settings/smtp.md
 gitlab_rails['smtp_enable'] = true
-gitlab_rails['smtp_address'] = "smtp.<domínio>"
+gitlab_rails['smtp_address'] = "smtp.[domínio]"
 gitlab_rails['smtp_port'] = 25
-gitlab_rails['smtp_user_name'] = "<usuário>"
-gitlab_rails['smtp_password'] = "<senha>"
-gitlab_rails['smtp_domain'] = "<domínio>"
+gitlab_rails['smtp_user_name'] = "[usuário]"
+gitlab_rails['smtp_password'] = "[senha]"
+gitlab_rails['smtp_domain'] = "[domínio]"
 gitlab_rails['smtp_authentication'] = "login"
 
 https://gitlab.com/gitlab-org/gitlab-recipes/tree/master/misc/ssl-certificate-implemented
@@ -93,14 +93,14 @@ upstream gitlab {
 
 server {
     listen       80;
-    server_name  gitlab.<domínio>;
+    server_name  gitlab.[domínio];
     server_tokens off;
     return 301 https://$host$request_uri;
 }
 
 server {
     listen       443 ssl;
-    server_name  gitlab.<domínio>;
+    server_name  gitlab.[domínio];
     root         /opt/gitlab/embedded/service/gitlab-rails/public;
 
     add_header Strict-Transport-Security "max-age=31536000; includeSubDomains";
@@ -148,7 +148,7 @@ sudo gitlab-ctl reconfigure
 
 sudo service nginx restart
 
-https://gitlab.<domínio>
+https://gitlab.[domínio]
 
 Username: root
 Password: 5iveL!fe # é a senha que vem padrão. Altere a senha no primeiro login
@@ -165,10 +165,10 @@ sudo reboot
 # Administração
 
 # Criação do grupo da empresa
-http://gitlab.<domínio>/admin/groups/<grupo-empresa>
+http://gitlab.[domínio]/admin/groups/[grupo-da-empresa]
 
 # É recomendável que cada usuário se cadastre com seu e-mail usado no github/gravatar
-http://gitlab.<domínio>/users/sign_in
+http://gitlab.[domínio]/users/sign_in
 
 
 INTEGRAÇÃO COM JENKINS CI
@@ -176,18 +176,18 @@ INTEGRAÇÃO COM JENKINS CI
 1. Criar o usuário jenkins
 Name: Jenkins CI
 Username: jenkins
-Email: jenkins@<domínio>
+Email: jenkins@[domínio]
 
-2. Adicionar o usuário jenkins ao grupo <grupo-empresa>, como master
+2. Adicionar o usuário jenkins ao grupo [grupo-da-empresa], como master
 
 3. Logar com o usuário jenkins e adicionar a chave ssh do servidor que está instalado o Jenkins CI:
 
 cat /var/lib/jenkins/.ssh/id_rsa.pub
 
 # Criar web hook para cada projeto stage e production
-https://gitlab.<domínio>/<grupo-empresa>/gsan-relatorios/hooks
+https://gitlab.[domínio]/[grupo-da-empresa]/gsan-relatorios/hooks
 
-URL: http://jenkins.cosanpa.pa.gov.br/project/stage-gsan-relatorios
+URL: http://jenkins.[dominio]/project/stage-gsan-relatorios
 Deixar marcado o checkbox ‘Push events’
 Desmarcar o checkbox ‘Enable SSL verification’
 
@@ -197,9 +197,9 @@ https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/raketasks/import.md
 
 git clone --bare git@github.com:prodigasistemas/gsan.git
 
-sudo mv gsan.git/ /var/opt/gitlab/git-data/repositories/<grupo-empresa>/
+sudo mv gsan.git/ /var/opt/gitlab/git-data/repositories/<grupo-da-empresa>/
 
-sudo chown -R git:git /var/opt/gitlab/git-data/repositories/<grupo-empresa>/gsan.git/
+sudo chown -R git:git /var/opt/gitlab/git-data/repositories/<grupo-da-empresa>/gsan.git/
 
 sudo gitlab-rake gitlab:import:repos
 
@@ -214,12 +214,12 @@ No github
 https://github.com/settings/applications/new
 
 Application name: Gitlab
-Homepage URL: https://gitlab.<domínio>/
-Application description: Gitlab da <EMPRESA>
-Authorization callback URL: https://gitlab.<domínio>/
+Homepage URL: https://gitlab.[domínio]/
+Application description: Gitlab da [EMPRESA]
+Authorization callback URL: https://gitlab.[domínio]/
 
 No servidor do gitlab
-ssh <servidor>
+ssh [usuario@ip-do-servidor]
 
 sudo vim /etc/gitlab/gitlab.rb
 
@@ -230,8 +230,8 @@ gitlab_rails['omniauth_block_auto_created_users'] = true
 gitlab_rails['omniauth_providers'] = [
   {
     "name" => "github",
-    "app_id" => "<app_id>",
-    "app_secret" => "<app_secret>",
+    "app_id" => "[app_id]",
+    "app_secret" => "[app_secret]",
     "args" => { "scope" => "user:email" }
   }
 ]
