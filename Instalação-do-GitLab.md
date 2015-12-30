@@ -98,7 +98,7 @@ gitlab_rails['smtp_user_name'] = "[usuário]"
 gitlab_rails['smtp_password'] = "[senha]"
 
 gitlab_rails['smtp_domain'] = "[domínio]"
-]
+
 gitlab_rails['smtp_authentication'] = "login"
 
 https://gitlab.com/gitlab-org/gitlab-recipes/tree/master/misc/ssl-certificate-implemented
