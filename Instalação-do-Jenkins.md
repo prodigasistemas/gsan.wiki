@@ -1,27 +1,29 @@
 https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
-ssh [usuario@ip-do-servidor]
+    ssh [usuario@ip-do-servidor]
 
-wget -q -O - http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
+    wget -q -O - http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
 
-sudo su
-echo "" >> /etc/apt/sources.list
-echo "##jenkins" >> /etc/apt/sources.list
-echo "deb http://pkg.jenkins-ci.org/debian binary/" >> /etc/apt/sources.list
-exit
+    sudo su
 
-sudo apt-get update
+    echo "" >> /etc/apt/sources.list
+    echo "##jenkins" >> /etc/apt/sources.list
+    echo "deb http://pkg.jenkins-ci.org/debian binary/" >> /etc/apt/sources.list
 
-sudo apt-get install jenkins
+    exit
 
-sudo vim /etc/default/jenkins
-  HTTP_PORT=8085
+    sudo apt-get update
 
-sudo service jenkins start
+    sudo apt-get install jenkins
 
-sudo usermod -a -G jenkins suporte # adiciona o usuario suporte ao grupo jenkins
+    sudo vim /etc/default/jenkins
+      HTTP_PORT=8085
 
-## no navegador: http://[ip-do-servidor]:8085/pluginManager/
+    sudo service jenkins start
+
+    sudo usermod -a -G jenkins suporte # adiciona o usuario suporte ao grupo jenkins
+
+### no navegador: http://[ip-do-servidor]:8085/pluginManager/
 Atualizar todos os plugins
 Instalar os plugins:
 
@@ -41,19 +43,19 @@ https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
 
 https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
 
-sudo su - jenkins
+    sudo su - jenkins
 
-ssh-keygen
+    ssh-keygen
 
 ## Adicionar a chave pública nos servidores de homologação e produção
 
-cat /var/lib/jenkins/.ssh/id_rsa.pub
+    cat /var/lib/jenkins/.ssh/id_rsa.pub
 
-[ ssh [servidor-de-homologacao], ssh [servidor-de-producao] ]
+    [ ssh [servidor-de-homologacao], ssh [servidor-de-producao] ]
 
-sudo su - jenkins
+    sudo su - jenkins
 
-echo "[CHAVE SSH PUBLICA DO USUARIO JENKINS]" >> .ssh/authorized_keys
+    echo "[CHAVE SSH PUBLICA DO USUARIO JENKINS]" >> .ssh/authorized_keys
 
 ## Habilitar segurança
 
@@ -74,86 +76,99 @@ Obs.: Ao salvar ele pedirá para cadastrar o novo usuário jenkins, e informe um
 ## Configurações globais do Jenkins
 http://[ip-do-servidor]:8085/configure
 
-Jenkins Location
+### Jenkins Location
+
 URL do Jenkins: http://jenkins.[ip-do-servidor]/
+
 Endereço de e-mail do administrador do sistema: [email-do-admin]
 
-JDK
+### JDK
 Nome: jdk8
+
 JAVA_HOME: /usr/lib/jvm/java-8
 
 Nome: jdk6
+
 JAVA_HOME: /usr/lib/jvm/java-6
 
-Notificação de E-mail
+### Notificação de E-mail
+
 Servidor SMTP: mail.[dominio]
 
 Clicar no ‘botão Avançado’
+
 Marcar o checkbox ‘Usar autenticação SMTP’
+
 Nome do Usuário: [usuario]
+
 Senha: ‘senha do usuário redmine fornecida’
+
 Porta SMTP: 25
 
-Gitlab
+### Gitlab
+
 Gitlab host URL: https://gitlab.<dominio>
+
 API Token: ‘token do usuario jenkins criado no gitlab’
+
 Marcar o checkbox ‘Ignore SSL Certificate Errors’
 
-No console
-exit
+### No console
 
-sudo service jenkins restart
+    exit
+
+    sudo service jenkins restart
 
 ## NODE.JS
-sudo apt-get install nodejs
+    sudo apt-get install nodejs
 
 ## LIBQTDEV para executar os testes de aceitação em rails
-sudo apt-get install qt5-default libqt5webkit5-dev
+    sudo apt-get install qt5-default libqt5webkit5-dev
 
-sudo apt-get install xvfb
+    sudo apt-get install xvfb
 
 ## POSTGRESQL
-sudo apt-get install postgresql postgresql-contrib postgresql-server-dev-9.3
+    sudo apt-get install postgresql postgresql-contrib postgresql-server-dev-9.3
 
-sudo -u postgres psql
+    sudo -u postgres psql
+      alter user postgres with encrypted password '[senha]';
+      \q
 
-alter user postgres with encrypted password '[senha]';
-
-\q
-
-sudo vim /etc/postgresql/9.3/main/pg_hba.conf
-  s/peer/md5/g
+    sudo vim /etc/postgresql/9.3/main/pg_hba.conf
+      s/peer/md5/g
  
-sudo service postgresql restart
+    sudo service postgresql restart
 
 ## Importar o banco de testes do gsan no postgresql
 
-scp gsan_test.backup [usuario@ip-do-servidor]:~
+    scp gsan_test.backup [usuario@ip-do-servidor]:~
 
-ssh [usuario@ip-do-servidor]
+    ssh [usuario@ip-do-servidor]
 
-sudo su - postgres
+    sudo su - postgres
 
 ## rodar o pg_restore
 
-exit
+    exit
 
-sudo vim /etc/gemrc
-  gem: --no-rdoc --no-ri
+    sudo vim /etc/gemrc
+      gem: --no-rdoc --no-ri
 
 ## Configuração dos builds no CI
-sudo usermod -a -G rvm jenkins
+    sudo usermod -a -G rvm jenkins
 
-sudo su - jenkins
+    sudo su - jenkins
 
-OBS.: Nos jobs em rails:
+### OBS.: Nos jobs em rails:
 
-#!/bin/bash --login
+    #!/bin/bash --login
 
-bundle config build.pg --with-pg-config=/usr/bin/pg_config
+    bundle config build.pg --with-pg-config=/usr/bin/pg_config
 
-# Configurar o host no ngnix
-vim /etc/nginx/conf.d/jenkins.conf
+## Configurar o host no ngnix
+``
+    vim /etc/nginx/conf.d/jenkins.conf
+``
 
     server {
         listen 80;
@@ -173,14 +188,16 @@ vim /etc/nginx/conf.d/jenkins.conf
         }
     }
 
+``
 sudo service nginx restart
+``
 
-INTEGRAÇÃO COM GITLAB
+## INTEGRAÇÃO COM GITLAB
 http://doc.gitlab.com/ee/integration/jenkins.html
 
 http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
 
-# Adicionar credenciais do usuário jenkins
+## Adicionar credenciais do usuário jenkins
 http://jenkins.[dominio]/credential-store/domain/_/newCredentials
 
 Kind: SSH Username with private key
@@ -191,61 +208,61 @@ Username: jenkins
 
 Private Key: From the Jenkins master ~/.ssh
 
-# Build e Deploy de aplicações Java
+## Build e Deploy de aplicações Java
 
 No servidor de aplicação, logar como usuário jboss
 
-sudo adduser jenkins
+    sudo adduser jenkins
  
-sudo passwd jenkins # troque a senha
+    sudo passwd jenkins # troque a senha
 
-sudo usermod -a -G acesso jenkins
+    sudo usermod -a -G acesso jenkins
 
-sudo usermod -a -G jboss jenkins
+    sudo usermod -a -G jboss jenkins
 
-sudo usermod -a -G jenkins jboss
+    sudo usermod -a -G jenkins jboss
 
-sudo service sshd restart
+    sudo service sshd restart
 
-# Para o jboss - gsan(online e batch)
+### Para o jboss - gsan(online e batch)
 
-chmod 775 ~
+    chmod 775 ~
 
-chmod 775 ~/server
+    chmod 775 ~/server
 
-chmod 775 ~/server/default
+    chmod 775 ~/server/default
 
-chmod 774 ~/server/default/deploy.sh
+    chmod 774 ~/server/default/deploy.sh
 
-chmod 775 ~/server/default/deploy
+    chmod 775 ~/server/default/deploy
 
-chmod 775 ~/server/default/versions
+    chmod 775 ~/server/default/versions
 
-chmod 775 ~/server/default/tmp
+    chmod 775 ~/server/default/tmp
 
-chmod 775 ~/server/default/work
+    chmod 775 ~/server/default/work
 
 ## Para o wildfly - gsan-operacional, gsan-processos e gsan-batch(novo)
-su
+    su
 
-/etc/init.d/wildfly stop
+    /etc/init.d/wildfly stop
 
-vim /etc/default/wildfly{.conf}
-  JBOSS_USER=jenkins
+    vim /etc/default/wildfly{.conf}
+      JBOSS_USER=jenkins
 
-vim /etc/init.d/wildfly # comentar a linha abaixo
-chown $JBOSS_USER $(dirname $JBOSS_PIDFILE) || true
-
-$JBOSS_SCRIPT -c $JBOSS_CONFIG >> $JBOSS_CONSOLE_LOG 2>&1 &
+    vim /etc/init.d/wildfly
+      # chown $JBOSS_USER $(dirname $JBOSS_PIDFILE) || true
+      $JBOSS_SCRIPT -c $JBOSS_CONFIG >> $JBOSS_CONSOLE_LOG 2>&1 &
 
 ## Em produção - comentar as linhas abaixo
-Check privileges
-if [ `id -u` -ne 0 ]; then
-   	echo "You need root privileges to run this script"
-   	exit 1
-fi
+    Check privileges
+    if [ `id -u` -ne 0 ]; then
+        echo "You need root privileges to run this script"
+        exit 1
+    fi
 
-sudo chown jboss:jboss -R /var/log/wildfly/
+
+    sudo chown jboss:jboss -R /var/log/wildfly/
 
 chmod 775 /var/log/wildfly/
 
