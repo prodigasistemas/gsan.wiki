@@ -156,7 +156,7 @@ vim /etc/nginx/conf.d/jenkins.conf
 
 server {
 	listen 80;
-	server_name jenkins.[dominio];
+	server_name jenkins.dominio;
 
 	access_log        	/var/log/nginx/jenkins.access.log;
 	error_log         	/var/log/nginx/jenkins.error.log;
@@ -184,9 +184,13 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
 
 # Adicionar credenciais do usuário jenkins
 http://jenkins.[dominio]/credential-store/domain/_/newCredentials
+
 Kind: SSH Username with private key
+
 Scope: Global (Jenkins, nodes, items, all child items, etc)
+
 Username: jenkins
+
 Private Key: From the Jenkins master ~/.ssh
 
 # Build e Deploy de aplicações Java
@@ -198,19 +202,29 @@ sudo adduser jenkins
 sudo passwd jenkins # troque a senha
 
 sudo usermod -a -G acesso jenkins
+
 sudo usermod -a -G jboss jenkins
+
 sudo usermod -a -G jenkins jboss
 
 sudo service sshd restart
 
 # Para o jboss - gsan(online e batch)
+
 chmod 775 ~
+
 chmod 775 ~/server
+
 chmod 775 ~/server/default
+
 chmod 774 ~/server/default/deploy.sh
+
 chmod 775 ~/server/default/deploy
+
 chmod 775 ~/server/default/versions
+
 chmod 775 ~/server/default/tmp
+
 chmod 775 ~/server/default/work
 
 # Para o wildfly - gsan-operacional, gsan-processos e gsan-batch(novo)
@@ -234,15 +248,21 @@ $JBOSS_SCRIPT -c $JBOSS_CONFIG >> $JBOSS_CONSOLE_LOG 2>&1 &
 #fi
 
 sudo chown jboss:jboss -R /var/log/wildfly/
+
 chmod 775 /var/log/wildfly/
+
 chmod 664 /var/log/wildfly/*
 
 sudo chown jenkins:jboss -R /var/run/wildfly/
+
 sudo chmod 775 /var/run/wildfly/
+
 sudo chmod 664 /var/run/wildfly/*
 
 sudo chown jboss:jboss -R /opt/wildfly
+
 sudo chown jenkins /opt/wildfly
+
 chmod 775 /opt/wildfly
 
 cd /opt/wildfly
