@@ -263,7 +263,6 @@ No servidor de aplicação, logar como usuário jboss
     fi
 ``
 
-``
     sudo chown jboss:jboss -R /var/log/wildfly/
 
     chmod 775 /var/log/wildfly/
@@ -295,7 +294,6 @@ No servidor de aplicação, logar como usuário jboss
     sudo su - jenkins
 
     /etc/init.d/wildfly start
-``
 
 ### Analisar um momento para dar stop no jboss com o usuário que o iniciou
 
