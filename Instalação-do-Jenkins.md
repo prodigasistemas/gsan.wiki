@@ -330,21 +330,22 @@ else
 fi
 
 ## Atualizar o script de inicialização do jboss
+``
 sudo vim /etc/init.d/jboss
+``
 
-#!/bin/bash
+    #!/bin/bash
+    # chkconfig: 345 96 10
+    # description: jBoss EJB container
+    # processname: jbossrun
+    # pidfile: /var/run/jboss4.pid
 
-# chkconfig: 345 96 10
-# description: jBoss EJB container
-# processname: jbossrun
-# pidfile: /var/run/jboss4.pid
+    JBOSS_HOME=/opt/jboss
 
-JBOSS_HOME=/opt/jboss
+    # Source function library.
+    . /etc/rc.d/init.d/functions
 
-# Source function library.
-. /etc/rc.d/init.d/functions
-
-case "$1" in
+    case "$1" in
     	start)
             	echo "INICIANDO JBOSS - Gsan ..."
 		cd /opt/jboss/bin
@@ -371,9 +372,9 @@ case "$1" in
     	echo "usage: $0 (start|stop|restart)"
     	exit 1
 
-esac
+    esac
 
-exit 0
+    exit 0
 
 ## No servidor de integração continua
 
