@@ -123,7 +123,9 @@ server {
 
 server {
     listen       443 ssl;
+
     server_name  gitlab.[domínio];
+
     root         /opt/gitlab/embedded/service/gitlab-rails/public;
 
     add_header Strict-Transport-Security "max-age=31536000; includeSubDomains";
