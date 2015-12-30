@@ -322,13 +322,13 @@ No servidor de aplicação, logar como usuário jboss
         exit 1
     else
         if [ ! -e "$ARQUIVO_ZIP" ]; then
-	    echo "O arquivo $ARQUIVO_ZIP nao foi encontrado"
+            echo "O arquivo $ARQUIVO_ZIP nao foi encontrado"
             exit 1
         else
-	    echo "> Descompactando o build $ARQUIVO_ZIP"
+            echo "> Descompactando o build $ARQUIVO_ZIP"
             unzip $ARQUIVO_ZIP
 
-	    mv $ARQUIVO_ZIP versions/
+            mv $ARQUIVO_ZIP versions/
  
             echo "> Parando o servidor Jboss para iniciar um novo deploy"
             /etc/init.d/jboss stop
