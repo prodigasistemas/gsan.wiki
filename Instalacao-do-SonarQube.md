@@ -1,79 +1,79 @@
-Sonar WebApp
-
+## Sonar WebApp
 http://docs.sonarqube.org/display/SONAR/Installing
 
-# Instalação
+## Instalação
 http://sonar-pkg.sourceforge.net/
 
-sudo su -
+    sudo su -
 
-echo "deb http://downloads.sourceforge.net/project/sonar-pkg/deb binary/" > /etc/apt/sources.list.d/sonar.list
+    echo "deb http://downloads.sourceforge.net/project/sonar-pkg/deb binary/" > /etc/apt/sources.list.d/sonar.list
 
-exit
+    exit
 
-sudo apt-get install sonar # instala em /opt/sonar
+    sudo apt-get install sonar # instala em /opt/sonar
 
-# Configurar o usuário no mysql
+## Configurar o usuário no mysql
 
-mysql -u [usuario] -p # informar a senha do usuario
+    mysql -u [usuario] -p # informar a senha do usuario
 
-CREATE USER 'sonar'@'localhost' IDENTIFIED BY 'sonar';
+      CREATE USER 'sonar'@'localhost' IDENTIFIED BY 'sonar';
 
-GRANT ALL PRIVILEGES ON *.* TO 'sonar'@'localhost' WITH GRANT OPTION;
+      GRANT ALL PRIVILEGES ON *.* TO 'sonar'@'localhost' WITH GRANT OPTION;
 
-exit
+      exit
 
-mysql -u sonar -p # senha: sonar
+    mysql -u sonar -p # senha: sonar
 
-create database sonar;
+      create database sonar;
 
-exit
+      exit
 
-# Configurar o acesso ao banco de dados
-sudo vim /opt/sonar/conf/sonar.properties
+## Configurar o acesso ao banco de dados
+    sudo vim /opt/sonar/conf/sonar.properties
+      sonar.jdbc.username=sonar
+      sonar.jdbc.password=sonar
 
-sonar.jdbc.username=sonar
-sonar.jdbc.password=sonar
+      sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
 
-sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
+    sudo update-rc.d sonar defaults
 
-sudo update-rc.d sonar defaults
-
-sudo service sonar restart
+    sudo service sonar restart
 
 http://[ip-do-servidor]:9000/
 
 user: admin
+
 password: admin
 
 http://[ip-do-servidor]:9000/account/index
 
 senha alterada para: [nova-senha]
 
+## Configurar no nginx
+``
 sudo vim /etc/nginx/conf.d/sonar.conf
+``
 
-server {
-	listen 80;
-	server_name sonar.[dominio];
+    server {
+        listen 80;
+        server_name sonar.[dominio];
+        access_log      	/var/log/nginx/sonar.access.log;
+        error_log         	/var/log/nginx/sonar.error.log;
 
-	access_log      	/var/log/nginx/sonar.access.log;
-	error_log         	/var/log/nginx/sonar.error.log;
+        location / {
+            proxy_set_header    	Host $host;
+            proxy_set_header    	X-Real-IP $remote_addr;
+            proxy_set_header    	X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header    	X-Forwarded-Proto $scheme;
+            proxy_pass               http://localhost:9000;
+            proxy_read_timeout  90;
+            proxy_redirect  	http://localhost:9000 http://sonar.[dominio];
+        }
+    }
 
-	location / {
-  	proxy_set_header    	Host $host;
-  	proxy_set_header    	X-Real-IP $remote_addr;
-  	proxy_set_header    	X-Forwarded-For $proxy_add_x_forwarded_for;
-  	proxy_set_header    	X-Forwarded-Proto $scheme;
-
-  	# Fix the "It appears that your reverse proxy set up is broken" error.
-  	proxy_pass               http://localhost:9000;
-  	proxy_read_timeout  90;
-
-  	proxy_redirect  	http://localhost:9000 http://sonar.[dominio];
-	}
-}
-
+``
 sudo service nginx restart
+``
 
 # Se perder a senha de admin, entre no banco e a resete
 
