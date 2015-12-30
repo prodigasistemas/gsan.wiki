@@ -254,14 +254,12 @@ No servidor de aplicação, logar como usuário jboss
       # chown $JBOSS_USER $(dirname $JBOSS_PIDFILE) || true
       $JBOSS_SCRIPT -c $JBOSS_CONFIG >> $JBOSS_CONSOLE_LOG 2>&1 &
 
-## Em produção - comentar as linhas abaixo
-``
-    Check privileges
-    if [ `id -u` -ne 0 ]; then
-        echo "You need root privileges to run this script"
-        exit 1
-    fi
-``
+      ## Em produção - comentar as linhas abaixo
+      Check privileges
+      if [ `id -u` -ne 0 ]; then
+          echo "You need root privileges to run this script"
+          exit 1
+      fi
 
     sudo chown jboss:jboss -R /var/log/wildfly/
 
