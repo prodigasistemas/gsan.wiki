@@ -164,9 +164,13 @@ server {
 }
 
 # Aplicar as mudanças
+
 sudo ln -s /etc/nginx/sites-available/gitlab /etc/nginx/sites-enabled/gitlab
+
 sudo mkdir /sockets 
+
 sudo chmod 1777 /tmp
+
 sudo chown root.root /tmp
 
 sudo gitlab-ctl reconfigure
