@@ -105,15 +105,17 @@ https://gitlab.com/gitlab-org/gitlab-recipes/tree/master/misc/ssl-certificate-im
 
 sudo vim /etc/nginx/sites-available/gitlab
 
-``
 upstream gitlab {
     server unix:/sockets/gitlab.socket fail_timeout=0;
 }
 
 server {
     listen       80;
+
     server_name  gitlab.[domínio];
+
     server_tokens off;
+
     return 301 https://$host$request_uri;
 }
 
@@ -156,7 +158,6 @@ server {
         proxy_pass http://gitlab;
     }
 }
-``
 
 # Aplicar as mudanças
 sudo ln -s /etc/nginx/sites-available/gitlab /etc/nginx/sites-enabled/gitlab
