@@ -104,6 +104,7 @@ gitlab_rails['smtp_authentication'] = "login"
 https://gitlab.com/gitlab-org/gitlab-recipes/tree/master/misc/ssl-certificate-implemented
 
 sudo vim /etc/nginx/sites-available/gitlab
+
 ``
 upstream gitlab {
     server unix:/sockets/gitlab.socket fail_timeout=0;
@@ -156,6 +157,7 @@ server {
     }
 }
 ``
+
 # Aplicar as mudanças
 sudo ln -s /etc/nginx/sites-available/gitlab /etc/nginx/sites-enabled/gitlab
 sudo mkdir /sockets 
