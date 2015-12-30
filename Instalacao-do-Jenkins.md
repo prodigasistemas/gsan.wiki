@@ -377,7 +377,7 @@ esac
 
 exit 0
 
-No servidor de integração continua
+## No servidor de integração continua
 
 sudo apt-get install zip ant maven2
 
@@ -400,11 +400,17 @@ mkdir -p /var/lib/jenkins/jboss-4.0.1sp1/client
 scp -P <porta-ssh> jboss@<ip-do-servidor>:/usr/local/jboss/client/* .
 
 # Criar diretório de dtd do jboss no CI (target ejb do buil.xml do gsan)
+
 cd /var/lib/jenkins/jboss-4.0.1sp1/
+
 mkdir -p docs/dtd
+
 cd docs/dtd
+
 wget http://java.sun.com/dtd/ejb-jar_2_0.dtd
+
 wget http://www.jboss.org/j2ee/dtd/jboss_4_0.dtd
+
 wget http://www.jboss.org/j2ee/dtd/service-ref_4_0.dtd
 
 # Criar job do gsan
@@ -443,24 +449,37 @@ sudo chown -R root:root /usr/lib/jvm/jdk1.8.0_60/
 sudo ln -s /usr/lib/jvm/jdk1.8.0_60/ /usr/lib/jvm/java-8
 
 
-Integração com o SonarQube
+## Integração com o SonarQube
 http://docs.sonarqube.org/display/PLUG/Jenkins+Plugin
+
 http://docs.sonarqube.org/display/PLUG/Configuring+Jenkins+SonarQube+Plugin
 
 http://jenkins.<dominio>/configure
 
 SonarQube Runner
+
   SonarQube Runner
+
     Name: SonarQube Runner 2.4
+
     SONAR_RUNNER_HOME: /opt/sonar-runner
+
     Desmarcar o checkbox ‘Install automatically’
 
 SonarQube
+
   Name: SonarQube
+
   Deixar desmarcado o checkbox ‘Disable’
+
   Clicar no botão ‘Advanced...’
+
   SonarQube account login: admin
+
   SonarQube account password: <senha>
+
   Database URL: jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
+
   Database login: sonar
+
   Database password: sonar
