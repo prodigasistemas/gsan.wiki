@@ -161,19 +161,17 @@ vim /etc/nginx/conf.d/jenkins.conf
         access_log        	/var/log/nginx/jenkins.access.log;
         error_log         	/var/log/nginx/jenkins.error.log;
 
-	location / {
-  		proxy_set_header    	Host $host;
-  		proxy_set_header    	X-Real-IP $remote_addr;
-  		proxy_set_header    	X-Forwarded-For $proxy_add_x_forwarded_for;
-  		proxy_set_header    	X-Forwarded-Proto $scheme;
+        location / {
+            proxy_set_header    	Host $host;
+            proxy_set_header    	X-Real-IP $remote_addr;
+            proxy_set_header    	X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header    	X-Forwarded-Proto $scheme;
 
-  		# Fix the "It appears that your reverse proxy set up is broken" error.
-  		proxy_pass      	http://localhost:8085;
-  		proxy_read_timeout  90;
-
-  		proxy_redirect  	http://localhost:8085 http://jenkins.[dominio];
-	}
-}
+            proxy_pass      	http://localhost:8085;
+            proxy_read_timeout  90;
+            proxy_redirect  	http://localhost:8085 http://jenkins.[dominio];
+        }
+    }
 
 sudo service nginx restart
 
