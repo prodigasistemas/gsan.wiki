@@ -261,6 +261,7 @@ No servidor de aplicação, logar como usuário jboss
           exit 1
       fi
 
+
     sudo chown jboss:jboss -R /var/log/wildfly/
 
     chmod 775 /var/log/wildfly/
@@ -302,7 +303,7 @@ No servidor de aplicação, logar como usuário jboss
 
 ### Depois dar o start com o usuário jenkins
 
-###* Atualizar o script deploy.sh e torná-lo executável
+### Atualizar o script deploy.sh e torná-lo executável
 cd ~/server/default/
 
 cp deploy.sh old_deploy.sh
