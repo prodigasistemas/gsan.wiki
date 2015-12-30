@@ -147,7 +147,7 @@ Marcar o checkbox ‘Ignore SSL Certificate Errors’
 
     sudo su - postgres
 
-## rodar o pg_restore
+    executar o pg_restore
 
     exit
 
@@ -192,7 +192,7 @@ Marcar o checkbox ‘Ignore SSL Certificate Errors’
 sudo service nginx restart
 ``
 
-## INTEGRAÇÃO COM GITLAB
+## Integração com o GitLab
 http://doc.gitlab.com/ee/integration/jenkins.html
 
 http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
@@ -255,55 +255,58 @@ No servidor de aplicação, logar como usuário jboss
       $JBOSS_SCRIPT -c $JBOSS_CONFIG >> $JBOSS_CONSOLE_LOG 2>&1 &
 
 ## Em produção - comentar as linhas abaixo
+``
     Check privileges
     if [ `id -u` -ne 0 ]; then
         echo "You need root privileges to run this script"
         exit 1
     fi
+``
 
-
+``
     sudo chown jboss:jboss -R /var/log/wildfly/
 
-chmod 775 /var/log/wildfly/
+    chmod 775 /var/log/wildfly/
 
-chmod 664 /var/log/wildfly/*
+    chmod 664 /var/log/wildfly/*
 
-sudo chown jenkins:jboss -R /var/run/wildfly/
+    sudo chown jenkins:jboss -R /var/run/wildfly/
 
-sudo chmod 775 /var/run/wildfly/
+    sudo chmod 775 /var/run/wildfly/
 
-sudo chmod 664 /var/run/wildfly/*
+    sudo chmod 664 /var/run/wildfly/*
 
-sudo chown jboss:jboss -R /opt/wildfly
+    sudo chown jboss:jboss -R /opt/wildfly
 
-sudo chown jenkins /opt/wildfly
+    sudo chown jenkins /opt/wildfly
 
-chmod 775 /opt/wildfly
+    chmod 775 /opt/wildfly
 
-cd /opt/wildfly
+    cd /opt/wildfly
 
-find . -type d -exec chmod 775 {} \;
+    find . -type d -exec chmod 775 {} \;
 
-find . -type f -exec chmod 664 {} \;
+    find . -type f -exec chmod 664 {} \;
 
-find . -name *.sh -exec chmod +x {} \;
+    find . -name *.sh -exec chmod +x {} \;
 
-rm -rf standalone/tmp/*
+    rm -rf standalone/tmp/*
 
-sudo su - jenkins
+    sudo su - jenkins
 
-/etc/init.d/wildfly start
+    /etc/init.d/wildfly start
+``
 
-Analisar um momento para dar stop no jboss com o usuário que o iniciou
+### Analisar um momento para dar stop no jboss com o usuário que o iniciou
 
-ps aux | grep org.jboss.Main
-su
-rm -rf ~/server/default/tmp/*
-rm -rf ~/server/default/work/*
+    ps aux | grep org.jboss.Main
+    su
+    rm -rf ~/server/default/tmp/*
+    rm -rf ~/server/default/work/*
 
-Depois dar o start com o usuário jenkins
+### Depois dar o start com o usuário jenkins
 
-* Atualizar o script deploy.sh e torná-lo executável
+###* Atualizar o script deploy.sh e torná-lo executável
 cd ~/server/default/
 
 cp deploy.sh old_deploy.sh
