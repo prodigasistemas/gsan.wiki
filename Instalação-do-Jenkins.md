@@ -366,32 +366,31 @@ sudo vim /etc/init.d/jboss
     . /etc/rc.d/init.d/functions
 
     case "$1" in
-    	start)
-            	echo "INICIANDO JBOSS - Gsan ..."
-		cd /opt/jboss/bin
-            	nohup $JBOSS_HOME/bin/run.sh > /dev/null &
-            	;;
+        start)
+            echo "INICIANDO JBOSS - Gsan ..."
+            cd /opt/jboss/bin
+            nohup $JBOSS_HOME/bin/run.sh > /dev/null &
+            ;;
 
-    	stop)
-            	echo "PARANDO JBOSS - Gsan ..."
-   	 	JBOSSPID=`ps aux | grep "org.jboss.Main" | grep -v grep | awk '{print $2}'`
+        stop)
+            echo "PARANDO JBOSS - Gsan ..."
+            JBOSSPID=`ps aux | grep "org.jboss.Main" | grep -v grep | awk '{print $2}'`
    	 
-                if [ ! -z $JBOSSPID ]; then
-   		       kill -9 $JBOSSPID
-   	        else
-   		       echo "Servidor Jboss nao esta iniciado"
-   	        fi
-            	;;
+            if [ ! -z $JBOSSPID ]; then
+                kill -9 $JBOSSPID
+            else
+                echo "Servidor Jboss nao esta iniciado"
+            fi
+            ;;
 
-    	restart)
-            	$0 stop
-            	$0 start
-            	;;
+        restart)
+            $0 stop
+            $0 start
+            ;;
     	*)
 
-    	echo "usage: $0 (start|stop|restart)"
-    	exit 1
-
+        echo "usage: $0 (start|stop|restart)"
+        exit 1
     esac
 
     exit 0
