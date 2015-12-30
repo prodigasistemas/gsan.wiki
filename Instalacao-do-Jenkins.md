@@ -413,7 +413,8 @@ exit 0
 
 ## Criar job do gsan
 
-## Instalação JDK6  http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
+### Instalação JDK6
+http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
 
 Download no computador local
 
@@ -429,7 +430,7 @@ Download no computador local
 
     sudo ln -s /usr/lib/jvm/jdk1.6.0_45/ /usr/lib/jvm/java-6
 
-## Instalação do JDK8
+### Instalação do JDK8
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 Download no computador local
