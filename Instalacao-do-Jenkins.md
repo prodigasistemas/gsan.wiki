@@ -11,6 +11,7 @@ echo "deb http://pkg.jenkins-ci.org/debian binary/" >> /etc/apt/sources.list
 exit
 
 sudo apt-get update
+
 sudo apt-get install jenkins
 
 sudo vim /etc/default/jenkins
@@ -44,7 +45,7 @@ sudo su - jenkins
 
 ssh-keygen
 
-# Adicionar a chave pública nos servidores de homologação e produção
+## Adicionar a chave pública nos servidores de homologação e produção
 
 cat /var/lib/jenkins/.ssh/id_rsa.pub
 
@@ -54,7 +55,7 @@ sudo su - jenkins
 
 echo "[CHAVE SSH PUBLICA DO USUARIO JENKINS]" >> .ssh/authorized_keys
 
-# Habilitar segurança
+## Habilitar segurança
 
 http://[ip-do-servidor]:8085/configureSecurity/
 
@@ -70,7 +71,7 @@ Adicionar o usuário jenkins e marcar todas as permissões para ele
 
 Obs.: Ao salvar ele pedirá para cadastrar o novo usuário jenkins, e informe uma senha
 
-# Configurações globais do Jenkins
+## Configurações globais do Jenkins
 http://[ip-do-servidor]:8085/configure
 
 Jenkins Location
@@ -103,15 +104,15 @@ exit
 
 sudo service jenkins restart
 
-# NODE.JS
+## NODE.JS
 sudo apt-get install nodejs
 
-# LIBQTDEV para executar os testes de aceitação em rails
+## LIBQTDEV para executar os testes de aceitação em rails
 sudo apt-get install qt5-default libqt5webkit5-dev
 
 sudo apt-get install xvfb
 
-# POSTGRESQL
+## POSTGRESQL
 sudo apt-get install postgresql postgresql-contrib postgresql-server-dev-9.3
 
 sudo -u postgres psql
@@ -125,7 +126,7 @@ sudo vim /etc/postgresql/9.3/main/pg_hba.conf
  
 sudo service postgresql restart
 
-# Importar o banco de testes do gsan no postgresql
+## Importar o banco de testes do gsan no postgresql
 
 scp gsan_test.backup [usuario@ip-do-servidor]:~
 
@@ -133,14 +134,14 @@ ssh [usuario@ip-do-servidor]
 
 sudo su - postgres
 
-# rodar o pg_restore
+## rodar o pg_restore
 
 exit
 
 sudo vim /etc/gemrc
   gem: --no-rdoc --no-ri
 
-# Configuração dos builds no CI
+## Configuração dos builds no CI
 sudo usermod -a -G rvm jenkins
 
 sudo su - jenkins
@@ -154,12 +155,11 @@ bundle config build.pg --with-pg-config=/usr/bin/pg_config
 # Configurar o host no ngnix
 vim /etc/nginx/conf.d/jenkins.conf
 
-server {
-	listen 80;
-	server_name jenkins.dominio;
-
-	access_log        	/var/log/nginx/jenkins.access.log;
-	error_log         	/var/log/nginx/jenkins.error.log;
+    server {
+        listen 80;
+        server_name jenkins.dominio;
+        access_log        	/var/log/nginx/jenkins.access.log;
+        error_log         	/var/log/nginx/jenkins.error.log;
 
 	location / {
   		proxy_set_header    	Host $host;
