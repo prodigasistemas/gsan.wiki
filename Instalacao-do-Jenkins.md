@@ -20,17 +20,25 @@ sudo service jenkins start
 
 sudo usermod -a -G jenkins suporte # adiciona o usuario suporte ao grupo jenkins
 
-# no navegador: http://[ip-do-servido]:8085/pluginManager/
-- Atualizar todos os plugins
-- Instalar os plugins:
-  https://wiki.jenkins-ci.org/display/JENKINS/GitLab+Plugin
-  https://wiki.jenkins-ci.org/display/JENKINS/Gitlab+Hook+Plugin
-  http://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
-  https://wiki.jenkins-ci.org/display/JENKINS/SonarQube+plugin
-  https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
-  https://wiki.jenkins-ci.org/display/JENKINS/DocLinks+Plugin
-  https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
-  https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
+## no navegador: http://[ip-do-servidor]:8085/pluginManager/
+Atualizar todos os plugins
+Instalar os plugins:
+
+https://wiki.jenkins-ci.org/display/JENKINS/GitLab+Plugin
+
+https://wiki.jenkins-ci.org/display/JENKINS/Gitlab+Hook+Plugin
+
+http://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
+
+https://wiki.jenkins-ci.org/display/JENKINS/SonarQube+plugin
+
+https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
+
+https://wiki.jenkins-ci.org/display/JENKINS/DocLinks+Plugin
+
+https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
+
+https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
 
 sudo su - jenkins
 
