@@ -313,7 +313,6 @@ No servidor de aplicação, logar como usuário jboss
     vim deploy.sh
 ``
 
-``
     #!/bin/bash
 
     ARQUIVO_ZIP=$1
@@ -349,7 +348,6 @@ No servidor de aplicação, logar como usuário jboss
             exit 0
         fi
     fi
-``
 
 ## Atualizar o script de inicialização do jboss
 ``
