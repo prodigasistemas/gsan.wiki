@@ -329,7 +329,7 @@ else
   fi
 fi
 
-* Atualizar o script de inicialização do jboss
+## Atualizar o script de inicialização do jboss
 sudo vim /etc/init.d/jboss
 
 #!/bin/bash
@@ -377,75 +377,74 @@ exit 0
 
 ## No servidor de integração continua
 
-sudo apt-get install zip ant maven2
+    sudo apt-get install zip ant maven2
 
-sudo su - jenkins
+    sudo su - jenkins
 
-ssh -p [porta-ssh] jenkins@<ip-do-servidor> 'mkdir .ssh'
+    ssh -p [porta-ssh] jenkins@<ip-do-servidor> 'mkdir .ssh'
 
-scp -P [porta-ss] .ssh/id_rsa.pub jenkins@[ip-do-servidor]:~/.ssh/authorized_keys
+    scp -P [porta-ss] .ssh/id_rsa.pub jenkins@[ip-do-servidor]:~/.ssh/authorized_keys
 
-ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'chmod 700 .ssh'
+    ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'chmod 700 .ssh'
 
-ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'chmod 600 .ssh/*'
+    ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'chmod 600 .ssh/*'
 
-ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'ls -a' # para testar o acesso sem senha
+    ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'ls -a' # para testar o acesso sem senha
 
-# Criar diretório de libs do jboss no CI
+## Criar diretório de libs do jboss no CI
 
-mkdir -p /var/lib/jenkins/jboss-4.0.1sp1/client
+    mkdir -p /var/lib/jenkins/jboss-4.0.1sp1/client
 
-scp -P <porta-ssh> jboss@<ip-do-servidor>:/usr/local/jboss/client/* .
+    scp -P <porta-ssh> jboss@<ip-do-servidor>:/usr/local/jboss/client/* .
 
-# Criar diretório de dtd do jboss no CI (target ejb do buil.xml do gsan)
+## Criar diretório de dtd do jboss no CI (target ejb do buil.xml do gsan)
 
-cd /var/lib/jenkins/jboss-4.0.1sp1/
+    cd /var/lib/jenkins/jboss-4.0.1sp1/
 
-mkdir -p docs/dtd
+    mkdir -p docs/dtd
 
-cd docs/dtd
+    cd docs/dtd
 
-wget http://java.sun.com/dtd/ejb-jar_2_0.dtd
+    wget http://java.sun.com/dtd/ejb-jar_2_0.dtd
 
-wget http://www.jboss.org/j2ee/dtd/jboss_4_0.dtd
+    wget http://www.jboss.org/j2ee/dtd/jboss_4_0.dtd
 
-wget http://www.jboss.org/j2ee/dtd/service-ref_4_0.dtd
+    wget http://www.jboss.org/j2ee/dtd/service-ref_4_0.dtd
 
-# Criar job do gsan
+## Criar job do gsan
 
-Instalação JDK6  http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
+## Instalação JDK6  http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
 
 Download no computador local
 
-scp jdk-6u45-linux-x64.bin <usuario@ip-do-servidor>:~
+    scp jdk-6u45-linux-x64.bin <usuario@ip-do-servidor>:~
 
-ssh <usuario@ip-do-servidor>
+    ssh <usuario@ip-do-servidor>
 
-bash jdk-6u45-linux-x64.bin
+    bash jdk-6u45-linux-x64.bin
 
-sudo mv jdk1.6.0_45/ /usr/lib/jvm
+    sudo mv jdk1.6.0_45/ /usr/lib/jvm
 
-sudo chown -R root:root /usr/lib/jvm/jdk1.6.0_45/
+    sudo chown -R root:root /usr/lib/jvm/jdk1.6.0_45/
 
-sudo ln -s /usr/lib/jvm/jdk1.6.0_45/ /usr/lib/jvm/java-6
+    sudo ln -s /usr/lib/jvm/jdk1.6.0_45/ /usr/lib/jvm/java-6
 
-Instalação do JDK8
+## Instalação do JDK8
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 Download no computador local
 
-scp jdk-8u60-linux-x64.tar.gz cosanpa-redmine-server:~
+    scp jdk-8u60-linux-x64.tar.gz cosanpa-redmine-server:~
 
-ssh <usuario@ip-do-servidor>
+    ssh <usuario@ip-do-servidor>
 
-tar -xvzf jdk-8u60-linux-x64.tar.gz
+    tar -xvzf jdk-8u60-linux-x64.tar.gz
 
-sudo mv jdk1.8.0_60/ /usr/lib/jvm
+    sudo mv jdk1.8.0_60/ /usr/lib/jvm
 
-sudo chown -R root:root /usr/lib/jvm/jdk1.8.0_60/
+    sudo chown -R root:root /usr/lib/jvm/jdk1.8.0_60/
 
-sudo ln -s /usr/lib/jvm/jdk1.8.0_60/ /usr/lib/jvm/java-8
-
+    sudo ln -s /usr/lib/jvm/jdk1.8.0_60/ /usr/lib/jvm/java-8
 
 ## Integração com o SonarQube
 http://docs.sonarqube.org/display/PLUG/Jenkins+Plugin
