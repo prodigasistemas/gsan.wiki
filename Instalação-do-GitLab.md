@@ -61,12 +61,17 @@ sudo vim /etc/gitlab/gitlab.rb
 
 # Desativar o nginx embarcado para usar o do servidor
 gitlab_rails['internal_api_url'] = 'http://127.0.0.1:8080' # url do unicorn
+
 gitlab_rails['gitlab_host'] = 'gitlab.[domínio]'
+
 gitlab_rails['gitlab_https'] = true
+
 gitlab_rails['gitlab_port'] = 443
 
 gitlab_rails['gitlab_email_enabled'] = true
+
 gitlab_rails['gitlab_email_from'] = 'gitlab@[domínio]'
+
 gitlab_rails['gitlab_email_display_name'] = 'gitlab'
 
 gitlab_rails['gitlab_shell_ssh_port'] = [número da porta ssh utilizada]
