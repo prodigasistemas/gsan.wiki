@@ -75,33 +75,28 @@ sudo vim /etc/nginx/conf.d/sonar.conf
 sudo service nginx restart
 ``
 
-# Se perder a senha de admin, entre no banco e a resete
+### Se perder a senha de admin, entre no banco e a resete
 
-update users set crypted_password = '88c991e39bb88b94178123a849606905ebf440f5', salt='6522f3c5007ae910ad690bb1bdbf264a34884c6d' where login = 'admin'
+    update users set crypted_password = '88c991e39bb88b94178123a849606905ebf440f5', salt='6522f3c5007ae910ad690bb1bdbf264a34884c6d' where login = 'admin'
 
-Sonar Runner
-
+## Sonar Runner
 http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Runner
 
-ssh [usuario@ip-do-servidor] 
+    ssh [usuario@ip-do-servidor] 
 
-wget http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/sonar-runner-dist-2.4.zip
+    wget http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/sonar-runner-dist-2.4.zip
 
-unzip sonar-runner-dist-2.4.zip
+    unzip sonar-runner-dist-2.4.zip
 
-sudo mv sonar-runner-2.4 /opt/sonar-runner
+    sudo mv sonar-runner-2.4 /opt/sonar-runner
 
-vim /opt/sonar-runner/conf/sonar-runner.properties
-
-sonar.host.url=http://localhost:9000
-
-sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&amp;characterEncoding=utf8
-
-sonar.jdbc.username=sonar
-sonar.jdbc.password=sonar
-
-sonar.login=admin
-sonar.password=‘senha do usuário admin fornecida’
+    vim /opt/sonar-runner/conf/sonar-runner.properties
+      sonar.host.url=http://localhost:9000
+      sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&amp;characterEncoding=utf8
+      sonar.jdbc.username=sonar
+      sonar.jdbc.password=sonar
+      sonar.login=admin
+      sonar.password=‘senha do usuário admin fornecida’
 
 http://docs.sonarqube.org/display/SONAR/Analyzing+with+SonarQube+Runner
 
