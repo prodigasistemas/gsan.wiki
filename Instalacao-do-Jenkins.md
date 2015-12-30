@@ -227,7 +227,7 @@ chmod 775 ~/server/default/tmp
 
 chmod 775 ~/server/default/work
 
-# Para o wildfly - gsan-operacional, gsan-processos e gsan-batch(novo)
+## Para o wildfly - gsan-operacional, gsan-processos e gsan-batch(novo)
 su
 
 /etc/init.d/wildfly stop
@@ -235,17 +235,17 @@ su
 vim /etc/default/wildfly{.conf}
   JBOSS_USER=jenkins
 
-vim /etc/init.d/wildfly 
-# chown $JBOSS_USER $(dirname $JBOSS_PIDFILE) || true
+vim /etc/init.d/wildfly # comentar a linha abaixo
+chown $JBOSS_USER $(dirname $JBOSS_PIDFILE) || true
 
 $JBOSS_SCRIPT -c $JBOSS_CONFIG >> $JBOSS_CONSOLE_LOG 2>&1 &
 
-# Em produção
-# Check privileges
-#if [ `id -u` -ne 0 ]; then
-#   	echo "You need root privileges to run this script"
-#   	exit 1
-#fi
+## Em produção - comentar as linhas abaixo
+Check privileges
+if [ `id -u` -ne 0 ]; then
+   	echo "You need root privileges to run this script"
+   	exit 1
+fi
 
 sudo chown jboss:jboss -R /var/log/wildfly/
 
@@ -295,7 +295,7 @@ cp deploy.sh old_deploy.sh
 
 vim deploy.sh
 
-#!/bin/bash
+\#!/bin/bash
 
 ARQUIVO_ZIP=$1
 
