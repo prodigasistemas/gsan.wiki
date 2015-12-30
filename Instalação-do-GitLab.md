@@ -29,11 +29,17 @@ sudo chown www-data.www-data /etc/nginx/ssl
 sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/gitlab.key -out /etc/nginx/ssl/gitlab.crt
 
 Country Name (2 letter code) [AU]: BR
+
 State or Province Name (full name) [Some-State]: [estado]
+
 Locality Name (eg, city) []: [cidade]
+
 Organization Name (eg, company) [Internet Widgits Pty Ltd]: [nome da companhia]
+
 Organizational Unit Name (eg, section) []:
+
 Common Name (e.g. server FQDN or YOUR name) []: gitlab.[domínio]
+
 Email Address []: [e-mail]
 
 sudo chmod 700 /etc/nginx/ssl
