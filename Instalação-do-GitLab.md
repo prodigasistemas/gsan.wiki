@@ -86,12 +86,19 @@ postgresql['shared_buffers'] = "2GB"
 
 # Configurar o envio de e-mail via SMTP
 https://gitlab.com/gitlab-org/omnibus-gitlab/blob/master/doc/settings/smtp.md
+
 gitlab_rails['smtp_enable'] = true
+
 gitlab_rails['smtp_address'] = "smtp.[domínio]"
+
 gitlab_rails['smtp_port'] = 25
+
 gitlab_rails['smtp_user_name'] = "[usuário]"
+
 gitlab_rails['smtp_password'] = "[senha]"
+
 gitlab_rails['smtp_domain'] = "[domínio]"
+]
 gitlab_rails['smtp_authentication'] = "login"
 
 https://gitlab.com/gitlab-org/gitlab-recipes/tree/master/misc/ssl-certificate-implemented
