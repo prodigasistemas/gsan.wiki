@@ -107,22 +107,33 @@ http://docs.sonarqube.org/display/SONAR/Analyzing+with+SonarQube+Runner
 
 Settings
 http://sonar.[dominio]/settings?category=general&subcategory=general
+
   Server base URL: http://sonar.[dominio]
+
   Clicar no botão ‘Save General Settings’
 
 http://sonar.[dominio]/settings?category=general&subcategory=email
+
   SMTP host: smtp.[dominio]
+
   SMTP port: 25
+
   SMTP username: [usuario]
+
   SMTP password: ‘[senha do usuário fornecida]’
+
   From address: noreply@[dominio]
+
   Clicar no botão ‘Save Email Settings’
 
 http://sonar.[dominio]/settings?category=security
+
   Allow users to sign up online: true (Se desejar que usuários se cadastrem)
 
 http://sonar.[dominio]/users
+
   Para cadastrar usuários
 
 http://sonar.[dominio]/updatecenter
+
   Para instalar plugins no sonar
