@@ -140,7 +140,7 @@ Marcar o checkbox ‘Ignore SSL Certificate Errors’
     sudo vim /etc/gemrc
       gem: --no-rdoc --no-ri
 
-## Configuração dos builds no CI
+## Configuração dos builds no servidor do Jenkins
     sudo usermod -a -G rvm jenkins
     sudo su - jenkins
 
@@ -351,7 +351,7 @@ No servidor de aplicação, logar como usuário jboss
 
     exit 0
 
-## No servidor de integração continua
+## No servidor do Jenkins
     sudo apt-get install zip ant maven2
 
     sudo su - jenkins
@@ -366,12 +366,12 @@ No servidor de aplicação, logar como usuário jboss
 
     ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'ls -a' # para testar o acesso sem senha
 
-## Criar diretório de libs do jboss no CI
+## Criar diretório de libs do jboss no servidor do Jenkins
     mkdir -p /var/lib/jenkins/jboss-4.0.1sp1/client
 
     scp -P <porta-ssh> jboss@<ip-do-servidor>:/usr/local/jboss/client/* .
 
-## Criar diretório de dtd do jboss no CI (target ejb do buil.xml do gsan)
+## Criar diretório de dtd do jboss no servidor do Jenkins (target ejb do buil.xml do gsan)
     cd /var/lib/jenkins/jboss-4.0.1sp1/
 
     mkdir -p docs/dtd
