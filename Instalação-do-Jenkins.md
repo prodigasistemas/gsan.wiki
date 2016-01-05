@@ -75,7 +75,7 @@ Obs.: Ao salvar ele pedirá para cadastrar o novo usuário jenkins, e informe um
 
 ### Jenkins Location
 
-URL do Jenkins: http://jenkins.[ip-do-servidor]/
+URL do Jenkins: http://jenkins.[dominio]/
 
 Endereço de e-mail do administrador do sistema: [email-do-admin]
 
