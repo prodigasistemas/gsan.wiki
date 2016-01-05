@@ -32,6 +32,7 @@ http://sonar-pkg.sourceforge.net/
       exit
 
 ## Configurar o acesso ao banco de dados
+### No terminal
     sudo vim /opt/sonar/conf/sonar.properties
       sonar.jdbc.username=sonar
       sonar.jdbc.password=sonar
@@ -42,15 +43,14 @@ http://sonar-pkg.sourceforge.net/
 
     sudo service sonar restart
 
-http://[ip-do-servidor]:9000/
+**no navegador, acesse: http://[ip-do-servidor]:9000/**
 
-user: admin
+    user: admin
+    password: admin
 
-password: admin
+**no navegador, acesse: http://[ip-do-servidor]:9000/account/index**
 
-http://[ip-do-servidor]:9000/account/index
-
-senha alterada para: [nova-senha]
+    senha alterada para: [nova-senha]
 
 ## Configurar no nginx
 ``
@@ -60,17 +60,17 @@ sudo vim /etc/nginx/conf.d/sonar.conf
     server {
         listen 80;
         server_name sonar.[dominio];
-        access_log      	/var/log/nginx/sonar.access.log;
-        error_log         	/var/log/nginx/sonar.error.log;
+        access_log  /var/log/nginx/sonar.access.log;
+        error_log   /var/log/nginx/sonar.error.log;
 
         location / {
-            proxy_set_header    	Host $host;
-            proxy_set_header    	X-Real-IP $remote_addr;
-            proxy_set_header    	X-Forwarded-For $proxy_add_x_forwarded_for;
-            proxy_set_header    	X-Forwarded-Proto $scheme;
-            proxy_pass               http://localhost:9000;
+            proxy_set_header    Host $host;
+            proxy_set_header    X-Real-IP $remote_addr;
+            proxy_set_header    X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header    X-Forwarded-Proto $scheme;
+            proxy_pass          http://localhost:9000;
             proxy_read_timeout  90;
-            proxy_redirect  	http://localhost:9000 http://sonar.[dominio];
+            proxy_redirect      http://localhost:9000 http://sonar.[dominio];
         }
     }
 
@@ -101,34 +101,34 @@ http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Run
       sonar.login=admin
       sonar.password=‘senha do usuário admin fornecida’
 
-### Configuração
+### Configurações
 http://docs.sonarqube.org/display/SONAR/Analyzing+with+SonarQube+Runner
 
 #### Gerais
-http://sonar.[dominio]/settings?category=general&subcategory=general
+**no navegador, acesse: http://sonar.[dominio]/settings?category=general&subcategory=general**
 
-  Server base URL: http://sonar.[dominio]
+    Server base URL: http://sonar.[dominio]
 
-  Clicar no botão ‘Save General Settings’
+**Clicar no botão ‘Save General Settings’**
 
 #### Envio de e-mail
-http://sonar.[dominio]/settings?category=general&subcategory=email
+**no navegador, acesse: http://sonar.[dominio]/settings?category=general&subcategory=email**
 
-  SMTP host: smtp.[dominio]
-  SMTP port: 25
-  SMTP username: [usuario]
-  SMTP password: ‘[senha do usuário fornecida]’
-  From address: noreply@[dominio]
+    SMTP host: smtp.[dominio]
+    SMTP port: 25
+    SMTP username: [usuario]
+    SMTP password: ‘[senha do usuário fornecida]’
+    From address: noreply@[dominio]
 
-  Clicar no botão ‘Save Email Settings’
+**Clicar no botão ‘Save Email Settings’**
 
 #### Se desejar que usuários se cadastrem
-http://sonar.[dominio]/settings?category=security
+**no navegador, acesse: http://sonar.[dominio]/settings?category=security**
 
-  Allow users to sign up online: true
+    Allow users to sign up online: true
 
 #### Para cadastrar usuários
-http://sonar.[dominio]/users
+**no navegador, acesse: http://sonar.[dominio]/users**
 
 #### Para instalar plugins no sonar
-http://sonar.[dominio]/updatecenter
+**no navegador, acesse: http://sonar.[dominio]/updatecenter**
