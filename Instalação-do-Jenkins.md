@@ -427,30 +427,18 @@ http://docs.sonarqube.org/display/PLUG/Configuring+Jenkins+SonarQube+Plugin
 
 http://jenkins.<dominio>/configure
 
-SonarQube Runner
+    SonarQube Runner
+        SonarQube Runner
+            Name: SonarQube Runner 2.4
+            SONAR_RUNNER_HOME: /opt/sonar-runner
+            Desmarcar o checkbox ‘Install automatically’
 
-  SonarQube Runner
-
-    Name: SonarQube Runner 2.4
-
-    SONAR_RUNNER_HOME: /opt/sonar-runner
-
-    Desmarcar o checkbox ‘Install automatically’
-
-SonarQube
-
-  Name: SonarQube
-
-  Deixar desmarcado o checkbox ‘Disable’
-
-  Clicar no botão ‘Advanced...’
-
-  SonarQube account login: admin
-
-  SonarQube account password: <senha>
-
-  Database URL: jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
-
-  Database login: sonar
-
-  Database password: sonar
+    SonarQube
+        Name: SonarQube
+        Deixar desmarcado o checkbox ‘Disable’
+        Clicar no botão ‘Advanced...’
+        SonarQube account login: admin
+        SonarQube account password: <senha>
+        Database URL: jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
+        Database login: sonar
+        Database password: sonar
