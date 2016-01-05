@@ -1,6 +1,9 @@
 ## Sonar WebApp
 http://docs.sonarqube.org/display/SONAR/Installing
 
+## Instalação do Java 7
+    sudo apt-get install openjdk-7-jre
+
 ## Instalação
 http://sonar-pkg.sourceforge.net/
 
