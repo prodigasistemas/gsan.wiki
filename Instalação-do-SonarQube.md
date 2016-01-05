@@ -84,7 +84,7 @@ sudo service nginx restart
 
 ## Sonar Runner
 http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Runner
-
+### Instalação
     ssh [usuario@ip-do-servidor] 
 
     wget http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/sonar-runner-dist-2.4.zip
@@ -101,37 +101,34 @@ http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Run
       sonar.login=admin
       sonar.password=‘senha do usuário admin fornecida’
 
+### Configuração
 http://docs.sonarqube.org/display/SONAR/Analyzing+with+SonarQube+Runner
 
-Settings
+#### Gerais
 http://sonar.[dominio]/settings?category=general&subcategory=general
 
   Server base URL: http://sonar.[dominio]
 
   Clicar no botão ‘Save General Settings’
 
+#### Envio de e-mail
 http://sonar.[dominio]/settings?category=general&subcategory=email
 
   SMTP host: smtp.[dominio]
-
   SMTP port: 25
-
   SMTP username: [usuario]
-
   SMTP password: ‘[senha do usuário fornecida]’
-
   From address: noreply@[dominio]
 
   Clicar no botão ‘Save Email Settings’
 
+#### Se desejar que usuários se cadastrem
 http://sonar.[dominio]/settings?category=security
 
-  Allow users to sign up online: true (Se desejar que usuários se cadastrem)
+  Allow users to sign up online: true
 
+#### Para cadastrar usuários
 http://sonar.[dominio]/users
 
-  Para cadastrar usuários
-
+#### Para instalar plugins no sonar
 http://sonar.[dominio]/updatecenter
-
-  Para instalar plugins no sonar
