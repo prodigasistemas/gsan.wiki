@@ -104,7 +104,7 @@ Porta SMTP: 25
 
 ### Gitlab
 
-Gitlab host URL: https://gitlab.<dominio>
+Gitlab host URL: https://gitlab.[dominio]/
 
 API Token: ‘token do usuario jenkins criado no gitlab’
 
