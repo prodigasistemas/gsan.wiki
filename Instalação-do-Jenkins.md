@@ -23,9 +23,8 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
     sudo usermod -a -G jenkins suporte # adiciona o usuario suporte ao grupo jenkins
 
-### no navegador: http://[ip-do-servidor]:8085/pluginManager/
-
-## Plugins: Atualizar todos e instalar os abaixo:
+## Plugins: atualizar todos e instalar os abaixo:
+**no navegador, acessar: http://[ip-do-servidor]:8085/pluginManager/**
 
 https://wiki.jenkins-ci.org/display/JENKINS/GitLab+Plugin
 
@@ -44,21 +43,20 @@ https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
 https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
 
 ## Adicionar a chave pública nos servidores de homologação e produção
+### No servidor do Jenkins 
     sudo su - jenkins
 
     ssh-keygen
 
     cat /var/lib/jenkins/.ssh/id_rsa.pub
-
-    [ ssh [servidor-de-homologacao], ssh [servidor-de-producao] ]
+### Nos servidores de homologação e produção
 
     sudo su - jenkins
 
     echo "[CHAVE SSH PUBLICA DO USUARIO JENKINS]" >> .ssh/authorized_keys
 
 ## Habilitar segurança
-
-http://[ip-do-servidor]:8085/configureSecurity/
+**no navegador, acessar: http://[ip-do-servidor]:8085/configureSecurity/**
 
 Marcar: Habilitar segurança
 
@@ -73,7 +71,7 @@ Adicionar o usuário jenkins e marcar todas as permissões para ele
 Obs.: Ao salvar ele pedirá para cadastrar o novo usuário jenkins, e informe uma senha
 
 ## Configurações globais do Jenkins
-http://[ip-do-servidor]:8085/configure
+**no navegador, acessar: http://[ip-do-servidor]:8085/configure**
 
 ### Jenkins Location
 
@@ -113,9 +111,7 @@ API Token: ‘token do usuario jenkins criado no gitlab’
 Marcar o checkbox ‘Ignore SSL Certificate Errors’
 
 ### No console
-
     exit
-
     sudo service jenkins restart
 
 ## NODE.JS
@@ -123,31 +119,22 @@ Marcar o checkbox ‘Ignore SSL Certificate Errors’
 
 ## LIBQTDEV para executar os testes de aceitação em rails
     sudo apt-get install qt5-default libqt5webkit5-dev
-
     sudo apt-get install xvfb
 
 ## POSTGRESQL
     sudo apt-get install postgresql postgresql-contrib postgresql-server-dev-9.3
-
     sudo -u postgres psql
       alter user postgres with encrypted password '[senha]';
       \q
-
     sudo vim /etc/postgresql/9.3/main/pg_hba.conf
       s/peer/md5/g
- 
     sudo service postgresql restart
 
 ## Importar o banco de testes do gsan no postgresql
-
     scp gsan_test.backup [usuario@ip-do-servidor]:~
-
     ssh [usuario@ip-do-servidor]
-
     sudo su - postgres
-
     executar o pg_restore
-
     exit
 
     sudo vim /etc/gemrc
@@ -155,13 +142,10 @@ Marcar o checkbox ‘Ignore SSL Certificate Errors’
 
 ## Configuração dos builds no CI
     sudo usermod -a -G rvm jenkins
-
     sudo su - jenkins
 
 ### OBS.: Nos jobs em rails:
-
     #!/bin/bash --login
-
     bundle config build.pg --with-pg-config=/usr/bin/pg_config
 
 ## Configurar o host no ngnix
@@ -197,7 +181,7 @@ http://doc.gitlab.com/ee/integration/jenkins.html
 http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
 
 ## Adicionar credenciais do usuário jenkins
-http://jenkins.[dominio]/credential-store/domain/_/newCredentials
+**no navegador, acessar: http://jenkins.[dominio]/credential-store/domain/_/newCredentials**
 
 Kind: SSH Username with private key
 
@@ -212,38 +196,24 @@ Private Key: From the Jenkins master ~/.ssh
 No servidor de aplicação, logar como usuário jboss
 
     sudo adduser jenkins
- 
     sudo passwd jenkins # troque a senha
-
     sudo usermod -a -G acesso jenkins
-
     sudo usermod -a -G jboss jenkins
-
     sudo usermod -a -G jenkins jboss
-
     sudo service sshd restart
 
 ### Para o jboss - gsan(online e batch)
-
     chmod 775 ~
-
     chmod 775 ~/server
-
     chmod 775 ~/server/default
-
     chmod 774 ~/server/default/deploy.sh
-
     chmod 775 ~/server/default/deploy
-
     chmod 775 ~/server/default/versions
-
     chmod 775 ~/server/default/tmp
-
     chmod 775 ~/server/default/work
 
 ## Para o wildfly - gsan-operacional, gsan-processos e gsan-batch(novo)
     su
-
     /etc/init.d/wildfly stop
 
     vim /etc/default/wildfly{.conf}
@@ -260,31 +230,19 @@ No servidor de aplicação, logar como usuário jboss
           exit 1
       fi
 
-
     sudo chown jboss:jboss -R /var/log/wildfly/
-
     chmod 775 /var/log/wildfly/
-
     chmod 664 /var/log/wildfly/*
-
     sudo chown jenkins:jboss -R /var/run/wildfly/
-
     sudo chmod 775 /var/run/wildfly/
-
     sudo chmod 664 /var/run/wildfly/*
-
     sudo chown jboss:jboss -R /opt/wildfly
-
     sudo chown jenkins /opt/wildfly
-
     chmod 775 /opt/wildfly
-
     cd /opt/wildfly
 
     find . -type d -exec chmod 775 {} \;
-
     find . -type f -exec chmod 664 {} \;
-
     find . -name *.sh -exec chmod +x {} \;
 
     rm -rf standalone/tmp/*
@@ -294,7 +252,6 @@ No servidor de aplicação, logar como usuário jboss
     /etc/init.d/wildfly start
 
 ### Analisar um momento para dar stop no jboss com o usuário que o iniciou
-
     ps aux | grep org.jboss.Main
     su
     rm -rf ~/server/default/tmp/*
@@ -350,7 +307,7 @@ No servidor de aplicação, logar como usuário jboss
 
 ## Atualizar o script de inicialização do jboss
 ``
-sudo vim /etc/init.d/jboss
+    sudo vim /etc/init.d/jboss
 ``
 
     #!/bin/bash
@@ -395,7 +352,6 @@ sudo vim /etc/init.d/jboss
     exit 0
 
 ## No servidor de integração continua
-
     sudo apt-get install zip ant maven2
 
     sudo su - jenkins
@@ -411,13 +367,11 @@ sudo vim /etc/init.d/jboss
     ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'ls -a' # para testar o acesso sem senha
 
 ## Criar diretório de libs do jboss no CI
-
     mkdir -p /var/lib/jenkins/jboss-4.0.1sp1/client
 
     scp -P <porta-ssh> jboss@<ip-do-servidor>:/usr/local/jboss/client/* .
 
 ## Criar diretório de dtd do jboss no CI (target ejb do buil.xml do gsan)
-
     cd /var/lib/jenkins/jboss-4.0.1sp1/
 
     mkdir -p docs/dtd
