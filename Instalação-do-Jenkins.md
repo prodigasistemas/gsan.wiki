@@ -24,8 +24,8 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
     sudo usermod -a -G jenkins suporte # adiciona o usuario suporte ao grupo jenkins
 
 ### no navegador: http://[ip-do-servidor]:8085/pluginManager/
-Atualizar todos os plugins
-Instalar os plugins:
+
+## Plugins: Atualizar todos e instalar os abaixo:
 
 https://wiki.jenkins-ci.org/display/JENKINS/GitLab+Plugin
 
@@ -43,11 +43,10 @@ https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
 
 https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
 
+## Adicionar a chave pública nos servidores de homologação e produção
     sudo su - jenkins
 
     ssh-keygen
-
-## Adicionar a chave pública nos servidores de homologação e produção
 
     cat /var/lib/jenkins/.ssh/id_rsa.pub
 
