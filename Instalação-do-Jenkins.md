@@ -425,7 +425,7 @@ http://docs.sonarqube.org/display/PLUG/Jenkins+Plugin
 
 http://docs.sonarqube.org/display/PLUG/Configuring+Jenkins+SonarQube+Plugin
 
-http://jenkins.<dominio>/configure
+**no navegador, acessar: http://jenkins.[dominio]/configure**
 
     SonarQube Runner
         SonarQube Runner
