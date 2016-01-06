@@ -406,7 +406,15 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
 ### Instalar o Ruby através do https://rvm.io
     sudo apt-get install curl git
 
-    curl -sSL https://get.rvm.io | sudo bash -s stable --ruby
+    sudo gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+
+    curl -sSL https://get.rvm.io | sudo bash -s stable
+
+    source /etc/profile.d/rvm.sh
+
+    sudo usermod -a -G rvm jenkins
+
+    rvmsudo rvm install 2.2.4
 
     sudo vim /etc/gemrc
       gem: --no-rdoc --no-ri
@@ -435,7 +443,7 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
     exit
 
 ### Configuração dos builds no servidor do Jenkins
-    sudo usermod -a -G rvm jenkins
+    
 
 ### OBS.: Nos jobs em Ruby on Rails:
     #!/bin/bash --login
