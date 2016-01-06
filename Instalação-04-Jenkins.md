@@ -4,6 +4,9 @@ http://www.desenvolvimentoagil.com.br/xp/praticas/integracao
 https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
 ## Instalar as JDKs
+### OpenJDK 7
+    sudo apt-get install openjdk-7-jdk
+
 ### JDK6 da Oracle
 http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
 
