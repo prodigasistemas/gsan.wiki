@@ -59,24 +59,26 @@ Download no computador local
 
     sudo usermod -a -G jenkins suporte # adiciona o usuario suporte ao grupo jenkins
 
-## Plugins: atualizar todos e instalar os abaixo:
+## Plugins: atualizar todos e instalar os listados abaixo, quando necessário:
 **no navegador, acessar: http://[ip-do-servidor]:8085/pluginManager/**
 
+### Necessários
 https://wiki.jenkins-ci.org/display/JENKINS/GitLab+Plugin
 
 https://wiki.jenkins-ci.org/display/JENKINS/Gitlab+Hook+Plugin
 
-http://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
-
 https://wiki.jenkins-ci.org/display/JENKINS/SonarQube+plugin
 
+https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
+
+### Para aplicações desenvolvidas em Ruby on Rails
 https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
 
 https://wiki.jenkins-ci.org/display/JENKINS/DocLinks+Plugin
 
 https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
 
-https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
+http://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
 
 ## Adicionar a chave pública nos servidores de homologação e produção
 ### No servidor do Jenkins 
