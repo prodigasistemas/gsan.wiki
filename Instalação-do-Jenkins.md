@@ -1,7 +1,7 @@
 https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
 ## Instalação de JDKs
-### JDK6
+### JDK6 da Oracle
 http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
 
 Download no computador local
@@ -18,7 +18,7 @@ Download no computador local
 
     sudo ln -s /usr/lib/jvm/jdk1.6.0_45/ /usr/lib/jvm/java-6
 
-### JDK8
+### JDK8 da Oracle
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
 Download no computador local
