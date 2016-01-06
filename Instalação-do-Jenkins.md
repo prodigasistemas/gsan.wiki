@@ -1,5 +1,41 @@
 https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
+## Instalação de JDKs
+### JDK6
+http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
+
+Download no computador local
+
+    scp jdk-6u45-linux-x64.bin <usuario@ip-do-servidor>:~
+
+    ssh <usuario@ip-do-servidor>
+
+    bash jdk-6u45-linux-x64.bin
+
+    sudo mv jdk1.6.0_45/ /usr/lib/jvm
+
+    sudo chown -R root:root /usr/lib/jvm/jdk1.6.0_45/
+
+    sudo ln -s /usr/lib/jvm/jdk1.6.0_45/ /usr/lib/jvm/java-6
+
+### JDK8
+http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+
+Download no computador local
+
+    scp jdk-8u60-linux-x64.tar.gz cosanpa-redmine-server:~
+
+    ssh <usuario@ip-do-servidor>
+
+    tar -xvzf jdk-8u60-linux-x64.tar.gz
+
+    sudo mv jdk1.8.0_60/ /usr/lib/jvm
+
+    sudo chown -R root:root /usr/lib/jvm/jdk1.8.0_60/
+
+    sudo ln -s /usr/lib/jvm/jdk1.8.0_60/ /usr/lib/jvm/java-8
+
+## Instalação do Jenkins
     ssh [usuario@ip-do-servidor]
 
     wget -q -O - http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
@@ -383,42 +419,6 @@ No servidor de aplicação, logar como usuário jboss
     wget http://www.jboss.org/j2ee/dtd/jboss_4_0.dtd
 
     wget http://www.jboss.org/j2ee/dtd/service-ref_4_0.dtd
-
-## Criar job do gsan
-
-### Instalação JDK6
-http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
-
-Download no computador local
-
-    scp jdk-6u45-linux-x64.bin <usuario@ip-do-servidor>:~
-
-    ssh <usuario@ip-do-servidor>
-
-    bash jdk-6u45-linux-x64.bin
-
-    sudo mv jdk1.6.0_45/ /usr/lib/jvm
-
-    sudo chown -R root:root /usr/lib/jvm/jdk1.6.0_45/
-
-    sudo ln -s /usr/lib/jvm/jdk1.6.0_45/ /usr/lib/jvm/java-6
-
-### Instalação do JDK8
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-
-Download no computador local
-
-    scp jdk-8u60-linux-x64.tar.gz cosanpa-redmine-server:~
-
-    ssh <usuario@ip-do-servidor>
-
-    tar -xvzf jdk-8u60-linux-x64.tar.gz
-
-    sudo mv jdk1.8.0_60/ /usr/lib/jvm
-
-    sudo chown -R root:root /usr/lib/jvm/jdk1.8.0_60/
-
-    sudo ln -s /usr/lib/jvm/jdk1.8.0_60/ /usr/lib/jvm/java-8
 
 ## Integração com o SonarQube
 http://docs.sonarqube.org/display/PLUG/Jenkins+Plugin
