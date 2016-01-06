@@ -416,6 +416,8 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
 
     rvmsudo rvm install 2.2.4
 
+    rvm alias create default 2.2.4
+
     sudo vim /etc/gemrc
       gem: --no-rdoc --no-ri
 
