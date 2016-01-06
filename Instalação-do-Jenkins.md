@@ -89,6 +89,8 @@ http://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
     cat /var/lib/jenkins/.ssh/id_rsa.pub
 ### Nos servidores de homologação e produção
 
+    sudo adduser jenkins
+
     sudo su - jenkins
 
     echo "[CHAVE SSH PUBLICA DO USUARIO JENKINS]" >> .ssh/authorized_keys
