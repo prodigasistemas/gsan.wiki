@@ -71,7 +71,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/SonarQube+plugin
 
 https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
 
-### Para aplicações desenvolvidas em Ruby on Rails
+### Para build de aplicações desenvolvidas em Ruby on Rails
 https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
 
 https://wiki.jenkins-ci.org/display/JENKINS/DocLinks+Plugin
@@ -152,41 +152,7 @@ Marcar o checkbox ‘Ignore SSL Certificate Errors’
     exit
     sudo service jenkins restart
 
-## NODE.JS
-    sudo apt-get install nodejs
-
-## LIBQTDEV para executar os testes de aceitação em rails
-    sudo apt-get install qt5-default libqt5webkit5-dev
-    sudo apt-get install xvfb
-
-## POSTGRESQL
-    sudo apt-get install postgresql postgresql-contrib postgresql-server-dev-9.3
-    sudo -u postgres psql
-      alter user postgres with encrypted password '[senha]';
-      \q
-    sudo vim /etc/postgresql/9.3/main/pg_hba.conf
-      s/peer/md5/g
-    sudo service postgresql restart
-
-## Importar o banco de testes do gsan no postgresql
-    scp gsan_test.backup [usuario@ip-do-servidor]:~
-    ssh [usuario@ip-do-servidor]
-    sudo su - postgres
-    executar o pg_restore
-    exit
-
-    sudo vim /etc/gemrc
-      gem: --no-rdoc --no-ri
-
-## Configuração dos builds no servidor do Jenkins
-    sudo usermod -a -G rvm jenkins
-    sudo su - jenkins
-
-### OBS.: Nos jobs em rails:
-    #!/bin/bash --login
-    bundle config build.pg --with-pg-config=/usr/bin/pg_config
-
-## Configurar o host no ngnix
+### Configurar o host no Ngnix
 ``
     vim /etc/nginx/conf.d/jenkins.conf
 ``
@@ -212,6 +178,29 @@ Marcar o checkbox ‘Ignore SSL Certificate Errors’
 ``
 sudo service nginx restart
 ``
+
+## Integração com o SonarQube
+http://docs.sonarqube.org/display/PLUG/Jenkins+Plugin
+
+http://docs.sonarqube.org/display/PLUG/Configuring+Jenkins+SonarQube+Plugin
+
+**no navegador, acessar: http://jenkins.[dominio]/configure**
+
+    SonarQube Runner
+        SonarQube Runner
+            Name: SonarQube Runner 2.4
+            SONAR_RUNNER_HOME: /opt/sonar-runner
+            Desmarcar o checkbox ‘Install automatically’
+
+    SonarQube
+        Name: SonarQube
+        Deixar desmarcado o checkbox ‘Disable’
+        Clicar no botão ‘Advanced...’
+        SonarQube account login: admin
+        SonarQube account password: <senha>
+        Database URL: jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
+        Database login: sonar
+        Database password: sonar
 
 ## Integração com o GitLab
 http://doc.gitlab.com/ee/integration/jenkins.html
@@ -295,7 +284,7 @@ No servidor de aplicação, logar como usuário jboss
     rm -rf ~/server/default/tmp/*
     rm -rf ~/server/default/work/*
 
-### Depois dar o start com o usuário jenkins
+**Depois dar o start com o usuário jenkins**
 
 ### Atualizar o script deploy.sh e torná-lo executável
 ``
@@ -343,7 +332,7 @@ No servidor de aplicação, logar como usuário jboss
         fi
     fi
 
-## Atualizar o script de inicialização do jboss
+## Atualizar o script de inicialização do Jboss
 ``
     sudo vim /etc/init.d/jboss
 ``
@@ -422,25 +411,41 @@ No servidor de aplicação, logar como usuário jboss
 
     wget http://www.jboss.org/j2ee/dtd/service-ref_4_0.dtd
 
-## Integração com o SonarQube
-http://docs.sonarqube.org/display/PLUG/Jenkins+Plugin
+## Configurar ferramentas para build de aplicações desenvolvidas em Ruby on Rails
+### Instalar o Ruby através do https://rvm.io
+    sudo apt-get install curl git
 
-http://docs.sonarqube.org/display/PLUG/Configuring+Jenkins+SonarQube+Plugin
+    curl -sSL https://get.rvm.io | sudo bash -s stable --ruby
 
-**no navegador, acessar: http://jenkins.[dominio]/configure**
+    sudo vim /etc/gemrc
+      gem: --no-rdoc --no-ri
 
-    SonarQube Runner
-        SonarQube Runner
-            Name: SonarQube Runner 2.4
-            SONAR_RUNNER_HOME: /opt/sonar-runner
-            Desmarcar o checkbox ‘Install automatically’
+### Instalar o Node.js
+    sudo apt-get install nodejs
 
-    SonarQube
-        Name: SonarQube
-        Deixar desmarcado o checkbox ‘Disable’
-        Clicar no botão ‘Advanced...’
-        SonarQube account login: admin
-        SonarQube account password: <senha>
-        Database URL: jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
-        Database login: sonar
-        Database password: sonar
+### Instalar o Libqtdev, para executar os testes de aceitação em Ruby on Rails
+    sudo apt-get install qt5-default libqt5webkit5-dev
+    sudo apt-get install xvfb
+
+### Instalar o banco de dados PostgreSQL
+    sudo apt-get install postgresql postgresql-contrib postgresql-server-dev-9.3
+    sudo -u postgres psql
+      alter user postgres with encrypted password '[senha]';
+      \q
+    sudo vim /etc/postgresql/9.3/main/pg_hba.conf
+      s/peer/md5/g
+    sudo service postgresql restart
+
+### Importar o banco de dados de testes do GSAN no PostgreSQL instalado no servidor do Jenkins
+    scp gsan_test.backup [usuario@ip-do-servidor]:~
+    ssh [usuario@ip-do-servidor]
+    sudo su - postgres
+    executar o pg_restore
+    exit
+
+### Configuração dos builds no servidor do Jenkins
+    sudo usermod -a -G rvm jenkins
+
+### OBS.: Nos jobs em Ruby on Rails:
+    #!/bin/bash --login
+    bundle config build.pg --with-pg-config=/usr/bin/pg_config
