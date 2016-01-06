@@ -1,6 +1,9 @@
+# Jenkins - Servidor de Integração Contínua
+http://www.desenvolvimentoagil.com.br/xp/praticas/integracao
+
 https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
-## Instalação de JDKs
+## Instalar as JDKs
 ### JDK6 da Oracle
 http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
 
@@ -35,7 +38,7 @@ Download no computador local
 
     sudo ln -s /usr/lib/jvm/jdk1.8.0_60/ /usr/lib/jvm/java-8
 
-## Instalação do Jenkins
+## Instalar o Jenkins
     ssh [usuario@ip-do-servidor]
 
     wget -q -O - http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
@@ -70,7 +73,7 @@ Download no computador local
     https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
     https://wiki.jenkins-ci.org/display/JENKINS/DocLinks+Plugin
     https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
-    http://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
 
 ## Adicionar a chave pública nos servidores de homologação e produção
 ### No servidor do Jenkins 
@@ -100,7 +103,7 @@ Download no computador local
 
     Adicionar o usuário jenkins e marcar todas as permissões para ele
 
-**Obs.: Ao salvar ele pedirá para cadastrar o novo usuário jenkins, e informe uma senha**
+**Obs.: Ao salvar ele pedirá para cadastrar o novo usuário jenkins, informe uma senha**
 
 ## Configurações globais do Jenkins
 **no navegador, acessar: http://[ip-do-servidor]:8085/configure**
@@ -110,16 +113,12 @@ Download no computador local
 
     Endereço de e-mail do administrador do sistema: [email-do-admin]
 
-### JDK
-``
-Nome: jdk8
-JAVA_HOME: /usr/lib/jvm/java-8
-``
+### JDKs para adicionar
+    Nome: jdk8
+    JAVA_HOME: /usr/lib/jvm/java-8
 
-``
-Nome: jdk6
-JAVA_HOME: /usr/lib/jvm/java-6
-``
+    Nome: jdk6
+    JAVA_HOME: /usr/lib/jvm/java-6
 
 ### Notificação de E-mail
     Servidor SMTP: mail.[dominio]
@@ -130,23 +129,21 @@ JAVA_HOME: /usr/lib/jvm/java-6
 
     Nome do Usuário: [usuario]
 
-    Senha: ‘senha do usuário redmine fornecida’
+    Senha: [senha]
 
     Porta SMTP: 25
 
 ### Gitlab
+    Gitlab host URL: https://gitlab.[dominio]/
 
-Gitlab host URL: https://gitlab.[dominio]/
+    API Token: ‘token do usuario jenkins criado no gitlab’
 
-API Token: ‘token do usuario jenkins criado no gitlab’
-
-Marcar o checkbox ‘Ignore SSL Certificate Errors’
+    Marcar o checkbox ‘Ignore SSL Certificate Errors’
 
 ### No console
-    exit
     sudo service jenkins restart
 
-### Configurar o host no Ngnix
+## Configurar o host no servidor web Ngnix
 ``
     vim /etc/nginx/conf.d/jenkins.conf
 ``
@@ -204,18 +201,16 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
 ## Adicionar credenciais do usuário jenkins
 **no navegador, acessar: http://jenkins.[dominio]/credential-store/domain/_/newCredentials**
 
-Kind: SSH Username with private key
+    Kind: SSH Username with private key
 
-Scope: Global (Jenkins, nodes, items, all child items, etc)
+    Scope: Global (Jenkins, nodes, items, all child items, etc)
 
-Username: jenkins
+    Username: jenkins
 
-Private Key: From the Jenkins master ~/.ssh
+    Private Key: From the Jenkins master ~/.ssh
 
 ## Build e Deploy de aplicações Java
-
-No servidor de aplicação, logar como usuário jboss
-
+### No servidor de aplicação
     sudo adduser jenkins
     sudo passwd jenkins # troque a senha
     sudo usermod -a -G acesso jenkins
@@ -223,7 +218,7 @@ No servidor de aplicação, logar como usuário jboss
     sudo usermod -a -G jenkins jboss
     sudo service sshd restart
 
-### Para o jboss - gsan(online e batch)
+### Para o Jboss4 - [ gsan(online e batch) ]
     chmod 775 ~
     chmod 775 ~/server
     chmod 775 ~/server/default
@@ -233,7 +228,7 @@ No servidor de aplicação, logar como usuário jboss
     chmod 775 ~/server/default/tmp
     chmod 775 ~/server/default/work
 
-## Para o wildfly - gsan-operacional, gsan-processos e gsan-batch(novo)
+## Para o wildfly - [ gsan-operacional, gsan-processos e gsan-batch(novo) ]
     su
     /etc/init.d/wildfly stop
 
@@ -281,10 +276,9 @@ No servidor de aplicação, logar como usuário jboss
 **Depois dar o start com o usuário jenkins**
 
 ### Atualizar o script deploy.sh e torná-lo executável
-``
     cd ~/server/default/
+
     cp deploy.sh old_deploy.sh
-``
 
 ``
     vim deploy.sh
