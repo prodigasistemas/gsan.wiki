@@ -23,7 +23,7 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
 
 Download no computador local
 
-    scp jdk-8u60-linux-x64.tar.gz cosanpa-redmine-server:~
+    scp jdk-8u60-linux-x64.tar.gz <usuario@ip-do-servidor>:~
 
     ssh <usuario@ip-do-servidor>
 
