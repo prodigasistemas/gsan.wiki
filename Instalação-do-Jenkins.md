@@ -57,28 +57,20 @@ Download no computador local
 
     sudo service jenkins start
 
-    sudo usermod -a -G jenkins suporte # adiciona o usuario suporte ao grupo jenkins
-
 ## Plugins: atualizar todos e instalar os listados abaixo, quando necessário:
 **no navegador, acessar: http://[ip-do-servidor]:8085/pluginManager/**
 
 ### Necessários
-https://wiki.jenkins-ci.org/display/JENKINS/GitLab+Plugin
-
-https://wiki.jenkins-ci.org/display/JENKINS/Gitlab+Hook+Plugin
-
-https://wiki.jenkins-ci.org/display/JENKINS/SonarQube+plugin
-
-https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/GitLab+Plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/Gitlab+Hook+Plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/SonarQube+plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
 
 ### Para build de aplicações desenvolvidas em Ruby on Rails
-https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
-
-https://wiki.jenkins-ci.org/display/JENKINS/DocLinks+Plugin
-
-https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
-
-http://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/DocLinks+Plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
+    http://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
 
 ## Adicionar a chave pública nos servidores de homologação e produção
 ### No servidor do Jenkins 
@@ -98,49 +90,49 @@ http://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
 ## Habilitar segurança
 **no navegador, acessar: http://[ip-do-servidor]:8085/configureSecurity/**
 
-Marcar: Habilitar segurança
+    Marcar: Habilitar segurança
 
-Marcar: Base de dados interna do Jenkins
+    Marcar: Base de dados interna do Jenkins
 
-Desmarcar: Permitir que os usuários se inscrevam
+    Desmarcar: Permitir que os usuários se inscrevam
 
-Marcar: Segurança baseada em matriz
+    Marcar: Segurança baseada em matriz
 
-Adicionar o usuário jenkins e marcar todas as permissões para ele
+    Adicionar o usuário jenkins e marcar todas as permissões para ele
 
-Obs.: Ao salvar ele pedirá para cadastrar o novo usuário jenkins, e informe uma senha
+**Obs.: Ao salvar ele pedirá para cadastrar o novo usuário jenkins, e informe uma senha**
 
 ## Configurações globais do Jenkins
 **no navegador, acessar: http://[ip-do-servidor]:8085/configure**
 
 ### Jenkins Location
+    URL do Jenkins: http://jenkins.[dominio]/
 
-URL do Jenkins: http://jenkins.[dominio]/
-
-Endereço de e-mail do administrador do sistema: [email-do-admin]
+    Endereço de e-mail do administrador do sistema: [email-do-admin]
 
 ### JDK
+``
 Nome: jdk8
-
 JAVA_HOME: /usr/lib/jvm/java-8
+``
 
+``
 Nome: jdk6
-
 JAVA_HOME: /usr/lib/jvm/java-6
+``
 
 ### Notificação de E-mail
+    Servidor SMTP: mail.[dominio]
 
-Servidor SMTP: mail.[dominio]
+    Clicar no ‘botão Avançado’
 
-Clicar no ‘botão Avançado’
+    Marcar o checkbox ‘Usar autenticação SMTP’
 
-Marcar o checkbox ‘Usar autenticação SMTP’
+    Nome do Usuário: [usuario]
 
-Nome do Usuário: [usuario]
+    Senha: ‘senha do usuário redmine fornecida’
 
-Senha: ‘senha do usuário redmine fornecida’
-
-Porta SMTP: 25
+    Porta SMTP: 25
 
 ### Gitlab
 
