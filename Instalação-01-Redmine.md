@@ -198,6 +198,8 @@ http://www.redmine.org/projects/redmine/wiki/EmailConfiguration
 
     sudo update-rc.d unicorn_redmine defaults
 
+    /etc/init.d/unicorn_redmine start
+
     cd /var/www/redmine
 
 
