@@ -189,7 +189,7 @@ http://docs.sonarqube.org/display/PLUG/Configuring+Jenkins+SonarQube+Plugin
     SonarQube
         Name: SonarQube
         Deixar desmarcado o checkbox ‘Disable’
-        **Clicar no botão ‘Advanced...’**
+        Clicar no botão ‘Advanced...’
         SonarQube account login: admin
         SonarQube account password: <senha>
         Database URL: jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
@@ -430,11 +430,14 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
 
 ### Instalar o banco de dados PostgreSQL
     sudo apt-get install postgresql postgresql-contrib postgresql-server-dev-9.3
+
     sudo -u postgres psql
       alter user postgres with encrypted password '[senha]';
       \q
+
     sudo vim /etc/postgresql/9.3/main/pg_hba.conf
       s/peer/md5/g
+
     sudo service postgresql restart
 
 ### Importar o banco de dados de testes do GSAN no PostgreSQL instalado no servidor do Jenkins
