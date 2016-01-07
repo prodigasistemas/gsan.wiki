@@ -78,7 +78,7 @@ https://github.com/rmagick/rmagick
 ## Testar a instalação
     bundle exec rails server webrick -e production -b [ip-do-servidor]
 
-** no navegador, acessar: http://[ip-do-servidor]:3000/**
+**no navegador, acessar: http://[ip-do-servidor]:3000/**
     login: admin
     senha: admin
 
