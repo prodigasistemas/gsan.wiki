@@ -189,7 +189,7 @@ http://docs.sonarqube.org/display/PLUG/Configuring+Jenkins+SonarQube+Plugin
     SonarQube
         Name: SonarQube
         Deixar desmarcado o checkbox ‘Disable’
-        Clicar no botão ‘Advanced...’
+        **Clicar no botão ‘Advanced...’**
         SonarQube account login: admin
         SonarQube account password: <senha>
         Database URL: jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
