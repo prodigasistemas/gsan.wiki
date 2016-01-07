@@ -109,12 +109,9 @@ vim config/configuration.yml
 
 ## Configurar o servidor de aplicação Unicorn
 
-### Acessar a pasta do redmine
-    cd /var/www/redmine
-
 ### Criar o script de inicialização do unicorn
 ``
-vim config/unicorn_init.sh
+vim /var/www/redmine/config/unicorn_init.sh
 ``
 
     #!/bin/bash
@@ -203,7 +200,7 @@ vim config/unicorn_init.sh
     esac
 
 ### Configurar o script como serviço inicializável
-    chmod +x config/unicorn_init.sh
+    chmod +x /var/www/redmine/config/unicorn_init.sh
 
     cd /etc/init.d
 
@@ -215,7 +212,7 @@ vim config/unicorn_init.sh
 
 ### Criar o arquivo de configuração do Unicorn
 ``
-vim /var/www/redmineconfig/unicorn.rb
+vim /var/www/redmine/config/unicorn.rb
 ``
 
     worker_processes 4
