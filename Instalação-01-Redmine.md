@@ -1,6 +1,270 @@
 # Redmine - Gestão de projetos
 http://www.redmine.org/projects/redmine/wiki/RedmineInstall
 
-## Instalar
+## Instalar Ruby
+https://rvm.io/rvm/install
+
+    sudo apt-get install curl
+
+    sudo gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+
+    curl -sSL https://get.rvm.io | sudo bash -s stable
+
+    source /etc/profile.d/rvm.sh
+
+    sudo usermod -a -G rvm [usuario]
+
+    rvmsudo rvm install 2.2.4
+
+    rvm alias create default 2.2.4
+
+    sudo vim /etc/gemrc
+      gem: --no-rdoc --no-ri
+
+## Instalar o servidor web Nginx
+http://nginx.org/en/linux_packages.html
+
+    wget http://nginx.org/keys/nginx_signing.key
+
+    sudo apt-key add nginx_signing.key
+
+    sudo vim /etc/apt/sources.list
+      deb http://nginx.org/packages/ubuntu/ [codename] nginx
+
+    sudo apt-get update
+
+    sudo apt-get install nginx
+
+## Instalar o Imagemagick Dev
+https://github.com/rmagick/rmagick
+    sudo apt-get install libmagickwand-dev
+
+## Instalar o banco de dados MySQL
+    sudo apt-get install mysql-server libmysqlclient-dev
+
+    mysql -u root -p
+      CREATE DATABASE redmine CHARACTER SET utf8;
+      CREATE USER 'redmine'@'localhost' IDENTIFIED BY '[senha]';
+      GRANT ALL PRIVILEGES ON redmine.* TO 'redmine'@'localhost';
+
+## Instalar Redmine
     wget http://www.redmine.org/releases/redmine-3.2.0.tar.gz
 
+    tar -xvzf redmine-3.2.0.tar.gz
+
+    sudo mv redmine-3.2.0 /var/www/redmine
+
+    cd /var/www/redmine
+
+    cp config/database.yml.example config/database.yml
+
+    vim config/database.yml
+      production:
+        username: [usuario]
+        password: "[senha]"
+
+    gem install bundler
+
+    vim Gemfile.local
+      gem 'unicorn'
+
+    bundle install --without development test
+
+    RAILS_ENV=production bundle exec rake db:migrate
+
+    RAILS_ENV=production REDMINE_LANG=pt-BR bundle exec rake redmine:load_default_data
+
+## Testar a instalação
+    bundle exec rails server webrick -e production -b [ip-do-servidor]
+
+** no navegador, acessar: http://[ip-do-servidor]:3000/**
+    login: admin
+    senha: admin
+
+## Configuração de envio de e-mail
+http://www.redmine.org/projects/redmine/wiki/EmailConfiguration
+
+    cp config/configuration.yml.example config/configuration.yml
+
+    vim config/configuration.yml
+      production:
+        email_delivery:
+          delivery_method: :smtp
+          smtp_settings:
+            address: "smtp.[domino]"
+            port: 25
+            authentication: :login
+            domain: '[dominio]'
+            user_name: '[usuario]'
+            password: '[senha]'
+
+## Configurar o servidor de aplicação Unicorn
+    cd /var/www/redmine
+    vim config/unicorn_init.sh
+
+
+    #!/bin/sh
+    ### BEGIN INIT INFO
+    # Provides:          unicorn
+    # Required-Start:    $remote_fs $syslog
+    # Required-Stop:     $remote_fs $syslog
+    # Default-Start:     2 3 4 5
+    # Default-Stop:      0 1 6
+    # Short-Description: Manage unicorn server
+    # Description:       Start, stop, restart unicorn server for a specific application.
+    ### END INIT INFO
+    set -e
+
+    # Feel free to change any of the following variables for your app:
+    TIMEOUT=${TIMEOUT-60}
+    APP_ROOT=/var/www/redmine
+    PID=/tmp/.unicorn.redmine.pid
+    CMD="cd $APP_ROOT; bundle exec unicorn_rails -D -c $APP_ROOT/config/unicorn.rb -E production"
+    AS_USER=ubuntu
+    set -u
+
+    OLD_PIN="$PID.oldbin"
+
+    sig () {
+      test -s "$PID" && kill -$1 `cat $PID`
+    }
+
+    oldsig () {
+      test -s $OLD_PIN && kill -$1 `cat $OLD_PIN`
+    }
+
+    run () {
+      if [ "$(id -un)" = "$AS_USER" ]; then
+        eval $1
+      else
+        su -c "$1" - $AS_USER
+      fi
+    }
+
+    case "$1" in
+    start)
+      sig 0 && echo >&2 "Already running" && exit 0
+      run "$CMD"
+      ;;
+    stop)
+      sig QUIT && exit 0
+      echo >&2 "Not running"
+      ;;
+    force-stop)
+      sig TERM && exit 0
+      echo >&2 "Not running"
+      ;;
+    restart|reload)
+      sig HUP && echo reloaded OK && exit 0
+      echo >&2 "Couldn't reload, starting '$CMD' instead"
+      run "$CMD"
+      ;;
+    upgrade)
+      if sig USR2 && sleep 2 && sig 0 && oldsig QUIT
+      then
+        n=$TIMEOUT
+        while test -s $OLD_PIN && test $n -ge 0
+        do
+          printf '.' && sleep 1 && n=$(( $n - 1 ))
+        done
+        echo
+
+        if test $n -lt 0 && test -s $OLD_PIN
+        then
+          echo >&2 "$OLD_PIN still exists after $TIMEOUT seconds"
+          exit 1
+        fi
+        exit 0
+      fi
+      echo >&2 "Couldn't upgrade, starting '$CMD' instead"
+      run "$CMD"
+      ;;
+    reopen-logs)
+      sig USR1
+      ;;
+    *)
+      echo >&2 "Usage: $0 <start|stop|restart|upgrade|force-stop|reopen-logs>"
+      exit 1
+      ;;
+    esac
+
+
+    chmod +x config/unicorn_init.sh
+
+    cd /etc/init.d
+
+    sudo ln -s /var/www/redmine/config/unicorn_init.sh unicorn_redmine
+
+    sudo update-rc.d unicorn_redmine defaults
+
+    cd /var/www/redmine
+
+
+
+    vim config/unicorn.rb
+        worker_processes 4
+
+        APP_PATH="/var/www/redmine"
+        working_directory APP_PATH
+
+        listen "/tmp/.unicorn.redmine.sock", :backlog => 64
+
+        timeout 30
+
+        pid "/tmp/.unicorn.redmine.pid"
+
+        stderr_path APP_PATH + "/log/unicorn.stderr.log"
+        stdout_path APP_PATH + "/log/unicorn.stdout.log"
+
+        preload_app true
+        GC.respond_to?(:copy_on_write_friendly=) and
+          GC.copy_on_write_friendly = true
+
+        check_client_connection false
+
+        before_fork do |server, worker|
+          defined?(ActiveRecord::Base) and
+            ActiveRecord::Base.connection.disconnect!
+        end
+
+        after_fork do |server, worker|
+          defined?(ActiveRecord::Base) and
+            ActiveRecord::Base.establish_connection
+        end
+
+## Configurar o host no servidor web Ngnix
+    sudo vim /etc/nginx/conf.d/redmine.conf
+
+
+    upstream redmine {
+        server unix:/tmp/.unicorn.redmine.sock fail_timeout=0;
+    }
+
+    server {
+        listen       80;
+        server_name  redmine.[dominio];
+        access_log   /var/log/nginx/redmine.access.log;
+        error_log    /var/log/nginx/redmine.error.log;
+        root         /var/www/redmine/public;
+
+        location ^~ /assets/ {
+            expires max;
+            add_header Cache-Control public;
+        }
+
+        try_files $uri/index.html $uri.html $uri @redmine;
+
+        keepalive_timeout 10;
+
+        location @redmine {
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header Host $http_host;
+            proxy_redirect off;
+            proxy_pass http://redmine;
+        }
+    }
+
+## Configurar propriedades da pasta do redmine
+    sudo chown www-data:adm /var/www/
+
+    sudo chown www-data:adm -R /var/www/redmine/
