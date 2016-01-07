@@ -35,7 +35,7 @@ http://nginx.org/en/linux_packages.html
 
     sudo apt-get install nginx
 
-## Instalar o Imagemagick Dev
+## Instalar o pacote de desenvolvimento do Imagemagick
 https://github.com/rmagick/rmagick
 
     sudo apt-get install libmagickwand-dev
@@ -79,32 +79,45 @@ https://github.com/rmagick/rmagick
     bundle exec rails server webrick -e production -b [ip-do-servidor]
 
 **no navegador, acessar: http://[ip-do-servidor]:3000/**
+    
     login: admin
     senha: admin
 
-## Configuração de envio de e-mail
+## Configurar o envio de e-mail
 http://www.redmine.org/projects/redmine/wiki/EmailConfiguration
+
+### Copiar o arquivo de configuração
+    cd /var/www/redmine
 
     cp config/configuration.yml.example config/configuration.yml
 
-    vim config/configuration.yml
-      production:
-        email_delivery:
-          delivery_method: :smtp
-          smtp_settings:
-            address: "smtp.[domino]"
-            port: 25
-            authentication: :login
-            domain: '[dominio]'
-            user_name: '[usuario]'
-            password: '[senha]'
+### Editar os parâmetros
+``
+vim config/configuration.yml
+``
+
+    production:
+      email_delivery:
+        delivery_method: :smtp
+        smtp_settings:
+          address: "smtp.[domino]"
+          port: 25
+          authentication: :login
+          domain: '[dominio]'
+          user_name: '[usuario]'
+          password: '[senha]'
 
 ## Configurar o servidor de aplicação Unicorn
+
+### Acessar a pasta do redmine
     cd /var/www/redmine
-    vim config/unicorn_init.sh
 
+### Criar o script de inicialização do unicorn
+``
+vim config/unicorn_init.sh
+``
 
-    #!/bin/sh
+    #!/bin/bash
     ### BEGIN INIT INFO
     # Provides:          unicorn
     # Required-Start:    $remote_fs $syslog
@@ -189,7 +202,7 @@ http://www.redmine.org/projects/redmine/wiki/EmailConfiguration
       ;;
     esac
 
-
+### Configurar o script como serviço inicializável
     chmod +x config/unicorn_init.sh
 
     cd /etc/init.d
@@ -200,45 +213,45 @@ http://www.redmine.org/projects/redmine/wiki/EmailConfiguration
 
     /etc/init.d/unicorn_redmine start
 
-    cd /var/www/redmine
+### Criar o arquivo de configuração do Unicorn
+``
+vim /var/www/redmineconfig/unicorn.rb
+``
 
+    worker_processes 4
 
+    APP_PATH="/var/www/redmine"
+    working_directory APP_PATH
 
-    vim config/unicorn.rb
-        worker_processes 4
+    listen "/tmp/.unicorn.redmine.sock", :backlog => 64
 
-        APP_PATH="/var/www/redmine"
-        working_directory APP_PATH
+    timeout 30
 
-        listen "/tmp/.unicorn.redmine.sock", :backlog => 64
+    pid "/tmp/.unicorn.redmine.pid"
 
-        timeout 30
+    stderr_path APP_PATH + "/log/unicorn.stderr.log"
+    stdout_path APP_PATH + "/log/unicorn.stdout.log"
 
-        pid "/tmp/.unicorn.redmine.pid"
+    preload_app true
+    GC.respond_to?(:copy_on_write_friendly=) and
+      GC.copy_on_write_friendly = true
 
-        stderr_path APP_PATH + "/log/unicorn.stderr.log"
-        stdout_path APP_PATH + "/log/unicorn.stdout.log"
+    check_client_connection false
 
-        preload_app true
-        GC.respond_to?(:copy_on_write_friendly=) and
-          GC.copy_on_write_friendly = true
+    before_fork do |server, worker|
+      defined?(ActiveRecord::Base) and
+        ActiveRecord::Base.connection.disconnect!
+    end
 
-        check_client_connection false
-
-        before_fork do |server, worker|
-          defined?(ActiveRecord::Base) and
-            ActiveRecord::Base.connection.disconnect!
-        end
-
-        after_fork do |server, worker|
-          defined?(ActiveRecord::Base) and
-            ActiveRecord::Base.establish_connection
-        end
+    after_fork do |server, worker|
+      defined?(ActiveRecord::Base) and
+        ActiveRecord::Base.establish_connection
+    end
 
 ## Configurar o host no servidor web Ngnix
-
-    sudo vim /etc/nginx/conf.d/redmine.conf
-
+``
+sudo vim /etc/nginx/conf.d/redmine.conf
+``
 
     upstream redmine {
         server unix:/tmp/.unicorn.redmine.sock fail_timeout=0;
