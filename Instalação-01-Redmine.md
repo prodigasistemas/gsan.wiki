@@ -234,6 +234,7 @@ http://www.redmine.org/projects/redmine/wiki/EmailConfiguration
         end
 
 ## Configurar o host no servidor web Ngnix
+
     sudo vim /etc/nginx/conf.d/redmine.conf
 
 
@@ -269,3 +270,5 @@ http://www.redmine.org/projects/redmine/wiki/EmailConfiguration
     sudo chown www-data:adm /var/www/
 
     sudo chown www-data:adm -R /var/www/redmine/
+
+    sudo service nginx restart
