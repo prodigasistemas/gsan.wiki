@@ -168,11 +168,9 @@ http://gitlab.[domínio]/users/sign_in
 ## Integração com Jenkins CI
 
 1. Criar o usuário jenkins
-Name: Jenkins CI
-
-Username: jenkins
-
-Email: jenkins@[domínio]
+    Name: Jenkins CI
+    Username: jenkins
+    Email: jenkins@[domínio]
 
 2. Adicionar o usuário jenkins ao grupo [grupo-da-empresa], como master
 
