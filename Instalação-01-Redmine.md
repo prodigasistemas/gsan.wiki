@@ -1,7 +1,7 @@
 # Redmine - Gestão de projetos
 http://www.redmine.org/projects/redmine/wiki/RedmineInstall
 
-## Instalar Ruby
+## Instalar o interpretador da linguagem Ruby
 https://rvm.io/rvm/install
 
     sudo apt-get install curl
@@ -37,6 +37,7 @@ http://nginx.org/en/linux_packages.html
 
 ## Instalar o Imagemagick Dev
 https://github.com/rmagick/rmagick
+
     sudo apt-get install libmagickwand-dev
 
 ## Instalar o banco de dados MySQL
@@ -47,7 +48,7 @@ https://github.com/rmagick/rmagick
       CREATE USER 'redmine'@'localhost' IDENTIFIED BY '[senha]';
       GRANT ALL PRIVILEGES ON redmine.* TO 'redmine'@'localhost';
 
-## Instalar Redmine
+## Instalar o Redmine
     wget http://www.redmine.org/releases/redmine-3.2.0.tar.gz
 
     tar -xvzf redmine-3.2.0.tar.gz
