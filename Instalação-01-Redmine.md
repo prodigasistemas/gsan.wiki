@@ -200,7 +200,7 @@ vim /var/www/redmine/config/unicorn_init.sh
       ;;
     esac
 
-### Configurar o script como serviço inicializável
+### Configurar o script como serviço inicializável pelo sistema
     chmod +x /var/www/redmine/config/unicorn_init.sh
 
     cd /etc/init.d
