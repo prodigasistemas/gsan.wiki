@@ -108,6 +108,7 @@ vim config/configuration.yml
           password: '[senha]'
 
 ## Configurar o servidor de aplicação Unicorn
+http://unicorn.bogomips.org/
 
 ### Criar o script de inicialização do unicorn
 ``
