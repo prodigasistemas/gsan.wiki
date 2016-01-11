@@ -63,14 +63,17 @@ https://github.com/rmagick/rmagick
 
     cd /opt/redmine
 
-    cp config/database.yml.example config/database.yml
-
-    vim config/database.yml
-      production:
-        username: redmine
-        password: "redmine"
+    echo 'production:' > config/database.yml
+    echo '  adapter: mysql2' >> config/database.yml
+    echo '  database: redmine' >> config/database.yml
+    echo '  host: localhost' >> config/database.yml
+    echo '  username: redmine' >> config/database.yml
+    echo '  password: "redmine"' >> config/database.yml
+    echo '  encoding: utf8' >> config/database.yml
 
     gem install bundler
+
+    sudo apt-get install libgmp3-dev # Dependência da gem json
 
     echo "gem 'unicorn'" > Gemfile.local
 
@@ -79,6 +82,9 @@ https://github.com/rmagick/rmagick
     RAILS_ENV=production bundle exec rake db:migrate
 
     RAILS_ENV=production REDMINE_LANG=pt-BR bundle exec rake redmine:load_default_data
+
+    echo "production:" > config/secrets.yml
+    echo "  secret_key_base: $(bundle exec rake secret)" >> config/secrets.yml
 
 ## Testar a instalação
     bundle exec rails server webrick -e production -b [ip-do-servidor]
@@ -92,7 +98,7 @@ https://github.com/rmagick/rmagick
 http://www.redmine.org/projects/redmine/wiki/EmailConfiguration
 
 ### Copiar o arquivo de configuração
-    cd /var/www/redmine
+    cd /opt/redmine
 
     cp config/configuration.yml.example config/configuration.yml
 
@@ -117,7 +123,7 @@ http://unicorn.bogomips.org/
 
 ### Criar o script de inicialização do unicorn
 ``
-vim /var/www/redmine/config/unicorn_init.sh
+vim /opt/redmine/config/unicorn_init.sh
 ``
 
     #!/bin/bash
@@ -134,7 +140,7 @@ vim /var/www/redmine/config/unicorn_init.sh
 
     # Feel free to change any of the following variables for your app:
     TIMEOUT=${TIMEOUT-60}
-    APP_ROOT=/var/www/redmine
+    APP_ROOT=/opt/redmine
     PID=/tmp/.unicorn.redmine.pid
     CMD="cd $APP_ROOT; bundle exec unicorn_rails -D -c $APP_ROOT/config/unicorn.rb -E production"
     AS_USER=ubuntu
@@ -206,11 +212,11 @@ vim /var/www/redmine/config/unicorn_init.sh
     esac
 
 ### Configurar o script como serviço inicializável pelo sistema
-    chmod +x /var/www/redmine/config/unicorn_init.sh
+    chmod +x /opt/redmine/config/unicorn_init.sh
 
     cd /etc/init.d
 
-    sudo ln -s /var/www/redmine/config/unicorn_init.sh unicorn_redmine
+    sudo ln -s /opt/redmine/config/unicorn_init.sh unicorn_redmine
 
     sudo update-rc.d unicorn_redmine defaults
 
@@ -218,12 +224,12 @@ vim /var/www/redmine/config/unicorn_init.sh
 
 ### Criar o arquivo de configuração do Unicorn
 ``
-vim /var/www/redmine/config/unicorn.rb
+vim /opt/redmine/config/unicorn.rb
 ``
 
     worker_processes 4
 
-    APP_PATH="/var/www/redmine"
+    APP_PATH="/opt/redmine"
     working_directory APP_PATH
 
     listen "/tmp/.unicorn.redmine.sock", :backlog => 64
@@ -265,7 +271,7 @@ sudo vim /etc/nginx/conf.d/redmine.conf
         server_name  redmine.[dominio];
         access_log   /var/log/nginx/redmine.access.log;
         error_log    /var/log/nginx/redmine.error.log;
-        root         /var/www/redmine/public;
+        root         /opt/redmine/public;
 
         location ^~ /assets/ {
             expires max;
@@ -285,8 +291,6 @@ sudo vim /etc/nginx/conf.d/redmine.conf
     }
 
 ## Configurar propriedades da pasta do redmine
-    sudo chown www-data:adm /var/www/
-
-    sudo chown www-data:adm -R /var/www/redmine/
+    sudo chown ngnix:ngnix -R /opt/redmine/
 
     sudo service nginx restart
