@@ -1,6 +1,11 @@
 # Redmine - Gestão de projetos
 http://www.redmine.org/projects/redmine/wiki/RedmineInstall
 
+## Requisitos
+    Ubuntu 14.04 LTS
+    10 GB de espaço em Disco Rígido
+    4 GB de memória RAM
+
 ## Instalar o interpretador da linguagem Ruby
 https://rvm.io/rvm/install
 
