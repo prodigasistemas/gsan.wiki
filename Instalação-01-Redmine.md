@@ -9,7 +9,7 @@ http://www.redmine.org/projects/redmine/wiki/RedmineInstall
 ## Instalar o interpretador da linguagem Ruby
 https://rvm.io/rvm/install
 
-    sudo apt-get install curl
+    sudo apt-get -y install curl
 
     sudo gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
 
@@ -17,13 +17,15 @@ https://rvm.io/rvm/install
 
     source /etc/profile.d/rvm.sh
 
-    sudo usermod -a -G rvm [usuario]
+    sudo usermod -a -G rvm $USER
 
     rvmsudo rvm install 2.2.4
 
     rvmsudo rvm alias create default 2.2.4
 
     echo "gem: --no-rdoc --no-ri" | sudo tee /etc/gemrc
+
+    exit # sair e entrar novamente na sessão
 
 ## Instalar o servidor web Nginx
 http://nginx.org/en/linux_packages.html
@@ -36,41 +38,41 @@ http://nginx.org/en/linux_packages.html
 
     sudo apt-get update
 
-    sudo apt-get install nginx
+    sudo apt-get -y install nginx
 
 ## Instalar o pacote de desenvolvimento do Imagemagick
 https://github.com/rmagick/rmagick
 
-    sudo apt-get install libmagickwand-dev
+    sudo apt-get -y install libmagickwand-dev
 
 ## Instalar o banco de dados MySQL
-    sudo apt-get install mysql-server libmysqlclient-dev
+    sudo apt-get -y install mysql-server libmysqlclient-dev
 
-    mysql -u root -p
-      CREATE DATABASE redmine CHARACTER SET utf8;
-      CREATE USER 'redmine'@'localhost' IDENTIFIED BY '[senha]';
-      GRANT ALL PRIVILEGES ON redmine.* TO 'redmine'@'localhost';
+## Configurar o usuário no banco de dados MySQL
+    SENHA_USUARIO_MYSQL=redmine
+    mysql -u root -p -e "CREATE DATABASE redmine CHARACTER SET utf8;"
+    mysql -u root -p -e "CREATE USER 'redmine'@'localhost' IDENTIFIED BY '$SENHA_USUARIO_MYSQL'";
+    mysql -u root -p -e "GRANT ALL PRIVILEGES ON redmine.* TO 'redmine'@'localhost';"
 
 ## Instalar o Redmine
     wget http://www.redmine.org/releases/redmine-3.2.0.tar.gz
 
     tar -xvzf redmine-3.2.0.tar.gz
 
-    sudo mv redmine-3.2.0 /var/www/redmine
+    sudo mv redmine-3.2.0 /opt/redmine
 
-    cd /var/www/redmine
+    cd /opt/redmine
 
     cp config/database.yml.example config/database.yml
 
     vim config/database.yml
       production:
-        username: [usuario]
-        password: "[senha]"
+        username: redmine
+        password: "redmine"
 
     gem install bundler
 
-    vim Gemfile.local
-      gem 'unicorn'
+    echo "gem 'unicorn'" > Gemfile.local
 
     bundle install --without development test
 
