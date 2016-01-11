@@ -291,6 +291,6 @@ sudo vim /etc/nginx/conf.d/redmine.conf
     }
 
 ## Configurar propriedades da pasta do redmine
-    sudo chown ngnix:ngnix -R /opt/redmine/
+    sudo chown nginx:nginx -R /opt/redmine/
 
     sudo service nginx restart
