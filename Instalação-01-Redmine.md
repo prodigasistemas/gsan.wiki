@@ -21,10 +21,9 @@ https://rvm.io/rvm/install
 
     rvmsudo rvm install 2.2.4
 
-    rvm alias create default 2.2.4
+    rvmsudo rvm alias create default 2.2.4
 
-    sudo vim /etc/gemrc
-      gem: --no-rdoc --no-ri
+    echo "gem: --no-rdoc --no-ri" | sudo tee /etc/gemrc
 
 ## Instalar o servidor web Nginx
 http://nginx.org/en/linux_packages.html
@@ -33,8 +32,7 @@ http://nginx.org/en/linux_packages.html
 
     sudo apt-key add nginx_signing.key
 
-    sudo vim /etc/apt/sources.list
-      deb http://nginx.org/packages/ubuntu/ [codename] nginx
+    echo "deb http://nginx.org/packages/ubuntu/ $(lsb_release -cs) nginx" | sudo tee /etc/apt/sources.list.d/nginx.list
 
     sudo apt-get update
 
