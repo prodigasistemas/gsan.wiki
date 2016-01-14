@@ -1,4 +1,4 @@
-****## Requisitos
+## Requisitos
     Ubuntu 14.04 LTS ou Superior
     10 GB de espaço em Disco Rígido
     4 GB de memória RAM
@@ -26,7 +26,7 @@ Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4
     <datasources>
 		<local-tx-datasource>
 		    <jndi-name>PostgresDS</jndi-name>
-		    <connection-url>jdbc:postgresql://**0.0.0.0**/gsan_comercial</connection-url>
+		    <connection-url>jdbc:postgresql://****0.0.0.0****/gsan_comercial</connection-url>
 		        <driver-class>org.postgresql.Driver</driver-class>
 		    <user-name>**login**</user-name>
 		    <password>**senha**</password>
