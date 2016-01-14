@@ -46,4 +46,4 @@ Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4
     </datasources>
 
 
-
+**Substitua os dados de conexão do banco de dados, como ip, porta, login e senha**
