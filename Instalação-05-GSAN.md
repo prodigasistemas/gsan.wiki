@@ -26,10 +26,10 @@ Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4
     <datasources>
 		<local-tx-datasource>
 		    <jndi-name>PostgresDS</jndi-name>
-		    <connection-url>jdbc:postgresql://****0.0.0.0/gsan_comercial</connection-url>
+		    <connection-url>jdbc:postgresql://0.0.0.0/gsan_comercial</connection-url>
 		        <driver-class>org.postgresql.Driver</driver-class>
-		    <user-name>**login**</user-name>
-		    <password>**senha**</password>
+		    <user-name>login</user-name>
+		    <password>senha</password>
 		    <min-pool-size>5</min-pool-size>
 		    <max-pool-size>200</max-pool-size>
 		    <idle-timeout-minutes>2</idle-timeout-minutes>
@@ -38,10 +38,10 @@ Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4
 
 		<local-tx-datasource>
 		    <jndi-name>PostgresGerencialDS</jndi-name>
-		    <connection-url>jdbc:postgresql://**0.0.0.0**/gsan_gerencial</connection-url>
+		    <connection-url>jdbc:postgresql://0.0.0.0/gsan_gerencial</connection-url>
 		        <driver-class>org.postgresql.Driver</driver-class>
-		    <user-name>**login**</user-name>
-		    <password>**senha**</password>
+		    <user-name>login</user-name>
+		    <password>senha</password>
 		</local-tx-datasource>
     </datasources>
 
