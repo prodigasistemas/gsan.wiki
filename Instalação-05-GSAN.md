@@ -23,7 +23,7 @@ Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4
 
     <?xml version="1.0" encoding="UTF-8"?>
 
-<datasources>
+    <datasources>
     <local-tx-datasource>
         <jndi-name>PostgresDS</jndi-name>
         <connection-url>jdbc:postgresql://0.0.0.0/gsan_comercial</connection-url>
