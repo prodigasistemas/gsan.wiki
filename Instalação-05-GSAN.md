@@ -19,7 +19,6 @@ http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.0.1SP1/
 O primeiro passo é adicionar as configurações do datasource para a conexão com o banco de dados.
 
 Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4.0.1sp1/server/default/deploy:
-
 ``
 <?xml version="1.0" encoding="UTF-8"?>
 
