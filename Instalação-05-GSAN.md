@@ -396,3 +396,13 @@ Inclua o codigo abaixo abaixo da tag
 Altere o arquivo **run.conf** localizado na pasta 
 
 **../jboss-4.0.1sp1/server/default/conf/jboss-service.xml**
+
+**Configuração padrão**
+
+    <attribute name="Port">1099</attribute>
+    <attribute name="RmiPort">1098</attribute>
+
+**Altere para a configuração abaixo**
+
+    <attribute name="Port">8098</attribute>
+    <attribute name="RmiPort">8099</attribute>
