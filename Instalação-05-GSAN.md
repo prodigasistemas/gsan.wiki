@@ -377,3 +377,17 @@ Inclua o codigo abaixo abaixo da tag
         </MDBConfig>
       </proxy-factory-config>
     </invoker-proxy-binding>
+
+
+## Aumentar Memória do Jboss no Linux
+
+**Para aumentar a memória do Jboss altere o arquivo run.conf localizado na pasta ../jboss-4.0.1sp1/bin:**
+
+Configuração padrão 
+``
+JAVA_OPTS="-server -Xms128m -Xmx128m"
+``
+Altere para a configuração abaixo
+``
+JAVA_OPTS="-server -Xms512m -Xmx1024m -XX:MaxPermSize=512m
+``
