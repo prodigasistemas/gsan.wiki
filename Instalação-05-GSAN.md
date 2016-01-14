@@ -48,7 +48,7 @@ Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4
 
 **Substitua os dados de conexão do banco de dados, como ip, porta, login e senha**
 
-## Configuração de EJB´s
+## Ajuste o JBOss
 
 Para configurar o **invoker-proxy-binding**, altere o arquivo standardjboss.xml na pasta:
 
