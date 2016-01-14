@@ -20,7 +20,7 @@ O primeiro passo é adicionar as configurações do datasource para a conexão c
 
 Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4.0.1sp1/server/default/deploy:
 
-``
+
 <?xml version="1.0" encoding="UTF-8"?>
 
 <datasources>
@@ -44,6 +44,6 @@ Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4
         <password>senha</password>
     </local-tx-datasource>
 </datasources>
-``
+
 
 
