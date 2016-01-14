@@ -390,3 +390,7 @@ Inclua o codigo abaixo abaixo da tag
 **Altere para a configuração abaixo**
 
     JAVA_OPTS="-server -Xms512m -Xmx1024m -XX:MaxPermSize=512m
+
+## Configurar porta 
+
+**Altere o arquivo run.conf localizado na pasta ../jboss-4.0.1sp1/server/default/conf/jboss-service.xml**
