@@ -393,4 +393,6 @@ Inclua o codigo abaixo abaixo da tag
 
 ## Configurar porta 
 
-**Altere o arquivo run.conf localizado na pasta ../jboss-4.0.1sp1/server/default/conf/jboss-service.xml**
+Altere o arquivo **run.conf** localizado na pasta 
+
+**../jboss-4.0.1sp1/server/default/conf/jboss-service.xml**
