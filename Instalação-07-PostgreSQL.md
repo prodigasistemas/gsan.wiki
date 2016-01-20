@@ -3,7 +3,7 @@ http://makandracards.com/makandra/18643-how-the-change-the-locale-of-a-postgresq
 
     sudo apt-get update
 
-    sudo apt-get -y install postgresql-9.3
+    sudo apt-get -y install postgresql-9.3 postgresql-contrib-9.3
 
     sudo su -
 
