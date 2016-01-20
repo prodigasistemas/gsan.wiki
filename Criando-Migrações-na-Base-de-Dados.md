@@ -37,6 +37,33 @@ Adicione o caminho da basta bin do mybatis na variável de ambiente PATH do seu 
 
 Observação: Caso apareça a mensagem `Unrecognized VM option '-UseGCOverheadLimit' Could not create the Java virtual machine.`, edite o arquivo do programa contendo o script, retirando este parâmetro.
 
+## Instalar no console do Linux 
+http://www.mybatis.org/migrations/
+
+    wget https://github.com/mybatis/migrations/releases/download/mybatis-migrations-3.2.0/mybatis-migrations-3.2.0.zip
+
+    sudo apt-get -y install unzip
+
+    unzip mybatis-migrations-3.2.0.zip
+
+    sudo mv mybatis-migrations-3.2.0 /opt/mybatis-migrations
+
+    rm mybatis-migrations-3.2.0.zip
+
+    cd $JAVA_HOME/jre/lib/ext
+
+    sudo ln -s /opt/mybatis-migrations/lib/mybatis-3.2.4.jar
+
+    sudo ln -s /opt/mybatis-migrations/lib/mybatis-migrations-3.2.0.jar
+
+    cd /usr/bin
+
+    sudo ln -s /opt/mybatis-migrations/bin/migrate
+
+    cd ~
+
+    migrate info
+
 ## Configuração das bases de dados
 
   O GSAN possui as bases de dados comercial e gerencial. No momento, cada uma das bases possuem três arquivos de configuração para os ambientes de desenvolvimento, homologação e produção.
