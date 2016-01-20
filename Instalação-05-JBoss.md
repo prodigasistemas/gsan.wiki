@@ -411,3 +411,14 @@ Altere o arquivo **run.conf** localizado na pasta
 
     <attribute name="Port">8098</attribute>
     <attribute name="RmiPort">8099</attribute>
+
+## Configurar o script de inicialização
+    sudo chmod +x /opt/jboss/bin/*.sh
+
+    cd /etc/init.d
+
+    sudo ln -s /opt/jboss/bin/jboss_init_debian.sh jboss
+
+    sudo update-rc.d jboss defaults
+
+    /etc/init.d/jboss start
