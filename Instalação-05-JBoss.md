@@ -422,3 +422,6 @@ Altere o arquivo **run.conf** localizado na pasta
     sudo update-rc.d jboss defaults
 
     /etc/init.d/jboss start
+
+## Testar o jboss
+**no navegador, acesse: [ip-do-servidor]:8080**
