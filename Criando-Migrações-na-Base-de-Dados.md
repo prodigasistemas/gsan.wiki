@@ -37,7 +37,7 @@ Adicione o caminho da basta bin do mybatis na variável de ambiente PATH do seu 
 
 Observação: Caso apareça a mensagem `Unrecognized VM option '-UseGCOverheadLimit' Could not create the Java virtual machine.`, edite o arquivo do programa contendo o script, retirando este parâmetro.
 
-## Instalar no console do Linux 
+## Instalar pelo console do Linux 
 http://www.mybatis.org/migrations/
 
     wget https://github.com/mybatis/migrations/releases/download/mybatis-migrations-3.2.0/mybatis-migrations-3.2.0.zip
