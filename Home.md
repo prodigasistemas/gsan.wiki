@@ -22,6 +22,14 @@ O GSAN é um software é livre e foi desenvolvido e disponibilizado pelo Minist�
 
 * [Criação de Migração de Dados](https://github.com/prodigasistemas/gsan/wiki/Criando-Migra%C3%A7%C3%B5es-na-Base-de-Dados)
 
+## Instruções para montar o Ambiente de Desenvolvimento
+
+* [Instalação JBoss](https://github.com/prodigasistemas/gsan/wiki/Instalação-05-JBoss)
+* [Instalação Redmine](https://github.com/prodigasistemas/gsan/wiki/Instalação-01-Redmine)
+* [Instalação GitLab](https://github.com/prodigasistemas/gsan/wiki/Instalação-02-GitLab)
+* [Instalação Jenkins](https://github.com/prodigasistemas/gsan/wiki/Instalação-04-Jenkins)
+* [Instalação SonarQube](https://github.com/prodigasistemas/gsan/wiki/Instalação-03-SonarQube)
+
 ## Instruções de Instalação do GSAN
 
 * [Instalação GSAN](https://github.com/prodigasistemas/gsan/wiki/InstalacaoGSAN)
