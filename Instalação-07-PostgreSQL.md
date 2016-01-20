@@ -30,12 +30,14 @@ http://makandracards.com/makandra/18643-how-the-change-the-locale-of-a-postgresq
 
     sudo su - postgres
 
-    psql -c "ALTER USER Postgres WITH PASSWORD '[SENHA-PARA-O-USUARIO-POSTGRES]';"
-
-    exit
-
-    sudo su - postgres
-
     mkdir /var/lib/postgresql/9.3/indices
 
     chmod 700 /var/lib/postgresql/9.3/indices
+
+    createdb --encoding=LATIN1 --tablespace=pg_default -e gsan_comercial
+
+    psql -c "ALTER USER Postgres WITH PASSWORD '[SENHA-PARA-O-USUARIO-POSTGRES]';"
+
+    psql -c "CREATE TABLESPACE indices LOCATION '/var/lib/postgresql/9.3/indices';"
+
+    exit
