@@ -414,7 +414,7 @@ Altere o arquivo **run.conf** localizado na pasta
 
 
 ## Baixar o projeto jboss-libs
-    git@github.com:prodigasistemas/jboss-libs.git
+    git clone git@github.com:prodigasistemas/jboss-libs.git
 
     cd jboss-libs
 
