@@ -3,7 +3,7 @@
     10 GB de espaço em Disco Rígido
     4 GB de memória RAM
 
-## Instalação do JBOSS
+## Instalação do JBoss
 http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.0.1SP1/
 
 **Arquivo :** jboss-4.0.1sp1
@@ -16,7 +16,7 @@ http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.0.1SP1/
 
     unzip jboss-4.0.1sp1.zip
 
-## Configurações do Jboss
+## Configurações do JBoss
 
 **Dados de Conexão**
 
@@ -52,7 +52,7 @@ Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4
 
 **Substitua os dados de conexão do banco de dados, como ip, porta, login e senha**
 
-## Ajuste no JBOss
+## Ajuste no JBoss
 
 Para configurar o **invoker-proxy-binding**, altere o arquivo standardjboss.xml na pasta:
 
@@ -384,7 +384,7 @@ Inclua o codigo abaixo abaixo da tag
     </invoker-proxy-binding>
 
 
-## Aumentar Memória do Jboss no Linux
+## Aumentar Memória do JBoss no Linux
 
 **Para aumentar a memória do Jboss altere o arquivo run.conf localizado na pasta ../jboss-4.0.1sp1/bin:**
 
@@ -431,5 +431,5 @@ Altere o arquivo **run.conf** localizado na pasta
 
     /etc/init.d/jboss start
 
-## Testar o jboss
+## Testar o JBoss
 **no navegador, acesse: [ip-do-servidor]:8080**
