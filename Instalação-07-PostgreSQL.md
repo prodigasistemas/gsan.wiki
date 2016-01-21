@@ -39,6 +39,8 @@ http://makandracards.com/makandra/18643-how-the-change-the-locale-of-a-postgresq
 
     createdb --encoding=LATIN1 --tablespace=pg_default -e gsan_comercial
 
+    createdb --encoding=LATIN1 --tablespace=pg_default -e gsan_gerencial
+
     psql -c "ALTER USER Postgres WITH PASSWORD '[SENHA-PARA-O-USUARIO-POSTGRES]';"
 
     psql -c "CREATE TABLESPACE indices LOCATION '/var/lib/postgresql/9.3/indices';"
