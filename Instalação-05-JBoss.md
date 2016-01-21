@@ -412,6 +412,11 @@ Altere o arquivo **run.conf** localizado na pasta
     <attribute name="Port">8098</attribute>
     <attribute name="RmiPort">8099</attribute>
 
+
+## Baixar o projeto jboss-lib
+    executar o arquivo scriptLoadJboss.sh
+
+
 ## Configurar o script de inicialização
     sudo chmod +x /opt/jboss/bin/*.sh
 
