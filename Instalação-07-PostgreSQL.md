@@ -1,10 +1,11 @@
 ## Instalar o PostgreSQL 9.3
-http://makandracards.com/makandra/18643-how-the-change-the-locale-of-a-postgresql-cluster
+http://www.postgresql.org/
 
     sudo apt-get update
 
     sudo apt-get -y install postgresql-9.3 postgresql-contrib-9.3
 
+## Configurar o locale para LATIN1
     sudo su -
 
     echo "pt_BR ISO-8859-1" >> /var/lib/locales/supported.d/local
@@ -22,12 +23,14 @@ http://makandracards.com/makandra/18643-how-the-change-the-locale-of-a-postgresq
 
     reboot
 
-    psql -l # pra verificar
+## Recriar o cluster com locale LATIN1
+http://makandracards.com/makandra/18643-how-the-change-the-locale-of-a-postgresql-cluster
 
     sudo pg_dropcluster --stop 9.3 main
 
     sudo pg_createcluster --locale pt_BR.ISO-8859-1 --start 9.3 main
 
+## Configurações do GSAN
     sudo su - postgres
 
     mkdir /var/lib/postgresql/9.3/indices
