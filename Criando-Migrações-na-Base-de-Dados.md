@@ -8,7 +8,7 @@ A fim de tornar essa tarefa simples e eficiente, optou-se pelo uso da ferramenta
 
 ## Preparando o ambiente
 
-Descompacte o arquivo [mybatis-migrations-3.2.0.zip](https://github.com/prodigasistemas/gsan/tree/master/migrations) contido no repositório.
+Descompacte o arquivo [mybatis-migrations-3.2.0.zip](https://github.com/mybatis/migrations/releases/download/mybatis-migrations-3.2.0/mybatis-migrations-3.2.0.zip) contido no repositório.
 ### Registrando as bibliotecas
 Após descompactar o arquivo mybatis-migrations-3.2.0.zip, adicione o caminho dos arquivos .jar no seu CLASSPATH, ou copie as bibliotecas mybatis-3.2.4.jar e mybatis-migrations-3.2.0.jar para os seguintes destinos, de acordo com o sistema operacional:
 * Windows: copie para a pasta jre/lib/ext da instalação do java
@@ -68,11 +68,11 @@ http://www.mybatis.org/migrations/
 
   O GSAN possui as bases de dados comercial e gerencial. No momento, cada uma das bases possuem três arquivos de configuração para os ambientes de desenvolvimento, homologação e produção.
 
-  Na  pasta [environments](https://github.com/prodigasistemas/gsan/tree/master/migrations/comercial/environments) da base comercial existem os arquivos development.exemplo.properties, stage.exemplo.properties e production.exemplo.properties.
+  Na  pasta [environments](https://github.com/prodigasistemas/gsan-migracoes/tree/master/comercial/environments) da base comercial existem os arquivos development.exemplo.properties, stage.exemplo.properties e production.exemplo.properties.
 
   O desenvolvedor deve copiar estes arquivos para outros sem o nome 'exemplo', resultando em development.properties, stage.properties e production.properties. E nestes arquivos, colocar caminho do banco, usuário e senha, de acordo com os ambientes.
 
-  É necessário fazer o mesmo com a base [gerencial](https://github.com/prodigasistemas/gsan/tree/master/migrations/gerencial).
+  É necessário fazer o mesmo com a base [gerencial](https://github.com/prodigasistemas/gsan-migracoes/tree/master/gerencial).
 
   Agora, em uma janela do terminal, acesse a pasta de migrações do comercial e digite o comando **migrate status**. Este comando exibe quais migrações já foram executadas ou estão pendentes.
 
