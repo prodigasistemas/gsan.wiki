@@ -16,6 +16,8 @@ http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.0.1SP1/
 
     unzip jboss-4.0.1sp1.zip
 
+    sudo mv jboss-4.0.1sp1 /opt/jboss
+
 ## Configurações do JBoss
 
 **Dados de Conexão**
@@ -56,7 +58,7 @@ Para configurar o datasource, crie o arquivo postgres-ds.xml na pasta ../jboss-4
 
 Para configurar o **invoker-proxy-binding**, altere o arquivo standardjboss.xml na pasta:
 
-**../jboss-4.0.1sp1/server/default/conf**
+**/opt/jboss/server/default/conf**
 
 Inclua o codigo abaixo abaixo da tag 
 <invoker-proxy-binding><name>message-driven-bean</name></invoker-proxy-binding> :
@@ -386,7 +388,7 @@ Inclua o codigo abaixo abaixo da tag
 
 ## Aumentar Memória do JBoss no Linux
 
-**Para aumentar a memória do Jboss altere o arquivo run.conf localizado na pasta ../jboss-4.0.1sp1/bin:**
+**Para aumentar a memória do JBoss altere o arquivo run.conf localizado na pasta /opt/jboss/bin:**
 
 **Configuração padrão**
 
@@ -400,7 +402,7 @@ Inclua o codigo abaixo abaixo da tag
 
 Altere o arquivo **run.conf** localizado na pasta 
 
-**../jboss-4.0.1sp1/server/default/conf/jboss-service.xml**
+**/opt/jboss/server/default/conf/jboss-service.xml**
 
 **Configuração padrão**
 
@@ -414,7 +416,7 @@ Altere o arquivo **run.conf** localizado na pasta
 
 
 ## Baixar o projeto jboss-libs
-    git clone git@github.com:prodigasistemas/jboss-libs.git
+    git clone https://github.com/prodigasistemas/jboss-libs.git
 
     cd jboss-libs
 
