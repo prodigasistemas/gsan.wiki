@@ -19,6 +19,8 @@
     wget https://github.com/prodigasistemas/gsan/archive/master.zip
     
     unzip master.zip
+
+    rm master.zip
     
     cd gsan-master
     
