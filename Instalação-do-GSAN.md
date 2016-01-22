@@ -1,5 +1,3 @@
-# Instalação do GSAN
-
 ## Instalar o Java JDK 6
     sudo apt-get install openjdk-6-jdk
 
