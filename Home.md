@@ -24,12 +24,12 @@ O GSAN é um software é livre e foi desenvolvido e disponibilizado pelo Minist�
 
 ## Instruções para montar o Ambiente de Desenvolvimento
 
-* [Instalação JBoss](https://github.com/prodigasistemas/gsan/wiki/Instalação-05-JBoss)
-* [Instalação Redmine](https://github.com/prodigasistemas/gsan/wiki/Instalação-01-Redmine)
-* [Instalação GitLab](https://github.com/prodigasistemas/gsan/wiki/Instalação-02-GitLab)
-* [Instalação Jenkins](https://github.com/prodigasistemas/gsan/wiki/Instalação-04-Jenkins)
-* [Instalação SonarQube](https://github.com/prodigasistemas/gsan/wiki/Instalação-03-SonarQube)
+* [Instalação do JBoss](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-JBoss)
+* [Instalação do Redmine](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-Redmine)
+* [Instalação do GitLab](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-GitLab)
+* [Instalação do Jenkins](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-Jenkins)
+* [Instalação do SonarQube](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-SonarQube)
 
 ## Instruções de Instalação do GSAN
 
-* [Instalação GSAN](https://github.com/prodigasistemas/gsan/wiki/InstalacaoGSAN)
+* [Instalação do GSAN](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-GSAN)
