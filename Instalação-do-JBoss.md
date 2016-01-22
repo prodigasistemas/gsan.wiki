@@ -397,7 +397,12 @@ vim /opt/jboss/server/default/conf/standardjboss.xml
 
 ## Aumentar Memória do JBoss no Linux
 
-**Para aumentar a memória do JBoss altere o arquivo run.conf localizado na pasta /opt/jboss/bin:**
+**Para aumentar a memória do JBoss altere o arquivo /opt/jboss/bin localizado na pasta /opt/jboss/bin:**
+
+``
+vim /opt/jboss/bin/run.conf
+``
+
 
 **Configuração padrão**
 
@@ -409,9 +414,11 @@ vim /opt/jboss/server/default/conf/standardjboss.xml
 
 ## Configurar porta 
 
-Altere o arquivo **run.conf** localizado na pasta 
+Altere o arquivo **jboss-service.xml** localizado na pasta **/opt/jboss/server/default/conf**
 
-**/opt/jboss/server/default/conf/jboss-service.xml**
+``
+vim /opt/jboss/server/default/conf/jboss-service.xml
+``
 
 **Configuração padrão**
 
