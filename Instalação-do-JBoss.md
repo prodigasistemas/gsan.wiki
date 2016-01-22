@@ -436,7 +436,7 @@ vim /opt/jboss/server/default/conf/jboss-service.xml
 
     cd jboss-libs
 
-    source scriptLoadJboss.sh
+    source copiar-libs-para-jboss.sh
 
 ## Configurar o script de inicialização
     sudo chmod +x /opt/jboss/bin/*.sh
