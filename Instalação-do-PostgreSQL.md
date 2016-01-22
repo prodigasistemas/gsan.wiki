@@ -19,8 +19,6 @@ http://www.postgresql.org/
 
     locale-gen
 
-    dpkg-reconfigure locales
-
     reboot
 
 ## Recriar o cluster com locale LATIN1
