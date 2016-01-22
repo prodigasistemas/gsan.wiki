@@ -2,7 +2,7 @@
     sudo apt-get install openjdk-6-jdk
 
 ## Instalar o PostgreSQL
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-07-PostgreSQL)
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL)
 
 ## Instalar a Migração de Dados
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Criando-Migra%C3%A7%C3%B5es-na-Base-de-Dados#instalar-pelo-console-do-linux)
@@ -11,7 +11,7 @@
 [Página da wiki](https://github.com/prodigasistemas/gsan-migracoes)
 
 ## Instalar o JBoss
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-05-JBoss)
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-JBoss)
 
 ## Instalar o GSAN
     sudo apt-get install ant
