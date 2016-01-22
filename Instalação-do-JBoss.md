@@ -274,9 +274,13 @@ vim /opt/jboss/server/default/conf/jboss-service.xml
 
 
 ## Baixar o projeto jboss-libs
-    git clone https://github.com/prodigasistemas/jboss-libs.git
+    wget https://github.com/prodigasistemas/jboss-libs/archive/master.zip
 
-    cd jboss-libs
+    unzip master.zip
+
+    rm master.zip
+
+    cd jboss-libs-master
 
     export JBOSS_HOME=/opt/jboss
 
