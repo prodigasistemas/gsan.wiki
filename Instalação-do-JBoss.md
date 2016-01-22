@@ -410,7 +410,7 @@ vim /opt/jboss/bin/run.conf
 
 **Altere para a configuração abaixo**
 
-    JAVA_OPTS="-server -Xms512m -Xmx1024m -XX:MaxPermSize=512m
+    JAVA_OPTS="-server -Xms512m -Xmx1024m -XX:MaxPermSize=512m"
 
 ## Configurar porta 
 
