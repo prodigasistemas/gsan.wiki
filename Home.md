@@ -18,17 +18,18 @@ O GSAN é um software é livre e foi desenvolvido e disponibilizado pelo Minist�
 * [Processo de Faturamento do Imóvel](https://github.com/prodigasistemas/gsan/wiki/Processo-de-faturamento-de-im%C3%B3vel)
 * [Validações do Recadastramento](https://github.com/prodigasistemas/gsan/wiki/Valida%C3%A7%C3%B5es-para-recadastramento)
 
-## Processos de Desenvolvimento
-
-* [Criação de Migração de Dados](https://github.com/prodigasistemas/gsan/wiki/Criando-Migra%C3%A7%C3%B5es-na-Base-de-Dados)
-
 ## Instruções para montar o Ambiente de Desenvolvimento
 
+* [Instalação do PostgreSQL](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL)
 * [Instalação do JBoss](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-JBoss)
 * [Instalação do Redmine](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-Redmine)
 * [Instalação do GitLab](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-GitLab)
 * [Instalação do Jenkins](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-Jenkins)
 * [Instalação do SonarQube](https://github.com/prodigasistemas/gsan/wiki/Instalação-do-SonarQube)
+
+## Processos de Desenvolvimento
+
+* [Criação de Migração de Dados](https://github.com/prodigasistemas/gsan/wiki/Criando-Migra%C3%A7%C3%B5es-na-Base-de-Dados)
 
 ## Instruções de Instalação do GSAN
 
