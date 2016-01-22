@@ -32,7 +32,6 @@ vim /opt/jboss/server/default/deploy/postgres-ds.xml
 
 
     <?xml version="1.0" encoding="UTF-8"?>
-
     <datasources>
 		<local-tx-datasource>
 		    <jndi-name>PostgresDS</jndi-name>
@@ -60,17 +59,19 @@ vim /opt/jboss/server/default/deploy/postgres-ds.xml
 
 ## Ajuste no JBoss
 
-Para configurar o **invoker-proxy-binding**, altere o arquivo standardjboss.xml na pasta:
+Para configurar o **invoker-proxy-binding**, altere o arquivo standardjboss.xml na pasta **/opt/jboss/server/default/conf**.
 
-**/opt/jboss/server/default/conf**
+Inclua o código abaixo da tag:
+``
+<invoker-proxy-binding><name>message-driven-bean</name></invoker-proxy-binding>
+``
+
 
 ``
 vim /opt/jboss/server/default/conf/standardjboss.xml
 ``
 
-Inclua o codigo abaixo abaixo da tag
 
-<invoker-proxy-binding><name>message-driven-bean</name></invoker-proxy-binding> :
     <invoker-proxy-binding>
       <name>message-driven-bean-limite10</name>
       <invoker-mbean>default</invoker-mbean>
@@ -122,16 +123,11 @@ Inclua o codigo abaixo abaixo da tag
       <invoker-mbean>default</invoker-mbean>
       <proxy-factory>org.jboss.ejb.plugins.jms.JMSContainerInvoker</proxy-factory>
       <proxy-factory-config>
-        <JMSProviderAdapterJNDI>DefaultJMSProvider</    <invoker-proxy-binding>
-      <name>message-driven-bean-limite10</name>
-      <invoker-mbean>default</invoker-mbean>
-      <proxy-factory>org.jboss.ejb.plugins.jms.JMSContainerInvoker</proxy-factory>
-      <proxy-factory-config>
         <JMSProviderAdapterJNDI>DefaultJMSProvider</JMSProviderAdapterJNDI>
         <ServerSessionPoolFactoryJNDI>StdJMSPool</ServerSessionPoolFactoryJNDI>
         <!-- WARN: Don't set this to zero until a bug in the pooled executor is fixed -->
         <MinimumSize>1</MinimumSize>
-        <MaximumSize>10</MaximumSize> <!--era 15 05/09/2006-->
+        <MaximumSize>20</MaximumSize> <!--era 15 05/09/2006-->
         <KeepAliveMillis>30000</KeepAliveMillis>
         <MaxMessages>1</MaxMessages>
         <MDBConfig>
@@ -259,7 +255,6 @@ Inclua o codigo abaixo abaixo da tag
         </MDBConfig>
       </proxy-factory-config>
     </invoker-proxy-binding>
-
 
     <invoker-proxy-binding>
       <name>message-driven-bean-limite50</name>
@@ -282,7 +277,14 @@ Inclua o codigo abaixo abaixo da tag
           </DLQConfig>
         </MDBConfig>
       </proxy-factory-config>
-    </invoker-proxy-binding>JMSProviderAdapterJNDI>
+    </invoker-proxy-binding>
+
+    <invoker-proxy-binding>
+      <name>message-driven-bean-limite20</name>
+      <invoker-mbean>default</invoker-mbean>
+      <proxy-factory>org.jboss.ejb.plugins.jms.JMSContainerInvoker</proxy-factory>
+      <proxy-factory-config>
+        <JMSProviderAdapterJNDI>DefaultJMSProvider</JMSProviderAdapterJNDI>
         <ServerSessionPoolFactoryJNDI>StdJMSPool</ServerSessionPoolFactoryJNDI>
         <!-- WARN: Don't set this to zero until a bug in the pooled executor is fixed -->
         <MinimumSize>1</MinimumSize>
@@ -368,7 +370,6 @@ Inclua o codigo abaixo abaixo da tag
         </MDBConfig>
       </proxy-factory-config>
     </invoker-proxy-binding>
-
 
     <invoker-proxy-binding>
       <name>message-driven-bean-limite50</name>
