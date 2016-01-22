@@ -64,9 +64,13 @@ Para configurar o **invoker-proxy-binding**, altere o arquivo standardjboss.xml 
 
 **/opt/jboss/server/default/conf**
 
-Inclua o codigo abaixo abaixo da tag 
-<invoker-proxy-binding><name>message-driven-bean</name></invoker-proxy-binding> :
+``
+vim /opt/jboss/server/default/conf/standardjboss.xml
+``
 
+Inclua o codigo abaixo abaixo da tag
+
+<invoker-proxy-binding><name>message-driven-bean</name></invoker-proxy-binding> :
     <invoker-proxy-binding>
       <name>message-driven-bean-limite10</name>
       <invoker-mbean>default</invoker-mbean>
