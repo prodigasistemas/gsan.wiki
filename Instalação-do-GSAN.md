@@ -31,10 +31,10 @@
     cp build.properties.exemplo build.properties
     
     vim build.properties
-      jboss.home=$JBOSS_GSAN
-      jboss.deploy=$JBOSS_GSAN/server/default/deploy
-      CaminhoReports=$(pwd)/reports
-      build.manifest=$(pwd)/MANIFEST.MF
+      jboss.home=/opt/jboss
+      jboss.deploy=/opt/jboss/server/default/deploy
+      CaminhoReports=./reports
+      build.manifest=./MANIFEST.MF
       gsan.tipo=Online
       gsan.versao=1.0.0  
     
