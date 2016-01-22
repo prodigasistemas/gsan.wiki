@@ -436,6 +436,8 @@ vim /opt/jboss/server/default/conf/jboss-service.xml
 
     cd jboss-libs
 
+    export JBOSS_HOME=/opt/jboss
+
     source copiar-libs-para-jboss.sh
 
 ## Configurar o script de inicialização
