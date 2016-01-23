@@ -16,6 +16,8 @@
 ## Instalar o GSAN
     sudo apt-get install ant
 
+    sudo su - jenkins # para que o usuário jenkins controle os arquivos do jboss
+
     wget https://github.com/prodigasistemas/gsan/archive/master.zip
     
     unzip master.zip
@@ -36,6 +38,10 @@
       CaminhoReports=./reports
       build.manifest=./MANIFEST.MF
       gsan.tipo=Online
-      gsan.versao=1.0.0  
+      gsan.versao=1.0.0
+
+    /etc/init.d/jboss stop
     
     source scripts/build/build_gcom.sh
+
+    /etc/init.d/jboss start
