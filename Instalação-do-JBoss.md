@@ -18,6 +18,13 @@ http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.0.1SP1/
 
     sudo mv jboss-4.0.1sp1 /opt/jboss
 
+## Criando o usuário para controlar o serviço JBoss
+Para deixar preparado para o ambiente de [Integração Contínua](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Jenkins), vamos criar o usuário jenkins para que ele controle o serviço do JBoss:
+
+    sudo adduser jenkins
+
+    sudo chown jenkins:jenkins -R /opt/jboss/
+
 ## Configurações do JBoss
 
 **Dados de Conexão**
