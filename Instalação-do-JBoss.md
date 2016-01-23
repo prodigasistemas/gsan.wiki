@@ -18,13 +18,6 @@ http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.0.1SP1/
 
     sudo mv jboss-4.0.1sp1 /opt/jboss
 
-## Criando o usuário para controlar o serviço JBoss
-Para deixar preparado para o ambiente de [Integração Contínua](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Jenkins), vamos criar o usuário jenkins para que ele controle o serviço do JBoss:
-
-    sudo adduser jenkins
-
-    sudo chown jenkins:jenkins -R /opt/jboss/
-
 ## Configurações do JBoss
 
 **Dados de Conexão**
@@ -293,6 +286,13 @@ vim /opt/jboss/server/default/conf/jboss-service.xml
 
     source copiar-libs-para-jboss.sh
 
+## Criando o usuário para controlar o serviço JBoss
+Para deixar preparado para o ambiente de [Integração Contínua](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Jenkins), vamos criar o usuário jenkins para que ele controle o serviço do JBoss:
+
+    sudo adduser jenkins
+
+    sudo chown jenkins:jenkins -R /opt/jboss/
+
 ## Configurar o script de inicialização
     sudo chmod +x /opt/jboss/bin/*.sh
 
@@ -301,6 +301,8 @@ vim /opt/jboss/server/default/conf/jboss-service.xml
     sudo ln -s /opt/jboss/bin/jboss_init_debian.sh jboss
 
     sudo update-rc.d jboss defaults
+
+    sudo su - jenkins # para o usuário jenkins iniciar o serviço jboss
 
     /etc/init.d/jboss start
 
