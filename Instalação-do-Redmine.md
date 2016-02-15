@@ -28,7 +28,7 @@ https://rvm.io/rvm/install
     exit # sair e entrar novamente na sessão
 
 ## Instalar o servidor web Nginx
-https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
 
 ## Instalar o pacote de desenvolvimento do Imagemagick
 https://github.com/rmagick/rmagick
