@@ -27,7 +27,7 @@ http://sonar-pkg.sourceforge.net/
 
       exit
 
-    mysql -u sonar -p # senha: sonar
+    mysql -u sonar -p # senha do usuário sonar
 
       create database sonar;
 
@@ -37,7 +37,7 @@ http://sonar-pkg.sourceforge.net/
 ### No terminal
     sudo vim /opt/sonar/conf/sonar.properties
       sonar.jdbc.username=sonar
-      sonar.jdbc.password=sonar
+      sonar.jdbc.password=[senha do usuário sonar]
 
       sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
 
@@ -97,11 +97,7 @@ http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Run
 
     vim /opt/sonar-runner/conf/sonar-runner.properties
       sonar.host.url=http://localhost:9000
-      sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&amp;characterEncoding=utf8
-      sonar.jdbc.username=sonar
-      sonar.jdbc.password=sonar
-      sonar.login=admin
-      sonar.password=‘senha do usuário admin fornecida’
+      sonar.login=[Chave gerada pelo usuário no sonar]
 
 ### Configurações
 http://docs.sonarqube.org/display/SONAR/Analyzing+with+SonarQube+Runner
