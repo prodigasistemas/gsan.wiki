@@ -190,11 +190,7 @@ http://docs.sonarqube.org/display/PLUG/Configuring+Jenkins+SonarQube+Plugin
         Name: SonarQube
         Deixar desmarcado o checkbox ‘Disable’
         Clicar no botão ‘Advanced...’
-        SonarQube account login: admin
-        SonarQube account password: <senha>
-        Database URL: jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
-        Database login: sonar
-        Database password: sonar
+        SonarQube account login: [chave do usuario gerada no sonar]
 
 ## Integração com o GitLab
 http://doc.gitlab.com/ee/integration/jenkins.html
