@@ -17,6 +17,8 @@ http://sonar-pkg.sourceforge.net/
 
 ## Configurar o usuário no mysql
 
+    sudo apt-get install mysql-server
+
     mysql -u [usuario] -p # informar a senha do usuario
 
       CREATE USER 'sonar'@'localhost' IDENTIFIED BY 'sonar';
