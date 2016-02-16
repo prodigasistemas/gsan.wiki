@@ -36,7 +36,7 @@ https://github.com/rmagick/rmagick
     sudo apt-get -y install libmagickwand-dev
 
 ## Instalar o banco de dados MySQL
-    sudo apt-get -y install mysql-server libmysqlclient-dev
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
 
 ## Configurar o usuário no banco de dados MySQL
     SENHA_USUARIO_MYSQL=redmine
