@@ -15,9 +15,10 @@ http://sonar-pkg.sourceforge.net/
 
     sudo apt-get install sonar # instala em /opt/sonar
 
-## Configurar o usuário no mysql
+## Instalar o banco de dados MySQL
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
 
-    sudo apt-get install mysql-server
+## Configurar o usuário no MySQL
 
     mysql -u [usuario] -p # informar a senha do usuario
 
