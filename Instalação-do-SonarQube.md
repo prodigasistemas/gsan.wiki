@@ -1,4 +1,4 @@
-## Sonar WebApp
+## Sonar WebApp 5.3
 http://docs.sonarqube.org/display/SONAR/Installing+the+Server
 
 ## Instalação do Java 7
