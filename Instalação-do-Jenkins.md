@@ -3,8 +3,8 @@ http://www.desenvolvimentoagil.com.br/xp/praticas/integracao
 
 https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
-## Instalar o Java
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java)
+## Instalar o Java JDK-7
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-7)
 
 ## Instalar o Jenkins
     ssh [usuario@ip-do-servidor]
