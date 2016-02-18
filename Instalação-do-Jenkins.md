@@ -399,23 +399,11 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
     wget http://www.jboss.org/j2ee/dtd/service-ref_4_0.dtd
 
 ## Configurar ferramentas para build de aplicações desenvolvidas em Ruby on Rails
-### Instalar o Ruby através do https://rvm.io
-    sudo apt-get install curl git
 
-    sudo gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+    sudo su - jenkins
 
-    curl -sSL https://get.rvm.io | sudo bash -s stable
-
-    source /etc/profile.d/rvm.sh
-
-    sudo usermod -a -G rvm jenkins
-
-    rvmsudo rvm install 2.2.4
-
-    rvm alias create default 2.2.4
-
-    sudo vim /etc/gemrc
-      gem: --no-rdoc --no-ri
+### Instalar o Ruby
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ruby)
 
 ### Instalar o Node.js
     sudo apt-get install nodejs
