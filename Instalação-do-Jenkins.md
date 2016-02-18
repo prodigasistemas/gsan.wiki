@@ -319,52 +319,6 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
         fi
     fi
 
-## Atualizar o script de inicialização do Jboss
-``
-    sudo vim /etc/init.d/jboss
-``
-
-    #!/bin/bash
-    # chkconfig: 345 96 10
-    # description: jBoss EJB container
-    # processname: jbossrun
-    # pidfile: /var/run/jboss4.pid
-
-    JBOSS_HOME=/opt/jboss
-
-    # Source function library.
-    . /etc/rc.d/init.d/functions
-
-    case "$1" in
-        start)
-            echo "INICIANDO JBOSS - Gsan ..."
-            cd /opt/jboss/bin
-            nohup $JBOSS_HOME/bin/run.sh > /dev/null &
-            ;;
-
-        stop)
-            echo "PARANDO JBOSS - Gsan ..."
-            JBOSSPID=`ps aux | grep "org.jboss.Main" | grep -v grep | awk '{print $2}'`
-   	 
-            if [ ! -z $JBOSSPID ]; then
-                kill -9 $JBOSSPID
-            else
-                echo "Servidor Jboss nao esta iniciado"
-            fi
-            ;;
-
-        restart)
-            $0 stop
-            $0 start
-            ;;
-    	*)
-
-        echo "usage: $0 (start|stop|restart)"
-        exit 1
-    esac
-
-    exit 0
-
 ## No servidor do Jenkins
     sudo apt-get install zip ant maven2
 
