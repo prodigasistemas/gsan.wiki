@@ -3,43 +3,8 @@ http://www.desenvolvimentoagil.com.br/xp/praticas/integracao
 
 https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
-## Instalar as JDKs
-### OpenJDK 7
-    sudo apt-get install openjdk-7-jdk
-
-### JDK6 da Oracle
-http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html#jdk-6u45-oth-JPR
-
-Download no computador local
-
-    scp jdk-6u45-linux-x64.bin <usuario@ip-do-servidor>:~
-
-    ssh <usuario@ip-do-servidor>
-
-    bash jdk-6u45-linux-x64.bin
-
-    sudo mv jdk1.6.0_45/ /usr/lib/jvm
-
-    sudo chown -R root:root /usr/lib/jvm/jdk1.6.0_45/
-
-    sudo ln -s /usr/lib/jvm/jdk1.6.0_45/ /usr/lib/jvm/java-6
-
-### JDK8 da Oracle
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-
-Download no computador local
-
-    scp jdk-8u60-linux-x64.tar.gz <usuario@ip-do-servidor>:~
-
-    ssh <usuario@ip-do-servidor>
-
-    tar -xvzf jdk-8u60-linux-x64.tar.gz
-
-    sudo mv jdk1.8.0_60/ /usr/lib/jvm
-
-    sudo chown -R root:root /usr/lib/jvm/jdk1.8.0_60/
-
-    sudo ln -s /usr/lib/jvm/jdk1.8.0_60/ /usr/lib/jvm/java-8
+## Instalar o Java
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java)
 
 ## Instalar o Jenkins
     ssh [usuario@ip-do-servidor]
