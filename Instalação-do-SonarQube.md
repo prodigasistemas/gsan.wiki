@@ -1,8 +1,8 @@
 ## Sonar WebApp 5.3
 http://docs.sonarqube.org/display/SONAR/Installing+the+Server
 
-## Instalação do Java 7
-    sudo apt-get install openjdk-7-jdk
+## Instalar o Java JDK-7
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-7)
 
 ## Instalação
 http://sonar-pkg.sourceforge.net/
@@ -55,7 +55,10 @@ http://sonar-pkg.sourceforge.net/
 
     senha alterada para: [nova-senha]
 
-## Configurar no nginx
+## Instalar o Nginx
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
+
+## Configurar no Nginx
 ``
 sudo vim /etc/nginx/conf.d/sonar.conf
 ``
