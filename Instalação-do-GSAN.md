@@ -1,5 +1,5 @@
-## Instalar o Java JDK 6
-    sudo apt-get install openjdk-6-jdk
+## Instalar o Java JDK-6
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-6)
 
 ## Instalar o PostgreSQL
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL)
