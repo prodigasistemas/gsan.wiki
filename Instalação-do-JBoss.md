@@ -3,6 +3,9 @@
     10 GB de espaço em Disco Rígido
     4 GB de memória RAM
 
+## Instalar o Java
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java)
+
 ## Instalação do JBoss
 http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.0.1SP1/
 
