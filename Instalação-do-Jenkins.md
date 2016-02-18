@@ -111,6 +111,9 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 ### No console
     sudo service jenkins restart
 
+## Instalar o Nginx
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
+
 ## Configurar o host no servidor web Ngnix
 ``
     vim /etc/nginx/conf.d/jenkins.conf
