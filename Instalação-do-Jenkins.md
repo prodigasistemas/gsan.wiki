@@ -287,16 +287,7 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
     sudo apt-get install xvfb
 
 ### Instalar o banco de dados PostgreSQL
-    sudo apt-get install postgresql postgresql-contrib postgresql-server-dev-9.3
-
-    sudo -u postgres psql
-      alter user postgres with encrypted password '[senha]';
-      \q
-
-    sudo vim /etc/postgresql/9.3/main/pg_hba.conf
-      s/peer/md5/g
-
-    sudo service postgresql restart
+[Página da wiki - somente o primeiro tópico](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL#instalar-o-postgresql-93)
 
 ### Importar o banco de dados de testes do GSAN no PostgreSQL instalado no servidor do Jenkins
     scp gsan_test.backup [usuario@ip-do-servidor]:~
