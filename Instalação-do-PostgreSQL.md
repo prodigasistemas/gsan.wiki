@@ -3,7 +3,16 @@ http://www.postgresql.org/
 
     sudo apt-get update
 
-    sudo apt-get -y install postgresql-9.3 postgresql-contrib-9.3
+    sudo apt-get -y install postgresql-9.3 postgresql-contrib-9.3 postgresql-server-dev-9.3
+
+    sudo -u postgres psql
+      alter user postgres with encrypted password '[senha]';
+      \q
+
+    sudo vim /etc/postgresql/9.3/main/pg_hba.conf
+      s/peer/md5/g
+
+    sudo service postgresql restart
 
 ## Configurar o locale para LATIN1
     sudo su -
