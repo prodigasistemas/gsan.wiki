@@ -55,6 +55,11 @@ http://sonar-pkg.sourceforge.net/
 
     senha alterada para: [nova-senha]
 
+## Configurar o uso de memória
+
+    sudo vim /opt/sonar/conf/wrapper.conf
+      wrapper.java.maxmemory=32
+
 ## Instalar o Nginx
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
 
