@@ -266,3 +266,6 @@ sudo vim /etc/nginx/conf.d/redmine.conf
     sudo chown nginx:nginx -R /opt/redmine/
 
     sudo service nginx restart
+
+## Campos customizados
+[Código em Javascript para cálculo do campo grau de severidade](https://gist.github.com/luizsanches/66347f67764ec1a6731b)
