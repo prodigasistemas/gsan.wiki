@@ -36,6 +36,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
     https://wiki.jenkins-ci.org/display/JENKINS/Gitlab+Hook+Plugin
     https://wiki.jenkins-ci.org/display/JENKINS/SonarQube+plugin
     https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/Cobertura+Plugin
 
 ### Para build de aplicações desenvolvidas em Ruby on Rails
     https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
