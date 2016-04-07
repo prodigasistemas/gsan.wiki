@@ -58,6 +58,11 @@ https://github.com/rmagick/rmagick
     echo "production:" > config/secrets.yml
     echo "  secret_key_base: $(bundle exec rake secret)" >> config/secrets.yml
 
+## Instalar o Plugin Redmine Issue Reports
+    cd /opt/redmine/plugins
+
+    git clone git://github.com/prodigasistemas/redmine_issue_reports.git
+
 ## Testar a instalação
     bundle exec rails server webrick -e production -b [ip-do-servidor]
 
