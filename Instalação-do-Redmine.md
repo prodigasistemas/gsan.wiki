@@ -49,6 +49,8 @@ https://github.com/rmagick/rmagick
 
     echo "gem 'unicorn'" > Gemfile.local
 
+    echo "gem 'holidays'" >> Gemfile.local
+
     bundle install --without development test
 
     RAILS_ENV=production bundle exec rake db:migrate
