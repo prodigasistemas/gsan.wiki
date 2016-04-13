@@ -23,7 +23,7 @@ https://github.com/rmagick/rmagick
 ## Configurar o usuário no banco de dados MySQL
     SENHA_USUARIO_MYSQL=redmine
     mysql -u root -p -e "CREATE DATABASE redmine CHARACTER SET utf8;"
-    mysql -u root -p -e "CREATE USER 'redmine'@'localhost' IDENTIFIED BY '$SENHA_USUARIO_MYSQL'";
+    mysql -u root -p -e "CREATE USER 'redmine'@'localhost' IDENTIFIED BY '$SENHA_USUARIO_MYSQL';"
     mysql -u root -p -e "GRANT ALL PRIVILEGES ON redmine.* TO 'redmine'@'localhost';"
 
 ## Instalar o Redmine
