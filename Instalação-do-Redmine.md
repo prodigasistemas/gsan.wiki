@@ -51,7 +51,7 @@ https://github.com/rmagick/rmagick
 
     echo "gem 'holidays'" >> Gemfile.local
 
-    bundle install --without development test
+    bundle install --without development test --path vendor/bundle
 
     RAILS_ENV=production bundle exec rake db:migrate
 
