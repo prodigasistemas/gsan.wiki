@@ -9,6 +9,8 @@ http://sonar-pkg.sourceforge.net/
 
     echo "deb http://downloads.sourceforge.net/project/sonar-pkg/deb binary/" | sudo tee /etc/apt/sources.list.d/sonar.list
 
+    sudo apt-get update
+
     sudo apt-get install sonar # instala em /opt/sonar
 
 ## Instalar o banco de dados MySQL
