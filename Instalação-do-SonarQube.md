@@ -7,11 +7,7 @@ http://docs.sonarqube.org/display/SONAR/Installing+the+Server
 ## Instalação
 http://sonar-pkg.sourceforge.net/
 
-    sudo su -
-
-    echo "deb http://downloads.sourceforge.net/project/sonar-pkg/deb binary/" > /etc/apt/sources.list.d/sonar.list
-
-    exit
+    echo "deb http://downloads.sourceforge.net/project/sonar-pkg/deb binary/" | sudo tee /etc/apt/sources.list.d/sonar.list
 
     sudo apt-get install sonar # instala em /opt/sonar
 
