@@ -38,6 +38,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
     https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
     https://wiki.jenkins-ci.org/display/JENKINS/Cobertura+Plugin
     https://wiki.jenkins-ci.org/display/JENKINS/Build+Name+Setter+Plugin
+    https://wiki.jenkins-ci.org/display/JENKINS/Slack+Plugin
 
 ### Para build de aplicações desenvolvidas em Ruby on Rails
     https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
