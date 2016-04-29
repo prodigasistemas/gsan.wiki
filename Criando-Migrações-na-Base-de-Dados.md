@@ -29,7 +29,7 @@ Adicione o caminho da basta bin do mybatis na variável de ambiente PATH do seu 
   
 * Mac/OS e Linux
 
-  Copie o arquivo migrate.sh para a pasta bin usando o usuário root
+  Copie o arquivo migrate.sh para a pasta bin ou usr/local/bin usando o usuário root
 
 ### Teste da instalação
   
