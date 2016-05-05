@@ -51,3 +51,6 @@ http://archiva.apache.org/docs/2.2.0/adminguide/standalone.html
 ``
 sudo service nginx restart
 ``
+
+## Criação do usuário admin
+http://archiva.[dominio]/#open-admin-create-box
