@@ -107,9 +107,21 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 ### Gitlab
     Gitlab host URL: https://gitlab.[dominio]/
 
-    API Token: ‘token do usuario jenkins criado no gitlab’
+    Ir para http://jenkins.[dominio]/configure
+
+    Na sessão Giltab: Clicar no botão 'Add' ao lado de 'API Token'
+
+    Na tela que se abre 'Add Credencials', no campo 'Kind' selecione a opção 'Secret text'
+
+    E cole no campo 'Secret' o API Token do usuário jenkins criado no gitlab
+
+    No campo 'Description', informe: Private Token Jenkins user in GitLab
+
+    Clique no botão 'Add'
 
     Marcar o checkbox ‘Ignore SSL Certificate Errors’
+
+    Clique no botão 'Teste connection'
 
 ### No console
     sudo service jenkins restart
