@@ -237,4 +237,6 @@ Authorization callback URL: https://gitlab.[domínio]/
 
     sudo gitlab-ctl reconfigure
 
-## Adicionar as chaves ssh do usuário jenkins do servidor de Integração Contínua e dos servidores de aplicação Ruby on Rails
+## Permissões de acesso do jenkins
+
+### Adicionar as chaves ssh do usuário jenkins do servidor de Integração Contínua e dos servidores de aplicação Ruby on Rails
