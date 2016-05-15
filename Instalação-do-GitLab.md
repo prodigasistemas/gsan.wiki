@@ -12,9 +12,11 @@ https://about.gitlab.com/downloads/#ubuntu1404
 
 https://packages.gitlab.com/gitlab/gitlab-ce
 
-    wget https://packages.gitlab.com/gitlab/gitlab-ce/ubuntu/pool/trusty/main/g/gitlab-ce/gitlab-ce_7.14.3-ce.0_amd64.deb
+    VERSAO=8.7.5
 
-    sudo dpkg -i gitlab-ce_7.14.3-ce.0_amd64.deb
+    wget https://packages.gitlab.com/gitlab/gitlab-ce/ubuntu/pool/trusty/main/g/gitlab-ce/gitlab-ce_$VERSAO-ce.0_amd64.deb
+
+    sudo dpkg -i gitlab-ce_$VERSAO-ce.0_amd64.deb
 
 ## Criar certificado SSL para o gitlab
 https://www.digitalocean.com/community/tutorials/how-to-create-an-ssl-certificate-on-nginx-for-ubuntu-14-04
@@ -148,7 +150,7 @@ Username: root
 
 Password: 5iveL!fe # é a senha que vem padrão. Altere a senha no primeiro login
 
-## For sidekiq
+## Configurar sidekiq (serviço de filas)
     sudo vim /etc/sysctl.conf
       vm.overcommit_memory = 1
 
@@ -234,3 +236,5 @@ Authorization callback URL: https://gitlab.[domínio]/
       ]
 
     sudo gitlab-ctl reconfigure
+
+## Adicionar as chaves ssh do usuário jenkins do servidor de Integração Contínua e dos servidores de aplicação Ruby on Rails
