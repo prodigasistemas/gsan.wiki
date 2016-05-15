@@ -226,6 +226,10 @@ vim /opt/redmine/config/unicorn.rb
 
     check_client_connection false
 
+    before_exec do |_|
+      ENV["BUNDLE_GEMFILE"] = "#{APP_PATH}/Gemfile"
+    end
+
     before_fork do |server, worker|
       defined?(ActiveRecord::Base) and
         ActiveRecord::Base.connection.disconnect!
