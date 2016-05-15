@@ -18,7 +18,7 @@ http://archiva.apache.org/docs/2.2.0/adminguide/standalone.html
 
     sudo ln -s /opt/apache-archiva/bin/archiva
 
-    sudo update-rc.d archiva defaults 80
+    sudo update-rc.d archiva defaults
 
     sudo service archiva start
 
