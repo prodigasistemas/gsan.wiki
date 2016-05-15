@@ -276,3 +276,10 @@ sudo vim /etc/nginx/conf.d/redmine.conf
 
 ## Campos customizados
 [Código em Javascript para cálculo do campo grau de severidade](https://gist.github.com/luizsanches/66347f67764ec1a6731b)
+
+## Integrar com repositórios do GitLab, se estiverem no mesmo servidor ou via compartilhamento NFS
+    sudo chmod o+rx em cada diretório da hierarquia até chegar no diretório do repositório
+
+    /etc/init.d/unicorn_redmine restart
+
+Ir na página para atualizar o nome dos colaboradores http://redmine.[dominio]/repositories/2/committers
