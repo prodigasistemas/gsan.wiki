@@ -16,7 +16,7 @@
 
 **Caso nao exista a pasta /var/www:**
 
-    	mkdir /var/www/letsencrypt
+    mkdir /var/www/letsencrypt
 
 **Obs.: Onde o são guardados os arquivos temporários e ajusta as permissões requeridas.**
 
