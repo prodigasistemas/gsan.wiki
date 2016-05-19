@@ -1,11 +1,11 @@
 ## Procedimentos realizados no Ubuntu 14.04 LTS 
 
 ## Referências
-    https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04
+https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04
    
-    https://www.nginx.com/blog/free-certificates-lets-encrypt-and-nginx/
+https://www.nginx.com/blog/free-certificates-lets-encrypt-and-nginx/
   
-    https://letsecure.me/secure-web-deployment-with-lets-encrypt-and-nginx/
+https://letsecure.me/secure-web-deployment-with-lets-encrypt-and-nginx/
 
 ## Instalar o Nginx
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
