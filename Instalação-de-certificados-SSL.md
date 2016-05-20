@@ -42,12 +42,12 @@ sudo vim /etc/letsencrypt/configs/[meu-dominio].conf
     email = [INSIRA-AQUI-SEU-EMAIL]                                                                   
 
     text = True                                                                         
-                                                                                                                                            
+                                                                                                 
     authenticator = webroot  
 
     webroot-path = /var/www/letsencrypt/ 
 
-**Permitir Let's Encrypt acesse arquivos temporários**
+**Permitir Let's Encrypt acessar arquivos temporários**
 
 `` 
 sudo vim /etc/nginx/conf.d/[meu-dominio].conf
@@ -61,10 +61,10 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
             allow all;
         }
 
-         ...
+        ...
     }
 
-**verificar sintaxe e restart no Nginx**
+**Verificar sintaxe e reiniciar o Nginx**
     
     sudo nginx -t && sudo nginx -s reload
 
@@ -73,18 +73,18 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
     cd /opt/letsencrypt
     sudo ./letsencrypt-auto --config /etc/letsencrypt/configs/[meu-dominio].conf certonly
 
-**Verifique se as chaves foram criadas em:**
+**Verificar se as chaves foram criadas em:**
 
     /etc/letsencrypt/live/[meu-dominio]
 
-## Adicionar certificado ao nginx
+## Adicionar certificado ao Nginx
 
     sudo vim /etc/nginx/conf.d/[meu-dominio].conf
    
     server {
-        listen 443 ssl default_server;
-        server_name       [meu-dominio];
-        root     /var/www/letsencrypt;
+        listen       443 ssl default_server;
+        server_name  [meu-dominio];
+        root         /var/www/letsencrypt;
 
         ssl_certificate /etc/letsencrypt/live/[meu-dominio]/fullchain.pem;
         ssl_certificate_key /etc/letsencrypt/live/[meu-dominio]/privkey.pem;
@@ -99,6 +99,6 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
         return 301 https://$host$request_uri;
     }
 
-**verificar sintaxe e restart no nginx**
+**Verificar sintaxe e reiniciar o Nginx**
 
     sudo nginx -t && sudo nginx -s reload
