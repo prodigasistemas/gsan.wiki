@@ -1,4 +1,5 @@
 https://about.gitlab.com/downloads/#ubuntu1404
+http://docs.gitlab.com/ce/install/requirements.html
 
 ### OBS.: Liberar portas 80 e 443 no firewall do servidor
 
