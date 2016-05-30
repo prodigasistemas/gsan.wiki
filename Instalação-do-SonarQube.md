@@ -22,7 +22,7 @@ http://sonar-pkg.sourceforge.net/
 
       CREATE USER 'sonar'@'localhost' IDENTIFIED BY 'sonar';
 
-      GRANT ALL PRIVILEGES ON *.* TO 'sonar'@'localhost' WITH GRANT OPTION;
+      GRANT ALL PRIVILEGES ON sonar.* TO 'sonar'@'localhost' WITH GRANT OPTION;
 
       exit
 
