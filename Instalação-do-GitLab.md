@@ -62,7 +62,9 @@ Email Address []: [e-mail]
 ## Mudar as configurações padrões
 https://gitlab.com/gitlab-org/omnibus-gitlab/blob/master/doc/settings/nginx.md#using-an-existing-passengernginx-installation
 
-    sudo vim /etc/gitlab/gitlab.rb
+``
+sudo vim /etc/gitlab/gitlab.rb
+``
 
       gitlab_rails['internal_api_url'] = 'http://127.0.0.1:8080' # url do unicorn
       gitlab_rails['gitlab_host'] = 'gitlab.[domínio]'
@@ -89,6 +91,7 @@ https://gitlab.com/gitlab-org/omnibus-gitlab/blob/master/doc/settings/nginx.md#u
 
 ## Configuração do Nginx
 https://gitlab.com/gitlab-org/gitlab-recipes/tree/master/misc/ssl-certificate-implemented
+
 ``
 sudo vim /etc/nginx/sites-available/gitlab
 ``
