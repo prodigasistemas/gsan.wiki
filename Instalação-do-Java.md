@@ -30,9 +30,9 @@ http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk7-downloads-188026
 
     ssh <usuario@ip-do-servidor>
 
-    VERSAO_JAVA=7u80
+    export VERSAO_JAVA=7u80
 
-    PASTA_JAVA=jdk1.7.0_80
+    export PASTA_JAVA=jdk1.7.0_80
 
     wget --no-cookies --no-check-certificate --header "Cookie:oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/$VERSAO_JAVA-b15/jdk-$VERSAO_JAVA-linux-x64.tar.gz
 
@@ -42,16 +42,16 @@ http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk7-downloads-188026
 
     sudo chown -R root:root /usr/lib/jvm/$PASTA_JAVA
 
-    sudo ln -s /usr/lib/jvm/$PASTA_JAVA /usr/lib/jvm/java-7
+    sudo ln -s /usr/lib/jvm/$PASTA_JAVA /usr/lib/jvm/java-oracle-7
 
 ### JDK-8 da Oracle
 http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 
     ssh <usuario@ip-do-servidor>
 
-    VERSAO_JAVA=8u73
+    export VERSAO_JAVA=8u73
 
-    PASTA_JAVA=jdk1.8.0_73
+    export PASTA_JAVA=jdk1.8.0_73
 
     wget --no-cookies --no-check-certificate --header "Cookie:oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/$VERSAO_JAVA-b02/jdk-$VERSAO_JAVA-linux-x64.tar.gz
 
@@ -61,4 +61,4 @@ http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.h
 
     sudo chown -R root:root /usr/lib/jvm/$PASTA_JAVA
 
-    sudo ln -s /usr/lib/jvm/$PASTA_JAVA /usr/lib/jvm/java-8
+    sudo ln -s /usr/lib/jvm/$PASTA_JAVA /usr/lib/jvm/java-oracle-8
