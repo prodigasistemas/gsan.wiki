@@ -63,6 +63,7 @@ Email Address []: [e-mail]
 https://gitlab.com/gitlab-org/omnibus-gitlab/blob/master/doc/settings/nginx.md#using-an-existing-passengernginx-installation
 
     sudo vim /etc/gitlab/gitlab.rb
+
       gitlab_rails['internal_api_url'] = 'http://127.0.0.1:8080' # url do unicorn
       gitlab_rails['gitlab_host'] = 'gitlab.[domínio]'
       gitlab_rails['gitlab_https'] = true
