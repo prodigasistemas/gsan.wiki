@@ -93,7 +93,7 @@ sudo vim /etc/gitlab/gitlab.rb
 https://gitlab.com/gitlab-org/gitlab-recipes/tree/master/misc/ssl-certificate-implemented
 
 ``
-sudo vim /etc/nginx/sites-available/gitlab
+sudo vim /etc/nginx/conf.d/gitlab.conf
 ``
 
     upstream gitlab {
