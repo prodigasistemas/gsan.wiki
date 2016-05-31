@@ -131,7 +131,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
 ## Configurar o host no servidor web Ngnix
 ``
-    vim /etc/nginx/conf.d/jenkins.conf
+    sudo vim /etc/nginx/conf.d/jenkins.conf
 ``
 
     server {
