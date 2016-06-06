@@ -17,6 +17,10 @@ https://github.com/rmagick/rmagick
 
     sudo apt-get -y install libmagickwand-dev
 
+## Instalar dependência da gem json
+
+    sudo apt-get install libgmp3-dev
+
 ## Instalar o banco de dados MySQL
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
 
@@ -27,11 +31,13 @@ https://github.com/rmagick/rmagick
     mysql -u root -p -e "GRANT ALL PRIVILEGES ON redmine.* TO 'redmine'@'localhost';"
 
 ## Instalar o Redmine
-    wget http://www.redmine.org/releases/redmine-3.2.0.tar.gz
+    VERSAO=3.2.3
 
-    tar -xvzf redmine-3.2.0.tar.gz
+    wget http://www.redmine.org/releases/redmine-$VERSAO.tar.gz
 
-    sudo mv redmine-3.2.0 /opt/redmine
+    tar -xvzf redmine-$VERSAO.tar.gz
+
+    sudo mv redmine-$VERSAO /opt/redmine
 
     cd /opt/redmine
 
@@ -44,8 +50,6 @@ https://github.com/rmagick/rmagick
     echo '  encoding: utf8' >> config/database.yml
 
     gem install bundler
-
-    sudo apt-get install libgmp3-dev # Dependência da gem json
 
     echo "gem 'unicorn'" > Gemfile.local
 
