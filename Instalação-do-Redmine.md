@@ -65,6 +65,10 @@ https://github.com/rmagick/rmagick
 
     git clone git://github.com/prodigasistemas/redmine_issue_reports.git
 
+    cd redmine_issue_reports
+
+    cp config/config.example.yml config/config.yml
+
 ## Testar a instalação
     bundle exec rails server webrick -e production -b [ip-do-servidor]
 
