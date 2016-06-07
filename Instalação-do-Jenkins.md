@@ -13,21 +13,13 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-7)
 
 ## Instalar o Jenkins
-    ssh [usuario@ip-do-servidor]
-
     wget -q -O - http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
 
-    sudo su
-
-    echo "" >> /etc/apt/sources.list
-    echo "##jenkins" >> /etc/apt/sources.list
-    echo "deb http://pkg.jenkins-ci.org/debian binary/" >> /etc/apt/sources.list
-
-    exit
+    echo "deb http://pkg.jenkins-ci.org/debian binary/" | sudo tee /etc/apt/sources.list.d/jenkins.list
 
     sudo apt-get update
 
-    sudo apt-get install jenkins
+    sudo apt-get -y install jenkins
 
     sudo vim /etc/default/jenkins
       HTTP_PORT=8085
