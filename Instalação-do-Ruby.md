@@ -11,9 +11,9 @@ https://rvm.io/rvm/install
 
     sudo usermod -a -G rvm $USER
 
-    rvmsudo rvm install 2.2.4
+    rvmsudo rvm install 2.2.5
 
-    rvmsudo rvm alias create default 2.2.4
+    rvmsudo rvm alias create default 2.2.5
 
     echo "gem: --no-rdoc --no-ri" | sudo tee /etc/gemrc
 
