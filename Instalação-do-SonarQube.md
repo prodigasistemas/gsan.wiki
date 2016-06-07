@@ -65,7 +65,7 @@ sudo vim /etc/nginx/conf.d/sonar.conf
 ``
 
     server {
-        listen 80;
+        listen      80;
         server_name sonar.[dominio];
         access_log  /var/log/nginx/sonar.access.log;
         error_log   /var/log/nginx/sonar.error.log;
@@ -87,7 +87,9 @@ sudo service nginx restart
 
 ### Se perder a senha de admin, entre no banco e a resete
 
-    update users set crypted_password = '88c991e39bb88b94178123a849606905ebf440f5', salt='6522f3c5007ae910ad690bb1bdbf264a34884c6d' where login = 'admin'
+    mysql -u root -p
+
+    UPDATE users SET crypted_password = '88c991e39bb88b94178123a849606905ebf440f5', salt='6522f3c5007ae910ad690bb1bdbf264a34884c6d' WHERE login = 'admin';
 
 ## Sonar Runner
 http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Runner
