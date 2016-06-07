@@ -14,7 +14,7 @@ http://sonar-pkg.sourceforge.net/
 
     sudo apt-get update
 
-    sudo apt-get install sonar # instala em /opt/sonar
+    sudo apt-get -y install sonar # instala em /opt/sonar
 
 ## Instalar o banco de dados MySQL
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
