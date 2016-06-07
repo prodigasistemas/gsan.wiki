@@ -84,10 +84,10 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
 ### JDKs para adicionar
     Nome: jdk8
-    JAVA_HOME: /usr/lib/jvm/java-8
+    JAVA_HOME: /usr/lib/jvm/java-oracle-8
 
     Nome: jdk6
-    JAVA_HOME: /usr/lib/jvm/java-6
+    JAVA_HOME: /usr/lib/jvm/java-oracle-6
 
 ### Notificação de E-mail
     Servidor SMTP: mail.[dominio]
