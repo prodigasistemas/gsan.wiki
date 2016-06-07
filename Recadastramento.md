@@ -1,3 +1,5 @@
+# Processo
+
 O processo de atualização cadastral consiste nos seguintes passos:
 
 1. Geração das tabelas temporárias e arquivo de rota (Funcionalidade Gerar Arquivo Atualizacao Cadastral e processo 177);
@@ -11,3 +13,6 @@ O processo de atualização cadastral consiste nos seguintes passos:
 5. Aprovar os imóveis transmitidos;
 
 6. Rodar o processo de atualização cadastral (processo = 507).
+
+# Layouts
+
