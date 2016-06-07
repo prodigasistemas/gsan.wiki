@@ -262,7 +262,7 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
 
     ssh -p [porta-ssh] jenkins@<ip-do-servidor> 'mkdir .ssh'
 
-    scp -P [porta-ss] .ssh/id_rsa.pub jenkins@[ip-do-servidor]:~/.ssh/authorized_keys
+    scp -P [porta-ssh] .ssh/id_rsa.pub jenkins@[ip-do-servidor]:~/.ssh/authorized_keys
 
     ssh -p [porta-ssh] jenkins@[ip-do-servidor] 'chmod 700 .ssh'
 
