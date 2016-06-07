@@ -133,16 +133,16 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 ``
 
     server {
-        listen 80;
-        server_name jenkins.dominio;
-        access_log        	/var/log/nginx/jenkins.access.log;
-        error_log         	/var/log/nginx/jenkins.error.log;
+        listen      80;
+        server_name jenkins.[dominio];
+        access_log  /var/log/nginx/jenkins.access.log;
+        error_log   /var/log/nginx/jenkins.error.log;
 
         location / {
-            proxy_set_header    	Host $host;
-            proxy_set_header    	X-Real-IP $remote_addr;
-            proxy_set_header    	X-Forwarded-For $proxy_add_x_forwarded_for;
-            proxy_set_header    	X-Forwarded-Proto $scheme;
+            proxy_set_header   	Host $host;
+            proxy_set_header   	X-Real-IP $remote_addr;
+            proxy_set_header   	X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header   	X-Forwarded-Proto $scheme;
 
             proxy_pass      	http://localhost:8085;
             proxy_read_timeout  90;
