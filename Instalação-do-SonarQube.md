@@ -1,8 +1,14 @@
-## Sonar WebApp 5.3
+## Sonar WebApp 5.6
 http://docs.sonarqube.org/display/SONAR/Installing+the+Server
 
-## Instalar o Java JDK-7
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-7)
+## Requisitos
+    Ubuntu 14.04 LTS ou Superior
+    10 GB de espaço em Disco Rígido
+    4 GB de memória RAM
+    Java 8
+
+## Instalar o Java JDK-8
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#jdk-8-da-oracle)
 
 ## Instalação
 http://sonar-pkg.sourceforge.net/
@@ -57,6 +63,7 @@ http://sonar-pkg.sourceforge.net/
 
     sudo vim /opt/sonar/conf/wrapper.conf
       wrapper.java.maxmemory=32
+      wrapper.java.command=/usr/lib/jvm/java-oracle-8/bin/java
 
 ## Instalar o Nginx
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
