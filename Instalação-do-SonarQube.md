@@ -94,7 +94,6 @@ sudo service nginx restart
 ## Sonar Runner
 http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Runner
 ### Instalação
-    ssh [usuario@ip-do-servidor] 
 
     wget http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/sonar-runner-dist-2.4.zip
 
