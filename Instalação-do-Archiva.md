@@ -31,20 +31,20 @@ http://archiva.apache.org/docs/2.2.0/adminguide/standalone.html
 ``
 
     server {
-        listen 80;
-        server_name archiva.dominio;
-        access_log        	/var/log/nginx/archiva.access.log;
-        error_log         	/var/log/nginx/archiva.error.log;
+        listen      80;
+        server_name archiva.[dominio];
+        access_log  /var/log/nginx/archiva.access.log;
+        error_log   /var/log/nginx/archiva.error.log;
 
         location / {
-            proxy_set_header    	Host $host;
-            proxy_set_header    	X-Real-IP $remote_addr;
-            proxy_set_header    	X-Forwarded-For $proxy_add_x_forwarded_for;
-            proxy_set_header    	X-Forwarded-Proto $scheme;
+            proxy_set_header   Host $host;
+            proxy_set_header   X-Real-IP $remote_addr;
+            proxy_set_header   X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header   X-Forwarded-Proto $scheme;
 
-            proxy_pass      	http://localhost:8070;
-            proxy_read_timeout  90;
-            proxy_redirect  	http://localhost:8070 http://archiva.[dominio];
+            proxy_pass         http://localhost:8070;
+            proxy_read_timeout 90;
+            proxy_redirect     http://localhost:8070 http://archiva.[dominio];
         }
     }
 
