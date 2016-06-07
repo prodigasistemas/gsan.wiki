@@ -21,19 +21,13 @@ http://sonar-pkg.sourceforge.net/
 
 ## Configurar o usuário no MySQL
 
-    mysql -u [usuario] -p # informar a senha do usuario
+    SENHA_SONAR=sonar
 
-      CREATE USER 'sonar'@'localhost' IDENTIFIED BY 'sonar';
+    mysql -u root -p -e "CREATE USER 'sonar'@'localhost' IDENTIFIED BY '$SENHA_SONAR';"
 
-      GRANT ALL PRIVILEGES ON sonar.* TO 'sonar'@'localhost' WITH GRANT OPTION;
+    mysql -u root -p -e "GRANT ALL PRIVILEGES ON sonar.* TO 'sonar'@'localhost' WITH GRANT OPTION;"
 
-      exit
-
-    mysql -u sonar -p # senha do usuário sonar
-
-      create database sonar;
-
-      exit
+    mysql -u sonar -p$SENHA_SONAR -e "CREATE DATABASE sonar;"
 
 ## Configurar o acesso ao banco de dados
 ### No terminal
