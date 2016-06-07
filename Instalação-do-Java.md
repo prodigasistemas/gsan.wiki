@@ -20,7 +20,7 @@ http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-j
 
     sudo chown -R root:root /usr/lib/jvm/$PASTA_JAVA
 
-    sudo ln -s /usr/lib/jvm/$PASTA_JAVA /usr/lib/jvm/java-6
+    sudo ln -s /usr/lib/jvm/$PASTA_JAVA /usr/lib/jvm/java-oracle-6
 
 ### OpenJDK-7
     sudo apt-get install openjdk-7-jdk
