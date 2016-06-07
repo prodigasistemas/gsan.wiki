@@ -5,7 +5,7 @@
     Java 6
 
 ## Instalar o Java 6
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java)
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#jdk-6-da-oracle)
 
 ## Instalação do JBoss
 http://sourceforge.net/projects/jboss/files/JBoss/JBoss-4.0.1SP1/
