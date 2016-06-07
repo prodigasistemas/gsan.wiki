@@ -2,8 +2,9 @@
     Ubuntu 14.04 LTS ou Superior
     10 GB de espaço em Disco Rígido
     4 GB de memória RAM
+    Java 6
 
-## Instalar o Java
+## Instalar o Java 6
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java)
 
 ## Instalação do JBoss
