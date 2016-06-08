@@ -1,20 +1,22 @@
 ## Instalar o interpretador da linguagem Ruby
+
+### Referências
+https://www.ruby-lang.org/pt/downloads
+
 https://rvm.io/rvm/install
+
+### Execute o comando abaixo para instalar em distribuições Linux Debian ou Ubuntu
+
+**OBS.: É preciso ter instalado o pacote _curl_**
 
     sudo apt-get -y install curl
 
-    sudo gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+    curl -sS http://prodigasistemas.github.io/scripts/install/ruby/linux.sh | sudo bash
 
-    curl -sSL https://get.rvm.io | sudo bash -s stable
+### Execute o comando abaixo para instalar em distribuições Linux CentOS
 
-    source /etc/profile.d/rvm.sh
+**OBS.: É preciso ter instalado o pacote _curl_**
 
-    sudo usermod -a -G rvm $USER
+    sudo yum -y install curl
 
-    rvmsudo rvm install 2.2.5
-
-    rvmsudo rvm alias create default 2.2.5
-
-    echo "gem: --no-rdoc --no-ri" | sudo tee /etc/gemrc
-
-    exit # sair e entrar novamente na sessão
+    curl -sS http://prodigasistemas.github.io/scripts/install/ruby/linux.sh | sudo bash
