@@ -7,3 +7,5 @@
 ### No CentOS
 
     sudo yum -y install mysql-server mysql-devel
+
+    sudo service mysqld start
