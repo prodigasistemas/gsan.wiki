@@ -1,64 +1,19 @@
-## Instalação das JDKs
+## Instalar a linguagem Java
 
-### OpenJDK-6
-    sudo apt-get install openjdk-6-jdk
+### Referências
+https://www.oracle.com/java/index.html
 
-### JDK-6 da Oracle
-http://www.oracle.com/technetwork/java/javase/downloads/java-archive-downloads-javase6-419409.html
+http://www.oracle.com/technetwork/java/javase/downloads/index.html
 
-    ssh <usuario@ip-do-servidor>
+### OBS.: É preciso ter instalado o pacote _curl_
+#### No Debian ou Ubuntu
 
-    VERSAO_JAVA=6u45
+    sudo apt-get -y install curl
 
-    PASTA_JAVA=jdk1.6.0_45
+#### No CentOS
 
-    wget --no-check-certificate --no-cookies --header "Cookie: oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/$VERSAO_JAVA-b06/jdk-$VERSAO_JAVA-linux-x64.bin
+    sudo yum -y install curl
 
-    bash jdk-$VERSAO_JAVA-linux-x64.bin
+### O comando abaixo instala o Java nas distribuições Linux: Debian, Ubuntu e CentOS
 
-    sudo mv $PASTA_JAVA /usr/lib/jvm
-
-    sudo chown -R root:root /usr/lib/jvm/$PASTA_JAVA
-
-    sudo ln -s /usr/lib/jvm/$PASTA_JAVA /usr/lib/jvm/java-oracle-6
-
-### OpenJDK-7
-    sudo apt-get install openjdk-7-jdk
-
-### JDK-7 da Oracle
-http://www.oracle.com/technetwork/pt/java/javase/downloads/jdk7-downloads-1880260.html
-
-    ssh <usuario@ip-do-servidor>
-
-    export VERSAO_JAVA=7u80
-
-    export PASTA_JAVA=jdk1.7.0_80
-
-    wget --no-cookies --no-check-certificate --header "Cookie:oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/$VERSAO_JAVA-b15/jdk-$VERSAO_JAVA-linux-x64.tar.gz
-
-    tar -xvzf jdk-$VERSAO_JAVA-linux-x64.tar.gz
-
-    sudo mv $PASTA_JAVA /usr/lib/jvm
-
-    sudo chown -R root:root /usr/lib/jvm/$PASTA_JAVA
-
-    sudo ln -s /usr/lib/jvm/$PASTA_JAVA /usr/lib/jvm/java-oracle-7
-
-### JDK-8 da Oracle
-http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
-
-    ssh <usuario@ip-do-servidor>
-
-    export VERSAO_JAVA=8u73
-
-    export PASTA_JAVA=jdk1.8.0_73
-
-    wget --no-cookies --no-check-certificate --header "Cookie:oraclelicense=accept-securebackup-cookie" http://download.oracle.com/otn-pub/java/jdk/$VERSAO_JAVA-b02/jdk-$VERSAO_JAVA-linux-x64.tar.gz
-
-    tar -xvzf jdk-$VERSAO_JAVA-linux-x64.tar.gz
-
-    sudo mv $PASTA_JAVA /usr/lib/jvm
-
-    sudo chown -R root:root /usr/lib/jvm/$PASTA_JAVA
-
-    sudo ln -s /usr/lib/jvm/$PASTA_JAVA /usr/lib/jvm/java-oracle-8
+    curl -sS http://prodigasistemas.github.io/scripts/install/java/linux.sh | sudo bash
