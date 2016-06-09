@@ -5,18 +5,15 @@ https://www.ruby-lang.org/pt/downloads
 
 https://rvm.io/rvm/install
 
-### Execute o comando abaixo para instalar em distribuições Linux Debian ou Ubuntu
-
-**OBS.: É preciso ter instalado o pacote _curl_**
+### OBS.: É preciso ter instalado o pacote _curl_
+#### No Debian ou Ubuntu
 
     sudo apt-get -y install curl
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/ruby/linux.sh | sudo bash
-
-### Execute o comando abaixo para instalar em distribuições Linux CentOS
-
-**OBS.: É preciso ter instalado o pacote _curl_**
+#### No CentOS
 
     sudo yum -y install curl
+
+### O comando abaixo instala o Ruby nas distribuições Linux: Debian, Ubuntu e CentOS
 
     curl -sS http://prodigasistemas.github.io/scripts/install/ruby/linux.sh | sudo bash
