@@ -1,4 +1,4 @@
-## Instalar o interpretador da linguagem Ruby
+## Instalar a linguagem Ruby
 
 ### Referências
 https://www.ruby-lang.org/pt/downloads
