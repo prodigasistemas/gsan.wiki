@@ -1,14 +1,21 @@
 ## Sonar WebApp 5.6
+
+### Referências
 http://docs.sonarqube.org/display/SONAR/Installing+the+Server
 
-## Requisitos
-    http://docs.sonarqube.org/display/SONAR/Requirements
+### Requisitos
+http://docs.sonarqube.org/display/SONAR/Requirements
 
-## Instalar o Java JDK-8
+### Instalar o Oracle JDK-8
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#jdk-8-da-oracle)
 
-## Instalação
-http://sonar-pkg.sourceforge.net/
+### Instalar o banco de dados MySQL
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
+
+### Instalar o servidor web NGINX
+[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
+
+### Instalação do sonar
 
     echo "deb http://downloads.sourceforge.net/project/sonar-pkg/deb binary/" | sudo tee /etc/apt/sources.list.d/sonar.list
 
@@ -16,10 +23,7 @@ http://sonar-pkg.sourceforge.net/
 
     sudo apt-get -y install sonar # instala em /opt/sonar
 
-## Instalar o banco de dados MySQL
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
-
-## Configurar o usuário no MySQL
+### Configurar o usuário no MySQL
 
     SENHA_SONAR=sonar
 
@@ -29,8 +33,8 @@ http://sonar-pkg.sourceforge.net/
 
     mysql -u sonar -p$SENHA_SONAR -e "CREATE DATABASE sonar;"
 
-## Configurar o acesso ao banco de dados
-### No terminal
+### Configurar o acesso ao banco de dados
+#### No terminal
     sudo vim /opt/sonar/conf/sonar.properties
       sonar.jdbc.username=sonar
       sonar.jdbc.password=[senha do usuário sonar]
@@ -50,16 +54,13 @@ http://sonar-pkg.sourceforge.net/
 
     senha alterada para: [nova-senha]
 
-## Configurar o uso de memória
+### Configurar o uso de memória
 
     sudo vim /opt/sonar/conf/wrapper.conf
       wrapper.java.maxmemory=32
       wrapper.java.command=/usr/lib/jvm/java-oracle-8/bin/java
 
-## Instalar o Nginx
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
-
-## Configurar no Nginx
+### Configurar no Nginx
 ``
 sudo vim /etc/nginx/conf.d/sonar.conf
 ``
@@ -91,9 +92,9 @@ sudo service nginx restart
 
     UPDATE users SET crypted_password = '88c991e39bb88b94178123a849606905ebf440f5', salt='6522f3c5007ae910ad690bb1bdbf264a34884c6d' WHERE login = 'admin';
 
-## Sonar Runner
+### Sonar Runner
 http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Runner
-### Instalação
+#### Instalação
 
     wget http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/sonar-runner-dist-2.4.zip
 
