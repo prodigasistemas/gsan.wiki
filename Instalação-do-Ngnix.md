@@ -1,10 +1,17 @@
 ## Instalar o servidor web Nginx
+
+### Referências
 http://nginx.org/en/linux_packages.html
 
-    curl -L http://nginx.org/keys/nginx_signing.key 2> /dev/null | sudo apt-key add - &>/dev/null
+### OBS.: É preciso ter instalado o pacote _curl_
+#### No Debian ou Ubuntu
 
-    echo "deb http://nginx.org/packages/ubuntu/ $(lsb_release -cs) nginx" | sudo tee /etc/apt/sources.list.d/nginx.list
+    sudo apt-get -y install curl
 
-    sudo apt-get update
+#### No CentOS
 
-    sudo apt-get -y install nginx
+    sudo yum -y install curl
+
+### O comando abaixo instala o Ruby nas distribuições Linux: Debian, Ubuntu e CentOS
+
+    curl -sS http://prodigasistemas.github.io/scripts/install/nginx/linux.sh | sudo bash
