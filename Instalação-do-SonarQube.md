@@ -1,113 +1,52 @@
-## Sonar WebApp 5.6
+## Instalar o SonarQube
 
 ### Referências
 http://docs.sonarqube.org/display/SONAR/Installing+the+Server
-
-### Requisitos
 http://docs.sonarqube.org/display/SONAR/Requirements
 
-### Instalar o Oracle JDK-8
+### Pré-requisitos
+
+#### Instalar o Oracle JDK-8
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#jdk-8-da-oracle)
 
-### Instalar o banco de dados MySQL
+#### Instalar o banco de dados MySQL (no mesmo ou em outro servidor)
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
 
-### Instalar o servidor web NGINX
+#### Instalar o servidor web NGINX
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
 
-### Instalação do sonar
+#### Instalar o pacote _curl_
 
-    echo "deb http://downloads.sourceforge.net/project/sonar-pkg/deb binary/" | sudo tee /etc/apt/sources.list.d/sonar.list
+##### No Debian ou Ubuntu
 
-    sudo apt-get update
+    sudo apt-get -y install curl
 
-    sudo apt-get -y install sonar # instala em /opt/sonar
+##### No CentOS
 
-### Configurar o usuário no MySQL
+    sudo yum -y install curl
 
-    SENHA_SONAR=sonar
+### O comando abaixo instala o Sonar nas distribuições Linux: Debian, Ubuntu e CentOS
 
-    mysql -u root -p -e "CREATE USER 'sonar'@'localhost' IDENTIFIED BY '$SENHA_SONAR';"
+    curl -sS http://prodigasistemas.github.io/scripts/install/sonar/linux.sh | sudo bash
 
-    mysql -u root -p -e "GRANT ALL PRIVILEGES ON sonar.* TO 'sonar'@'localhost' WITH GRANT OPTION;"
+### Configurações pós instalação
 
-    mysql -u sonar -p$SENHA_SONAR -e "CREATE DATABASE sonar;"
-
-### Configurar o acesso ao banco de dados
-#### No terminal
-    sudo vim /opt/sonar/conf/sonar.properties
-      sonar.jdbc.username=sonar
-      sonar.jdbc.password=[senha do usuário sonar]
-
-      sonar.jdbc.url=jdbc:mysql://localhost:3306/sonar?useUnicode=true&characterEncoding=utf8&rewriteBatchedStatements=true&useConfigs=maxPerformance
-
-    sudo update-rc.d sonar defaults
-
-    sudo service sonar restart
-
+#### Testando a aplicação
 **no navegador, acesse: http://[ip-do-servidor]:9000/**
 
     user: admin
     password: admin
 
+#### Trocar a senha do usuário admin
 **no navegador, acesse: http://[ip-do-servidor]:9000/account/index**
 
     senha alterada para: [nova-senha]
 
-### Configurar o uso de memória
+#### Se perder a senha do usuário admin, entre no banco e a resete
 
-    sudo vim /opt/sonar/conf/wrapper.conf
-      wrapper.java.maxmemory=32
-      wrapper.java.command=/usr/lib/jvm/java-oracle-8/bin/java
-
-### Configurar no Nginx
-``
-sudo vim /etc/nginx/conf.d/sonar.conf
-``
-
-    server {
-        listen      80;
-        server_name sonar.[dominio];
-        access_log  /var/log/nginx/sonar.access.log;
-        error_log   /var/log/nginx/sonar.error.log;
-
-        location / {
-            proxy_set_header    Host $host;
-            proxy_set_header    X-Real-IP $remote_addr;
-            proxy_set_header    X-Forwarded-For $proxy_add_x_forwarded_for;
-            proxy_set_header    X-Forwarded-Proto $scheme;
-            proxy_pass          http://localhost:9000;
-            proxy_read_timeout  90;
-            proxy_redirect      http://localhost:9000 http://sonar.[dominio];
-        }
-    }
-
-``
-sudo service nginx restart
-``
-
-### Se perder a senha de admin, entre no banco e a resete
-
-    mysql -u root -p
+    mysql -h [endereco-do-servidor-mysql] -u root -p
 
     UPDATE users SET crypted_password = '88c991e39bb88b94178123a849606905ebf440f5', salt='6522f3c5007ae910ad690bb1bdbf264a34884c6d' WHERE login = 'admin';
-
-### Sonar Runner
-http://docs.sonarqube.org/display/SONAR/Installing+and+Configuring+SonarQube+Runner
-#### Instalação
-
-    wget http://repo1.maven.org/maven2/org/codehaus/sonar/runner/sonar-runner-dist/2.4/sonar-runner-dist-2.4.zip
-
-    unzip sonar-runner-dist-2.4.zip
-
-    sudo mv sonar-runner-2.4 /opt/sonar-runner
-
-    vim /opt/sonar-runner/conf/sonar-runner.properties
-      sonar.host.url=http://localhost:9000
-      sonar.login=[Chave gerada pelo usuário no sonar]
-
-### Configurações
-http://docs.sonarqube.org/display/SONAR/Analyzing+with+SonarQube+Runner
 
 #### Gerais
 **no navegador, acesse: http://sonar.[dominio]/settings?category=general&subcategory=general**
@@ -135,5 +74,5 @@ http://docs.sonarqube.org/display/SONAR/Analyzing+with+SonarQube+Runner
 #### Para cadastrar usuários
 **no navegador, acesse: http://sonar.[dominio]/users**
 
-#### Para instalar plugins no sonar
+#### Para instalar plugins no Sonar
 **no navegador, acesse: http://sonar.[dominio]/updatecenter**
