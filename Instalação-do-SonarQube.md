@@ -12,7 +12,7 @@ http://docs.sonarqube.org/display/SONAR/Requirements
 #### Instalar o banco de dados MySQL (no mesmo ou em outro servidor)
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
 
-#### Instalar o servidor web NGINX
+#### Instalar o servidor web NGINX (no mesmo ou em outro servidor)
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
 
 #### Instalar o pacote _curl_
