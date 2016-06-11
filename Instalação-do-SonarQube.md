@@ -30,7 +30,7 @@ http://docs.sonarqube.org/display/SONAR/Requirements
 
     curl -sS http://prodigasistemas.github.io/scripts/install/sonar/linux.sh | sudo bash
 
-### Configurações pós instalação
+### Configurações de pós instalação
 
 #### Testando a aplicação
 **no navegador, acesse: http://[ip-do-servidor]:9000/**
