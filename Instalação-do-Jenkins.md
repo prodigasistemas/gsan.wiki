@@ -57,6 +57,8 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
     sudo su - jenkins
 
+    mkdir ~/.ssh
+
     echo "[CHAVE SSH PUBLICA DO USUARIO JENKINS]" >> .ssh/authorized_keys
 
 ## Habilitar segurança
