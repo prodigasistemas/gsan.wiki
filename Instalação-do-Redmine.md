@@ -62,7 +62,7 @@ https://github.com/rmagick/rmagick
     RAILS_ENV=production REDMINE_LANG=pt-BR bundle exec rake redmine:load_default_data
 
     echo "production:" > config/secrets.yml
-    echo "  secret_key_base: $(bundle exec rake secret)" >> config/secrets.yml
+    echo "  secret_key_base: $(RAILS_ENV=production bundle exec rake secret)" >> config/secrets.yml
 
 ## Instalar o Plugin Redmine Issue Reports com os campos customizados
     cd /opt/redmine/plugins
