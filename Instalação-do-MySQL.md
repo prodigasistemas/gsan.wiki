@@ -1,11 +1,17 @@
-## Instalar o banco de dados MySQL
+## Instalar o banco de dados MySQL Server
 
-### No Debian ou Ubuntu
+### Referências
+https://www.mysql.com/
 
-    sudo apt-get -y install mysql-server libmysqlclient-dev
+### OBS.: É preciso ter instalado o pacote _curl_
+#### No Debian ou Ubuntu
 
-### No CentOS
+    sudo apt-get -y install curl
 
-    sudo yum -y install mysql-server mysql-devel
+#### No CentOS
 
-    sudo service mysqld start
+    sudo yum -y install curl
+
+### O comando abaixo instala o MySQL nas distribuições Linux: Debian, Ubuntu e CentOS
+
+    curl -sS http://prodigasistemas.github.io/scripts/install/mysql/linux.sh | sudo bash
