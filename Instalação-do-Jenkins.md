@@ -1,32 +1,27 @@
 # Jenkins - Servidor de Integração Contínua
-http://www.desenvolvimentoagil.com.br/xp/praticas/integracao
-
-https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
+https://jenkins.io/
 
 ## Requisitos
-    Ubuntu 14.04 LTS ou Superior
     10 GB de espaço em Disco Rígido
     4 GB de memória RAM
-    Java 7
+    Java JDK 7
 
-## Instalar o Java JDK-7
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-7)
+### OBS.: É preciso ter instalado o pacote _curl_
+#### No Debian ou Ubuntu
 
-## Instalar o Jenkins
-    wget -q -O - http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
+    sudo apt-get -y install curl
 
-    echo "deb http://pkg.jenkins-ci.org/debian binary/" | sudo tee /etc/apt/sources.list.d/jenkins.list
+#### No CentOS
 
-    sudo apt-get update
+    sudo yum -y install curl
 
-    sudo apt-get -y install jenkins
+### O comando abaixo instala o Jenkins nas distribuições Linux: Debian, Ubuntu e CentOS
 
-    sudo vim /etc/default/jenkins
-      HTTP_PORT=8085
+    curl -sS http://prodigasistemas.github.io/scripts/install/jenkins/linux.sh | sudo bash
 
-    sudo service jenkins start
+## Configurações
 
-## Plugins: atualizar todos e instalar os listados abaixo, quando necessário:
+### Plugins: atualizar todos e instalar os listados abaixo, quando necessário:
 **no navegador, acessar: http://[ip-do-servidor]:8085/pluginManager/**
 
 ### Necessários
@@ -51,6 +46,7 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
     ssh-keygen
 
     cat /var/lib/jenkins/.ssh/id_rsa.pub
+
 ### Nos servidores de homologação e produção
 
     sudo adduser jenkins
@@ -125,36 +121,6 @@ https://wiki.jenkins-ci.org/display/JENKINS/Installing+Jenkins+on+Ubuntu
 
 ### No console
     sudo service jenkins restart
-
-## Instalar o Nginx
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
-
-## Configurar o host no servidor web Ngnix
-``
-    sudo vim /etc/nginx/conf.d/jenkins.conf
-``
-
-    server {
-        listen      80;
-        server_name jenkins.[dominio];
-        access_log  /var/log/nginx/jenkins.access.log;
-        error_log   /var/log/nginx/jenkins.error.log;
-
-        location / {
-            proxy_set_header   	Host $host;
-            proxy_set_header   	X-Real-IP $remote_addr;
-            proxy_set_header   	X-Forwarded-For $proxy_add_x_forwarded_for;
-            proxy_set_header   	X-Forwarded-Proto $scheme;
-
-            proxy_pass      	http://localhost:8085;
-            proxy_read_timeout  90;
-            proxy_redirect  	http://localhost:8085 http://jenkins.[dominio];
-        }
-    }
-
-``
-sudo service nginx restart
-``
 
 ## Integração com o SonarQube
 http://docs.sonarqube.org/display/PLUG/Jenkins+Plugin
@@ -313,9 +279,6 @@ http://juristr.com/blog/2014/01/git-flow-jenkins-gitlab/
     sudo su - postgres
     executar o pg_restore
     exit
-
-### Configuração dos builds no servidor do Jenkins
-    
 
 ### OBS.: Nos jobs em Ruby on Rails:
     #!/bin/bash --login
