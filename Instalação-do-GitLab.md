@@ -18,13 +18,6 @@ https://about.gitlab.com/downloads/
 
 ### Administração
 
-#### Acessar a aplicação
-https://gitlab.[domínio]
-
-Username: root
-
-Password: 5iveL!fe # é a senha que vem padrão. Altere a senha no primeiro login
-
 #### Criação do grupo da empresa
 http://gitlab.[domínio]/admin/groups/[grupo-da-empresa]
 
