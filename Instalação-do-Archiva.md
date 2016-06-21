@@ -1,15 +1,15 @@
 # Apache Archiva - Gerenciado de Repositórios Java
-http://archiva.apache.org/docs/2.2.0/adminguide/standalone.html
+http://archiva.apache.org/docs/2.2.1/adminguide/standalone.html
 
 ## Instalar o Java JDK-7
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-7)
 
 ## Instalar o Archiva
-    wget http://mirror.nbtelecom.com.br/apache/archiva/2.2.0/binaries/apache-archiva-2.2.0-bin.zip
+    wget http://mirror.nbtelecom.com.br/apache/archiva/2.2.1/binaries/apache-archiva-2.2.1-bin.zip
 
-    unzip apache-archiva-2.2.0-bin.zip
+    unzip apache-archiva-2.2.1-bin.zip
 
-    sudo mv apache-archiva-2.2.0 /opt/apache-archiva
+    sudo mv apache-archiva-2.2.1 /opt/apache-archiva
 
     vim /opt/apache-archiva/conf/jetty.xml
       <Set name="port"><SystemProperty name="jetty.port" default="8070"/></Set>
