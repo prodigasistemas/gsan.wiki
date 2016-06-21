@@ -1,171 +1,29 @@
-https://about.gitlab.com/downloads/#ubuntu1404
+## Instalar o GitLab
 
-http://docs.gitlab.com/ce/install/requirements.html
+### Referências
+https://about.gitlab.com/downloads/
 
-### OBS.: Liberar portas 80 e 443 no firewall do servidor
+### OBS.: É preciso ter instalado o pacote _curl_
+#### No Debian ou Ubuntu
 
-    ssh [usuario@ip-do-servidor]
+    sudo apt-get -y install curl
 
-    sudo apt-get install curl openssh-server ca-certificates sendmail
+#### No CentOS
 
-    curl https://packages.gitlab.com/install/repositories/gitlab/gitlab-ce/script.deb.sh | sudo bash
+    sudo yum -y install curl
 
-    sudo apt-get install gitlab-ce # se não conseguir baixar, então...
+### O comando abaixo instala o GitLab nas distribuições Linux: Debian, Ubuntu e CentOS
 
-https://packages.gitlab.com/gitlab/gitlab-ce
+    curl -sS http://prodigasistemas.github.io/scripts/install/gitlab/linux.sh | sudo bash
 
-    VERSAO=8.7.5
+### Administração
 
-    wget https://packages.gitlab.com/gitlab/gitlab-ce/ubuntu/pool/trusty/main/g/gitlab-ce/gitlab-ce_$VERSAO-ce.0_amd64.deb
-
-    sudo dpkg -i gitlab-ce_$VERSAO-ce.0_amd64.deb
-
-## Criar certificado SSL para o gitlab
-https://www.digitalocean.com/community/tutorials/how-to-create-an-ssl-certificate-on-nginx-for-ubuntu-14-04
-
-https://futurestud.io/blog/how-to-run-gitlab-with-self-signed-ssl-certificate/
-
-http://doc.gitlab.com/omnibus/settings/nginx.html
-
-    sudo mkdir /etc/nginx/ssl
-
-    sudo chown www-data.www-data /etc/nginx/ssl
-
-    sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/nginx/ssl/gitlab.key -out /etc/nginx/ssl/gitlab.crt
-
-Country Name (2 letter code) [AU]: BR
-
-State or Province Name (full name) [Some-State]: [estado]
-
-Locality Name (eg, city) []: [cidade]
-
-Organization Name (eg, company) [Internet Widgits Pty Ltd]: [nome da companhia]
-
-Organizational Unit Name (eg, section) []:
-
-Common Name (e.g. server FQDN or YOUR name) []: gitlab.[domínio]
-
-Email Address []: [e-mail]
-
-    sudo chmod 700 /etc/nginx/ssl
-
-## Adicionar o usuário git
-    sudo vim /etc/ssh/sshd_config
-      AllowUsers suporte git
-
-    sudo service ssh restart
-
-### Nos computadores de desenvolvimento, teremos que adicionar a linha em nosso bash_profile ou bashrc:
-
-    export GIT_SSL_NO_VERIFY=1
-
-## Mudar as configurações padrões
-https://gitlab.com/gitlab-org/omnibus-gitlab/blob/master/doc/settings/nginx.md#using-an-existing-passengernginx-installation
-
-``
-sudo vim /etc/gitlab/gitlab.rb
-``
-
-      gitlab_rails['internal_api_url'] = 'http://127.0.0.1:8080' # url do unicorn
-      gitlab_rails['gitlab_host'] = 'gitlab.[domínio]'
-      gitlab_rails['gitlab_https'] = true
-      gitlab_rails['gitlab_port'] = 443
-      gitlab_rails['gitlab_email_enabled'] = true
-      gitlab_rails['gitlab_email_from'] = 'gitlab@[domínio]'
-      gitlab_rails['gitlab_email_display_name'] = 'gitlab'
-      gitlab_rails['gitlab_shell_ssh_port'] = [número da porta ssh utilizada]
-
-      unicorn['socket'] = '/sockets/gitlab.socket'
-      nginx['enable'] = false # Desativa o nginx embarcado para usar do servidor
-      web_server['external_users'] = ['www-data']
-      postgresql['shared_buffers'] = "2GB"
-
-      # Configura o envio de e-mail via SMTP - https://gitlab.com/gitlab-org/omnibus-gitlab/blob/master/doc/settings/smtp.md
-      gitlab_rails['smtp_enable'] = true
-      gitlab_rails['smtp_address'] = "smtp.[domínio]"
-      gitlab_rails['smtp_port'] = 25
-      gitlab_rails['smtp_user_name'] = "[usuário]"
-      gitlab_rails['smtp_password'] = "[senha]"
-      gitlab_rails['smtp_domain'] = "[domínio]"
-      gitlab_rails['smtp_authentication'] = "login"
-
-## Configuração do Nginx
-https://gitlab.com/gitlab-org/gitlab-recipes/tree/master/misc/ssl-certificate-implemented
-
-``
-sudo vim /etc/nginx/conf.d/gitlab.conf
-``
-
-    upstream gitlab {
-        server unix:/sockets/gitlab.socket fail_timeout=0;
-    }
-
-    server {
-        listen       80;
-        server_name  gitlab.[domínio];
-        server_tokens off;
-        return 301 https://$host$request_uri;
-    }
-
-    server {
-        listen       443 ssl;
-        server_name  gitlab.[domínio];
-        root         /opt/gitlab/embedded/service/gitlab-rails/public;
-        add_header   Strict-Transport-Security "max-age=31536000; includeSubDomains";
-        access_log   /var/log/nginx/gitlab.access.log;
-        error_log    /var/log/nginx/gitlab.error.log;
-
-        location ^~ /assets/ {
-            expires max;
-            add_header Cache-Control public;
-        }
-
-        try_files $uri/index.html $uri.html $uri @gitlab;
-        keepalive_timeout 10;
-
-        ssl on;
-        ssl_certificate /etc/nginx/ssl/gitlab.crt;
-        ssl_certificate_key /etc/nginx/ssl/gitlab.key;
-        ssl_prefer_server_ciphers on;
-        ssl_protocols         SSLv3 TLSv1;
-        ssl_ciphers           ALL:!aNULL:!ADH:!eNULL:!LOW:!EXP:RC4+RSA:+HIGH:+MEDIUM;
-
-        location @gitlab {
-            proxy_read_timeout 300;
-            proxy_connect_timeout 300;
-            proxy_redirect off;
-            proxy_set_header X-Forwarded-Proto $scheme;
-            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-            proxy_set_header Host $http_host;
-            proxy_set_header X-Real-IP $remote_addr;
-            proxy_pass http://gitlab;
-       }
-    }
-
-## Aplicar as mudanças
-    sudo ln -s /etc/nginx/sites-available/gitlab /etc/nginx/sites-enabled/gitlab
-    sudo mkdir /sockets 
-    sudo chmod 1777 /tmp
-    sudo chown root.root /tmp
-    sudo gitlab-ctl reconfigure
-    sudo service nginx restart
-
+#### Acessar a aplicação
 https://gitlab.[domínio]
 
 Username: root
 
 Password: 5iveL!fe # é a senha que vem padrão. Altere a senha no primeiro login
-
-## Configurar sidekiq (serviço de filas)
-    sudo vim /etc/sysctl.conf
-      vm.overcommit_memory = 1
-
-    sudo vim /etc/rc.local
-      echo never > /sys/kernel/mm/transparent_hugepage/enabled
-
-    sudo reboot
-
-## Administração
 
 #### Criação do grupo da empresa
 http://gitlab.[domínio]/admin/groups/[grupo-da-empresa]
