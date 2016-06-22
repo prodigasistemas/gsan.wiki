@@ -1,5 +1,7 @@
-# Jenkins - Servidor de Integração Contínua
-https://jenkins.io/
+# JBoss - Servidor de Aplicações Java
+https://www.jboss.org/
+
+http://wildfly.org/
 
 ## Requisitos
     10 GB de espaço em Disco Rígido
