@@ -1,20 +1,12 @@
 ## Instalar o SonarQube
 
-### Referências
-http://docs.sonarqube.org/display/SONAR/Installing+the+Server
-
-http://docs.sonarqube.org/display/SONAR/Requirements
+### Referência
+http://www.sonarqube.org/
 
 ### Pré-requisitos
-
-#### Instalar o Oracle JDK-8
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#jdk-8-da-oracle)
-
-#### Instalar o banco de dados MySQL (no mesmo ou em outro servidor)
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
-
-#### Instalar o servidor web NGINX (no mesmo ou em outro servidor)
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
+* [Oracle JDK 8](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#jdk-8-da-oracle)
+* [MySQL Server](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-MySQL)
+* [NGINX Web Server](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Nginx)
 
 #### Instalar o pacote _curl_
 
@@ -42,12 +34,6 @@ http://docs.sonarqube.org/display/SONAR/Requirements
 **no navegador, acesse: http://[ip-do-servidor]:9000/account/index**
 
     senha alterada para: [nova-senha]
-
-#### Se perder a senha do usuário admin, entre no banco e a resete
-
-    mysql -h [endereco-do-servidor-mysql] -u root -p
-
-    UPDATE users SET crypted_password = '88c991e39bb88b94178123a849606905ebf440f5', salt='6522f3c5007ae910ad690bb1bdbf264a34884c6d' WHERE login = 'admin';
 
 #### Gerais
 **no navegador, acesse: http://sonar.[dominio]/settings?category=general&subcategory=general**
