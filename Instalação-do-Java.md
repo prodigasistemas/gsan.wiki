@@ -3,8 +3,6 @@
 ### Referências
 https://www.oracle.com/java/index.html
 
-http://www.oracle.com/technetwork/java/javase/downloads/index.html
-
 ### OBS.: É preciso ter instalado o pacote _curl_
 #### No Debian ou Ubuntu
 
