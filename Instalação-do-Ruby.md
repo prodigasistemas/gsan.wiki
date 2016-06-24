@@ -1,9 +1,7 @@
 ## Instalar a linguagem Ruby
 
-### Referências
-https://www.ruby-lang.org/pt/downloads
-
-https://rvm.io/rvm/install
+### Referência
+https://www.ruby-lang.org/
 
 ### OBS.: É preciso ter instalado o pacote _curl_
 #### No Debian ou Ubuntu
