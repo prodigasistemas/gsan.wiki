@@ -1,47 +1,22 @@
-## Instalar o Java JDK-6
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-6)
-
-## Instalar o PostgreSQL
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL)
-
-## Instalar a Migração de Dados
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Criando-Migra%C3%A7%C3%B5es-na-Base-de-Dados#instalar-pelo-console-do-linux)
-
-## Executar a Migração de Dados
-[Página da wiki](https://github.com/prodigasistemas/gsan-migracoes)
-
-## Instalar o JBoss
-[Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-JBoss)
-
 ## Instalar o GSAN
-    sudo apt-get install ant
 
-    sudo su - jenkins # para que o usuário jenkins controle os arquivos do jboss
+### Pré-requisitos
+* [Java JDK 6](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-6)
+* [PostgreSQL 9](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL)
+* Migração de Dados
+  * [Instalar](https://github.com/prodigasistemas/gsan/wiki/Criando-Migra%C3%A7%C3%B5es-na-Base-de-Dados#instalar-pelo-console-do-linux)
+  * [Executar](https://github.com/prodigasistemas/gsan-migracoes)
+* [JBoss 4](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-JBoss)
 
-    wget https://github.com/prodigasistemas/gsan/archive/master.zip
-    
-    unzip master.zip
+### OBS.: É preciso ter instalado o pacote _curl_
+#### No Debian ou Ubuntu
 
-    rm master.zip
-    
-    cd gsan-master
-    
-    export JBOSS_GSAN=/opt/jboss
-    
-    export GSAN_PATH=$(pwd)
-    
-    cp build.properties.exemplo build.properties
-    
-    vim build.properties
-      jboss.home=/opt/jboss
-      jboss.deploy=/opt/jboss/server/default/deploy
-      CaminhoReports=./reports
-      build.manifest=./MANIFEST.MF
-      gsan.tipo=Online
-      gsan.versao=1.0.0
+    sudo apt-get -y install curl
 
-    /etc/init.d/jboss stop
-    
-    source scripts/build/build_gcom.sh
+#### No CentOS
 
-    /etc/init.d/jboss start
+    sudo yum -y install curl
+
+### O comando abaixo instala o GSAN nas distribuições Linux: Debian, Ubuntu e CentOS
+
+    curl -sS http://prodigasistemas.github.io/scripts/install/gsan/linux.sh | sudo bash
