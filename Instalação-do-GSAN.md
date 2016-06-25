@@ -17,6 +17,8 @@
 
     sudo yum -y install curl
 
-### O comando abaixo instala o GSAN nas distribuições Linux: Debian, Ubuntu e CentOS
+### Os comandos abaixo baixam a receita e instalam o GSAN nas distribuições Linux: Debian, Ubuntu e CentOS
+
+    curl -sS prodigasistemas.github.io/scripts/recipes/gsan/recipe.ti > recipe.ti
 
     curl -sS http://prodigasistemas.github.io/scripts/install/gsan/linux.sh | sudo bash
