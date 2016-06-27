@@ -1,4 +1,7 @@
-## Instalar o PostgreSQL
+## Servidor de Banco de Dados
+
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
 
 ### Referências
 http://www.postgresql.org/
@@ -12,6 +15,6 @@ http://www.postgresql.org/
 
     sudo yum -y install curl
 
-### O comando abaixo instala e configura o PostgreSQL nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala e configura o PostgreSQL
 
     curl -sS http://prodigasistemas.github.io/scripts/install/postgresql/linux.sh | sudo bash
