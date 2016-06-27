@@ -1,10 +1,15 @@
-# Jenkins - Servidor de Integração Contínua
+## Servidor de Integração Contínua
+
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+
+### Referências
 https://jenkins.io/
 
-## Requisitos
-    10 GB de espaço em Disco Rígido
-    4 GB de memória RAM
-    Java JDK 7
+### Requisitos
+* 10 GB de espaço em Disco Rígido
+* 4 GB de memória RAM
+* Java JDK 7
 
 ### OBS.: É preciso ter instalado o pacote _curl_
 #### No Debian ou Ubuntu
