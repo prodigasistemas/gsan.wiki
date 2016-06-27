@@ -1,14 +1,14 @@
-# Servidor de Aplicações Java
+## Servidor de Aplicações Java
 
-## Distribuições Linux suportadas
+### Distribuições Linux suportadas
 ![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
 
-## Referências 
+### Referências 
 https://www.jboss.org/
 
 http://wildfly.org/
 
-## Requisitos
+### Requisitos
 * 10 GB de espaço em Disco Rígido
 * 4 GB de memória RAM
 * Java JDK 6 para JBoss 4
