@@ -1,4 +1,7 @@
-## Instalar a linguagem Java
+## Linguagem Java
+
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
 
 ### Referências
 https://www.oracle.com/java/index.html
@@ -12,6 +15,6 @@ https://www.oracle.com/java/index.html
 
     sudo yum -y install curl
 
-### O comando abaixo instala o Java nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala o Java
 
     curl -sS http://prodigasistemas.github.io/scripts/install/java/linux.sh | sudo bash
