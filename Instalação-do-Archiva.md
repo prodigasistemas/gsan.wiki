@@ -1,4 +1,7 @@
-## Instalar o Apache Archiva - Gerenciado de Repositórios Java
+## Gerenciado de Repositórios Java
+
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
 
 ### Referências
 http://archiva.apache.org/
@@ -12,7 +15,7 @@ http://archiva.apache.org/
 
     sudo yum -y install curl
 
-### O comando abaixo instala o Apache Archiva nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala o Apache Archiva
 
     curl -sS http://prodigasistemas.github.io/scripts/install/archiva/linux.sh | sudo bash
 
