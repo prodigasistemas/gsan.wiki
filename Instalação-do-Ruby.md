@@ -1,6 +1,9 @@
-## Instalar a linguagem Ruby
+## Linguagem Ruby
 
-### Referência
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+
+### Referências
 https://www.ruby-lang.org/
 
 ### OBS.: É preciso ter instalado o pacote _curl_
@@ -12,6 +15,6 @@ https://www.ruby-lang.org/
 
     sudo yum -y install curl
 
-### O comando abaixo instala o Ruby nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala o Ruby
 
     curl -sS http://prodigasistemas.github.io/scripts/install/ruby/linux.sh | sudo bash
