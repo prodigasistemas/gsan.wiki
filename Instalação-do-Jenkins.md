@@ -20,7 +20,7 @@ https://jenkins.io/
 
     sudo yum -y install curl
 
-### O comando abaixo instala o Jenkins nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala o Jenkins
 
     curl -sS http://prodigasistemas.github.io/scripts/install/jenkins/linux.sh | sudo bash
 
