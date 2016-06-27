@@ -1,7 +1,10 @@
-## Instalar o GitLab
+## Gestão de mudanças
+
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
 
 ### Referências
-https://about.gitlab.com/downloads/
+https://about.gitlab.com
 
 ### OBS.: É preciso ter instalado o pacote _curl_
 #### No Debian ou Ubuntu
@@ -12,7 +15,7 @@ https://about.gitlab.com/downloads/
 
     sudo yum -y install curl
 
-### O comando abaixo instala o GitLab nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala o GitLab
 
     curl -sS http://prodigasistemas.github.io/scripts/install/gitlab/linux.sh | sudo bash
 
