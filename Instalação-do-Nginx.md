@@ -1,7 +1,10 @@
-## Instalar o servidor web NGINX
+## Servidor Web
+
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
 
 ### Referências
-http://nginx.org/en/linux_packages.html
+http://nginx.org
 
 ### OBS.: É preciso ter instalado o pacote _curl_
 #### No Debian ou Ubuntu
