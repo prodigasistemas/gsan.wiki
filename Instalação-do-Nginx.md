@@ -15,6 +15,6 @@ http://nginx.org
 
     sudo yum -y install curl
 
-### O comando abaixo instala o NGINX nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala o NGINX
 
     curl -sS http://prodigasistemas.github.io/scripts/install/nginx/linux.sh | sudo bash
