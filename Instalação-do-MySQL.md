@@ -1,4 +1,7 @@
-## Instalar o banco de dados MySQL Server
+## Servidor de Banco de Dados
+
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
 
 ### Referências
 https://www.mysql.com/
