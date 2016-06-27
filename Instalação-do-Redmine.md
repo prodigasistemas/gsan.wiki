@@ -1,4 +1,9 @@
-# Redmine - Gestão de projetos
+## Gestão de projetos
+
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+
+### Referências
 http://www.redmine.org
 
 ### OBS.: É preciso ter instalado o pacote _curl_
@@ -10,7 +15,7 @@ http://www.redmine.org
 
     sudo yum -y install curl
 
-### O comando abaixo instala o Redmine nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala o Redmine
 
     curl -sS http://prodigasistemas.github.io/scripts/install/redmine/linux.sh | sudo bash
 
