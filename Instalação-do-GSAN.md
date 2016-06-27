@@ -1,4 +1,4 @@
-## Instalar o GSAN
+## Gestão de Serviços de Saneamento
 
 ### Distribuições Linux suportadas
 ![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
