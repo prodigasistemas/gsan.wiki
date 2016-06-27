@@ -15,6 +15,6 @@ https://www.mysql.com/
 
     sudo yum -y install curl
 
-### O comando abaixo instala o MySQL nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala o MySQL
 
     curl -sS http://prodigasistemas.github.io/scripts/install/mysql/linux.sh | sudo bash
