@@ -1,5 +1,8 @@
 ## Instalar o GSAN
 
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+
 ### Pré-requisitos
 * [Java JDK 6](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-6)
 * [PostgreSQL 9](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL)
@@ -17,7 +20,7 @@
 
     sudo yum -y install curl
 
-### Os comandos abaixo baixam a receita e instalam o GSAN com todas as dependências nas distribuições Linux: Debian, Ubuntu e CentOS
+### Os comandos abaixo baixam a receita e instalam o GSAN com todas as dependências
 
     curl -sS prodigasistemas.github.io/scripts/recipes/gsan/recipe.ti > recipe.ti
 
