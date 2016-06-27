@@ -1,6 +1,9 @@
-## Instalar o SonarQube
+## Análise estática de código
 
-### Referência
+### Distribuições Linux suportadas
+![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+
+### Referências
 http://www.sonarqube.org/
 
 ### Pré-requisitos
@@ -18,7 +21,7 @@ http://www.sonarqube.org/
 
     sudo yum -y install curl
 
-### O comando abaixo instala o Sonar nas distribuições Linux: Debian, Ubuntu e CentOS
+### O comando abaixo instala o SonarQube
 
     curl -sS http://prodigasistemas.github.io/scripts/install/sonar/linux.sh | sudo bash
 
