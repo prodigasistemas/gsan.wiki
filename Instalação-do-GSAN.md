@@ -20,10 +20,14 @@
 
     sudo yum -y install curl
 
-### Caso queira realizar a instalação automática, o comando abaixo baixa a receita do GSAN com todas suas dependências
+##### Caso queira realizar a instalação automática, o comando abaixo baixa a receita do GSAN com todas suas dependências
 
     curl -sS prodigasistemas.github.io/scripts/recipes/gsan/recipe.ti > recipe.ti
 
-### O comando abaixo instala o GSAN. Se o arquivo recipe.ti não for encontrado, será realizada a instalação manual
+##### O comando abaixo instala o GSAN. Se o arquivo recipe.ti não for encontrado, será realizada a instalação manual
 
     curl -sS http://prodigasistemas.github.io/scripts/install/gsan/linux.sh | sudo bash
+
+##### Depois de instalado e configurado, no navegador web, acesse o endereço abaixo (Informando o Login: admin e Senha: gcom ):
+
+    http://[IP-DO-SERVIDOR]:8080/gsan
