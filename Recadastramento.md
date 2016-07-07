@@ -1,4 +1,4 @@
-# Processo do Recadastramento
+# Resumo do Processo de Recadastramento
 
 ## 1. Geração das Tabelas Temporárias e Arquivo de Rota
 * O primeiro passo do Recadastramento é executar a funcionalidade **Gerar Arquivo Atualizacao Cadastral** no menu `Gsan -> Cadastro -> Atualizacao Cadastral -> Gerar Arquivo Atualizacao Cadastral`;
