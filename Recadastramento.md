@@ -1,7 +1,7 @@
 # Processo do Recadastramento
 
 ## 1. Geração das Tabelas Temporárias e Arquivo de Rota
-* O primeiro passo do Recadastramento é executar a funcionalidade **Gerar Arquivo Atualizacao Cadastral** (`Gsan -> Cadastro -> Atualizacao Cadastral -> Gerar Arquivo Atualizacao Cadastral`);
+* O primeiro passo do Recadastramento é executar a funcionalidade **Gerar Arquivo Atualizacao Cadastral** no menu `Gsan -> Cadastro -> Atualizacao Cadastral -> Gerar Arquivo Atualizacao Cadastral`;
 * Essa funcionalidade irá iniciar um processo Batch (código 177) responsável por gerar tabelas temporárias contendo a cópia dos dados dos imóveis e clientes que serão recadastrados e ao final do processo irá gerar o arquivo de rota contendo essas informações;
 * As tabelas temporárias e arquivo de rota se encontram no esquema de `cadastro`:
   - Dados dos Cliente: `cadastro.cliente_atlz_cadastral`
