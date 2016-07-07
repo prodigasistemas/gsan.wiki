@@ -16,9 +16,9 @@ O processo de atualização cadastral consiste nos seguintes passos:
 
 ## Layouts
 
-* Envio: https://github.com/prodigasistemas/gsan/blob/master/documents/recadastramento/layouts/Layout_Cadastro.xlsx
-* Retorno: https://github.com/prodigasistemas/gsan/blob/master/documents/recadastramento/layouts/Layout_Retorno_Cadastro.xlsx
+* Envio: https://github.com/prodigasistemas/gsan-negocio/blob/master/recadastramento/layout/Layout_Envio.xlsx
+* Retorno: https://github.com/prodigasistemas/gsan-negocio/blob/master/recadastramento/layout/Layout_Retorno.xlsx
 
 ## Scripts de Banco de Dados
 
-* https://github.com/prodigasistemas/gsan/tree/master/documents/recadastramento/scripts
+* https://github.com/prodigasistemas/gsan-negocio/tree/master/recadastramento/scripts
