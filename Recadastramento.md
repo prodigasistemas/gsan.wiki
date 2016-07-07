@@ -1,12 +1,15 @@
-## Processo
+# Processo do Recadastramento
 
-O processo de atualização cadastral consiste nos seguintes passos:
-
-1. Geração das tabelas temporárias e arquivo de rota:
+## 1. Geração das Tabelas Temporárias e Arquivo de Rota
 * O primeiro passo do Recadastramento é executar a funcionalidade **Gerar Arquivo Atualizacao Cadastral**;
 * Essa funcionalidade irá iniciar um processo Batch (código 177) responsável por gerar tabelas temporárias contendo a cópia dos dados dos imóveis e clientes que serão recadastrados e ao final do processo irá gerar o arquivo de rota contendo essas informações;
 * As tabelas temporárias se encontram no esquema de **cadastro**:
-  * 
+  - cadastro.cliente_atlz_cadastral;
+  - cadastro.cliente_fone_atlz_cad;
+  - cadastro.imovel_atlz_cadastral
+  - cadastro.
+  - cadastro.
+  
 
 2. Baixar o arquivo de rota na funcionalidade Consultar Arquivo Atualizacao Cadastral;
 
