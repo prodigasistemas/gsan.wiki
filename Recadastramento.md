@@ -4,7 +4,7 @@
 * O primeiro passo do Recadastramento é executar a funcionalidade **Gerar Arquivo Atualizacao Cadastral**;
 * Essa funcionalidade irá iniciar um processo Batch (código 177) responsável por gerar tabelas temporárias contendo a cópia dos dados dos imóveis e clientes que serão recadastrados e ao final do processo irá gerar o arquivo de rota contendo essas informações;
 * As tabelas temporárias e arquivo de rota se encontram no esquema de **cadastro**:
-  - **Dados dos Cliente**: cadastro.cliente_atlz_cadastral;
+  - **Dados dos Cliente**: `cadastro.cliente_atlz_cadastral`;
   - **Dados de Telefone do Cliente**: cadastro.cliente_fone_atlz_cad;
   - **Dados do Imóvel**: cadastro.imovel_atlz_cadastral;
   - **Dados de Ramo de Atividade do Imóvel**: cadastro.imovel_ramo_ativ_atlz_cad;
