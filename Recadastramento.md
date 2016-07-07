@@ -40,13 +40,13 @@
 * Retorno: https://github.com/prodigasistemas/gsan-negocio/blob/master/recadastramento/layout/Layout_Retorno.xlsx
 
 ## Tabelas utilizadas
-* Esquema de `cadastro`:
-  - `cadastro.cliente_atlz_cadastral`
-  - `cadastro.cliente_fone_atlz_cad`
-  - `cadastro.imovel_atlz_cadastral`
-  - `cadastro.imovel_ramo_ativ_atlz_cad`
-  - `cadastro.imovel_subcatg_atlz_cad`
-  - `cadastro.arquivo_texto_atlz_cad`
+*`cadastro`:
+  -`cliente_atlz_cadastral`
+  -`cliente_fone_atlz_cad`
+  -`imovel_atlz_cadastral`
+  -`imovel_ramo_ativ_atlz_cad`
+  -`imovel_subcatg_atlz_cad`
+  -`arquivo_texto_atlz_cad`
 
 ## Scripts de Banco de Dados
 
