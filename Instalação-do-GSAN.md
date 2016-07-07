@@ -4,6 +4,8 @@
 ![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
 
 ### Pré-requisitos
+* 4GB de memória RAM
+* 10GB de espaço em disco rígido 
 * [Java JDK 6](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Java#openjdk-6)
 * [PostgreSQL 9](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-PostgreSQL)
 * Migração de Dados
