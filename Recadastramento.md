@@ -2,21 +2,30 @@
 
 ### 1. Geração das Tabelas Temporárias e Arquivo de Rota
 * O primeiro passo do Recadastramento é executar a funcionalidade **Gerar Arquivo Atualizacao Cadastral** no menu `Gsan -> Cadastro -> Atualizacao Cadastral -> Gerar Arquivo Atualizacao Cadastral`;
-* Essa funcionalidade irá iniciar o processo Batch `Executar Comando de Negativação` (código 177) responsável por gerar tabelas temporárias contendo a cópia dos dados dos imóveis e clientes que serão recadastrados e ao final do processo irá gerar o arquivo de rota contendo essas informações;
+* Essa funcionalidade irá iniciar o processo Batch `Executar Comando de Negativação` de `código 177` responsável por gerar tabelas temporárias contendo a cópia dos dados dos imóveis e clientes que serão recadastrados e ao final do processo irá gerar o arquivo de rota;
 * As tabelas temporárias e arquivo de rota se encontram no esquema de `cadastro`:
-  - Dados dos Cliente: `cadastro.cliente_atlz_cadastral`
-  - Dados de Telefone do Cliente: `cadastro.cliente_fone_atlz_cad`
-  - Dados do Imóvel: `cadastro.imovel_atlz_cadastral`
-  - Dados de Ramo de Atividade do Imóvel: `cadastro.imovel_ramo_ativ_atlz_cad`
-  - Dados de Subcategoria do Imóvel: `cadastro.imovel_subcatg_atlz_cad`
+  - Cliente: `cadastro.cliente_atlz_cadastral`
+  - Telefone do Cliente: `cadastro.cliente_fone_atlz_cad`
+  - Imóvel: `cadastro.imovel_atlz_cadastral`
+  - Ramo de Atividade do Imóvel: `cadastro.imovel_ramo_ativ_atlz_cad`
+  - Subcategoria do Imóvel: `cadastro.imovel_subcatg_atlz_cad`
   - Arquivo de Rota: `cadastro.arquivo_texto_atlz_cad`
-  
+* Também será gerado um registro de controle pra cada imóvel na tabela `atualizacaocadastral.imovel_controle_atlz_cad`.
 
 ### 2. Arquivo de Rota
-* Após a conclusão do processo 177, o arquivo de rota deve ser baixado na funcionalidade **Consultar Arquivo Atualizacao Cadastral** no menu `Gsan -> Cadastro -> Atualizacao Cadastral -> Consultar Arquivo Atualizacao Cadastral`, e em seguida deve ser carregado no aplicativo de [Recadastramento](https://github.com/prodigasistemas/recadastramento-android);
+* Após a conclusão do `processo 177`, o arquivo de rota deve ser baixado na funcionalidade **Consultar Arquivo Atualizacao Cadastral** no menu `Gsan -> Cadastro -> Atualizacao Cadastral -> Consultar Arquivo Atualizacao Cadastral`, e em seguida deve ser carregado no aplicativo de [Recadastramento](https://github.com/prodigasistemas/recadastramento-android);
 
 ### 3. Carregar Arquivo de Retorno
 * Ao finalizar uma rota através do aplicativo de Recadastramento, deverá ser gerado um Arquivo de Retorno para ser carregado na funcionalidade **Carregar Arquivo Retorno** no menu `Gsan -> Cadastro -> Atualizacao Cadastral -> Carregar Arquivo Retorno`;
+* A transmissão do arquivo irá gerar informações nas tabelas de retorno no esquema de `atualizacaocadastral`:
+  - Endereço do Cliente: `atualizacaocadastral.cliente_endereco_retorno`
+  - Telefone do Cliente: `atualizacaocadastral.cliente_fone_retorno`
+  - Relação de Imóvel e Cliente: `atualizacaocadastral.cliente_imovel_retorno`
+  - Cliente: `atualizacaocadastral.cliente_retorno`
+  - Imagem: `atualizacaocadastral.imagem_retorno`
+  - Ramo de Atividade do Imóvel: `atualizacaocadastral.imovel_ramo_atividade_retorno`
+  - Imóvel: `atualizacaocadastral.imovel_retorno`
+  - Subcategoria do Imóvel: `atualizacaocadastral.imovel_subcategoria_retorno`
 
 ### 4. Consultar Movimento
 * Após o carregamento do arquivo de retorno, os dados estarão disponível para serem consultados e aprovados na tela **Consultar Movimento** no menu `Gsan -> Cadastro -> Atualizacao Cadastral -> Consultar Movimento`;
