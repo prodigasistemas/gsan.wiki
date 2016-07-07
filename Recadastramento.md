@@ -32,7 +32,7 @@
 * Essa funcionalidade permite ao usuário visualizar a informação Anterior e Atual do Imóvel e Clientes relacionados e decidir se aprovará o recadastramento do Imóvel.
 
 ### 5. Processo de Atualização Cadastral
-* Para executar o último passo do Recadastramento deverá ser iniciado o processo **Atualização Cadastral** (código 507), que será responsável por atualizar com as novas informações todos os imóveis aprovados.
+* Para executar o último passo do Recadastramento deverá ser iniciado o processo **Atualização Cadastral** (código 507), que será responsável por atualizar as novas informações de todos os imóveis aprovados.
 
 ## Layouts
 
