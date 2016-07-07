@@ -40,13 +40,25 @@
 * Retorno: https://github.com/prodigasistemas/gsan-negocio/blob/master/recadastramento/layout/Layout_Retorno.xlsx
 
 ## Tabelas utilizadas
-*`cadastro`:
-  -`cliente_atlz_cadastral`
-  -`cliente_fone_atlz_cad`
-  -`imovel_atlz_cadastral`
-  -`imovel_ramo_ativ_atlz_cad`
-  -`imovel_subcatg_atlz_cad`
-  -`arquivo_texto_atlz_cad`
+* `cadastro`:
+  - `cliente_atlz_cadastral`
+  - `cliente_fone_atlz_cad`
+  - `imovel_atlz_cadastral`
+  - `imovel_ramo_ativ_atlz_cad`
+  - `imovel_subcatg_atlz_cad`
+  - `arquivo_texto_atlz_cad`
+  - `situacao_atlz_cadastral`
+
+* `atualizacaocadastral`:
+  - `cliente_endereco_retorno`
+  - `cliente_fone_retorno`
+  - `cliente_imovel_retorno`
+  - `cliente_retorno`
+  - `imagem_retorno`
+  - `imovel_controle_atlz_cad`
+  - `imovel_ramo_atividade_retorno`
+  - `imovel_retorno`
+  - `imovel_subcategoria_retorno`
 
 ## Scripts de Banco de Dados
 
