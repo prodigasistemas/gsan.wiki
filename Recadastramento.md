@@ -40,7 +40,7 @@
 * Retorno: https://github.com/prodigasistemas/gsan-negocio/blob/master/recadastramento/layout/Layout_Retorno.xlsx
 
 ## Tabelas utilizadas
-* `cadastro`:
+* `cadastro`
   - `cliente_atlz_cadastral`
   - `cliente_fone_atlz_cad`
   - `imovel_atlz_cadastral`
@@ -49,7 +49,7 @@
   - `arquivo_texto_atlz_cad`
   - `situacao_atlz_cadastral`
 
-* `atualizacaocadastral`:
+* `atualizacaocadastral`
   - `cliente_endereco_retorno`
   - `cliente_fone_retorno`
   - `cliente_imovel_retorno`
