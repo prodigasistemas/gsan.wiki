@@ -21,6 +21,10 @@
 
 ## Configurar arquivos do Nginx
 
+``
+sudo mkdir -p /etc/letsencrypt/configs
+``
+
 `` 
 sudo vim /etc/letsencrypt/configs/[meu-dominio].conf
 ``
@@ -46,8 +50,9 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
 `` 
 
     server {
-        listen 80;
-        server_name [meu-dominio];
+        listen       80;
+        server_name  [meu-dominio];
+        root         /var/www/letsencrypt;
 
         location ~ /.well-known/acme-challenge {
             allow all;
@@ -62,7 +67,29 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
 
 ## Requisitar o certificado
 
-    sudo opt/letsencrypt/letsencrypt-auto --config /etc/letsencrypt/configs/[meu-dominio].conf certonly
+    sudo /opt/letsencrypt/letsencrypt-auto --config /etc/letsencrypt/configs/[meu-dominio].conf certonly
+
+### Você receberá a mensagem abaixo. Digite 'A' para confirmar
+
+    -------------------------------------------------------------------------------
+
+    Please read the Terms of Service at
+
+    https://letsencrypt.org/documents/LE-SA-v1.1.1-August-1-2016.pdf. You must agree
+
+    in order to register with the ACME server at
+
+    https://acme-v01.api.letsencrypt.org/directory
+
+    -------------------------------------------------------------------------------
+
+    (A)gree/(C)ancel: A
+
+    IMPORTANT NOTES:
+
+     - Congratulations! Your certificate and chain have been saved at
+
+     /etc/letsencrypt/live/[meu-dominio]/fullchain.pem. ...
 
 ## Verificar se as chaves do certificado foram criadas
 
