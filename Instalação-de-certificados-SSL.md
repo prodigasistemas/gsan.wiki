@@ -10,6 +10,7 @@
 
 ## Download do cliente Let's Encrypt
 
+    sudo apt-get install git
     sudo git clone https://github.com/letsencrypt/letsencrypt /opt/letsencrypt
     cd /opt/letsencrypt
     sudo ./letsencrypt-auto
