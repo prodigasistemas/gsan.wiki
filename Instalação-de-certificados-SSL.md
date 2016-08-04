@@ -1,104 +1,112 @@
-## Procedimentos realizados no Ubuntu 14.04 LTS 
+## Procedimentos realizados no Ubuntu 14.04 LTS
 
 ## Referências
-https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04
-   
-https://www.nginx.com/blog/free-certificates-lets-encrypt-and-nginx/
-  
-https://letsecure.me/secure-web-deployment-with-lets-encrypt-and-nginx/
+* https://www.digitalocean.com/community/tutorials/how-to-secure-nginx-with-let-s-encrypt-on-ubuntu-14-04  
+* https://www.nginx.com/blog/free-certificates-lets-encrypt-and-nginx/
+* https://letsecure.me/secure-web-deployment-with-lets-encrypt-and-nginx/
 
 ## Instalar o Nginx
 [Página da wiki](https://github.com/prodigasistemas/gsan/wiki/Instala%C3%A7%C3%A3o-do-Ngnix)
 
-**Download do cliente Let's Encrypt**
+## Download do cliente Let's Encrypt
 
     sudo git clone https://github.com/letsencrypt/letsencrypt /opt/letsencrypt
     cd /opt/letsencrypt
     sudo ./letsencrypt-auto
     sudo service nginx reload
 
-## Configurar arquivos 
+## Criar a pasta temporária
 
-**Caso não exista a pasta /var/www:**
+    sudo mkdir -p /var/www/letsencrypt
 
-    sudo mkdir /var/www/letsencrypt
-
-**Obs.: Onde o são guardados os arquivos temporários e setado as permissões requeridas.**
-
-## Configurar Arquivos do Nginx
-
-**Criar arquivo e adicionar as configurações para o domínio:**
+## Configurar arquivos do Nginx
 
 `` 
-sudo vim /etc/letsencrypt/configs/[meu-dominio].conf 
+sudo vim /etc/letsencrypt/configs/[meu-dominio].conf
 ``
 
-    domains = www.[meu-domínio]                                                                
+    domains = [meu-domínio]
 
-    rsa-key-size = 2048 # ou 4096                                                        
+    rsa-key-size = 4096
 
-    server = https://acme-v01.api.letsencrypt.org/directory                             
+    server = https://acme-v01.api.letsencrypt.org/directory
 
-    email = [INSIRA-AQUI-SEU-EMAIL]                                                                   
+    email = [INSIRA-AQUI-SEU-EMAIL]
 
-    text = True                                                                         
-                                                                                                 
-    authenticator = webroot  
+    text = True
 
-    webroot-path = /var/www/letsencrypt/ 
+    authenticator = webroot
 
-**Permitir Let's Encrypt acessar arquivos temporários**
+    webroot-path = /var/www/letsencrypt/
+
+## Permitir Let's Encrypt acessar arquivos temporários
 
 `` 
 sudo vim /etc/nginx/conf.d/[meu-dominio].conf
 `` 
 
     server {
-        listen 80 default_server;
+        listen 80;
         server_name [meu-dominio];
 
-        location ~ /.well-known {
+        location ~ /.well-known/acme-challenge {
             allow all;
         }
 
         ...
     }
 
-**Verificar sintaxe e reiniciar o Nginx**
+## Verificar sintaxe e reiniciar o Nginx
     
     sudo nginx -t && sudo nginx -s reload
 
-**Requisitar a autenticação**
-  
-    cd /opt/letsencrypt
-    sudo ./letsencrypt-auto --config /etc/letsencrypt/configs/[meu-dominio].conf certonly
+## Requisitar o certificado
 
-**Verificar se as chaves foram criadas em:**
+    sudo opt/letsencrypt/letsencrypt-auto --config /etc/letsencrypt/configs/[meu-dominio].conf certonly
 
-    /etc/letsencrypt/live/[meu-dominio]
+## Verificar se as chaves do certificado foram criadas
+
+    ls /etc/letsencrypt/live/[meu-dominio]
 
 ## Adicionar certificado ao Nginx
 
     sudo vim /etc/nginx/conf.d/[meu-dominio].conf
    
     server {
-        listen       443 ssl default_server;
+        listen       80
+        listen       443 ssl http2;
         server_name  [meu-dominio];
         root         /var/www/letsencrypt;
 
+        ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
+        ssl_ciphers EECDH+AES128:RSA+AES128:EECDH+AES256:RSA+AES256:EECDH+3DES:RSA+3DES:!MD5;
+        ssl_prefer_server_ciphers On;
+
         ssl_certificate /etc/letsencrypt/live/[meu-dominio]/fullchain.pem;
         ssl_certificate_key /etc/letsencrypt/live/[meu-dominio]/privkey.pem;
+        ssl_trusted_certificate /etc/letsencrypt/live/[meu-dominio]/chain.pem;
+
+        add_header Strict-Transport-Security "max-age=31557600; includeSubDomains";
+        add_header X-Content-Type-Options "nosniff" always;
+        add_header X-Frame-Options "SAMEORIGIN" always;
+        add_header X-Xss-Protection "1";
+
+        ssl_stapling on;
+        ssl_stapling_verify on;
+
+        location / {        
+            if ($scheme = http) {
+                return 301 https://$server_name$request_uri;
+            }
+        }
+
         ...
     }
 
-## Forçar o redirecionamento para HTTPS:
-
-    server {
-        listen 80;
-        server_name [meu-dominio].com www.[meu-dominio].com;
-        return 301 https://$host$request_uri;
-    }
-
-**Verificar sintaxe e reiniciar o Nginx**
+## Verificar mais uma vez a sintaxe e reiniciar o Nginx
 
     sudo nginx -t && sudo nginx -s reload
+
+## Verificar se o site está seguro
+* https://www.ssllabs.com/ssltest
+* https://securityheaders.io
