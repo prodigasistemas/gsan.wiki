@@ -140,3 +140,4 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
 ## Verificar se o site está seguro
 * https://www.ssllabs.com/ssltest
 * https://securityheaders.io
+* https://ssldecoder.org
