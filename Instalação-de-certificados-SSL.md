@@ -120,7 +120,6 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
         add_header X-Xss-Protection "1";
         add_header Public-Key-Pins 'pin-sha256="YLh1dUR9y6Kja30RrAn7JKnbQG/uEtLMkBgFF2Fuihg="; pin-sha256="sRHdihwgkaib1P1gxX8HFszlD+7/gTfNvuAybgLPNis="; max-age=5184000; includeSubDomains';
 
-
         ssl_stapling on;
         ssl_stapling_verify on;
 
