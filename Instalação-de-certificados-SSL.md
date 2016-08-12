@@ -133,8 +133,12 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
     }
 
 ## Verificar mais uma vez a sintaxe e reiniciar o Nginx
-
     sudo nginx -t && sudo nginx -s reload
+
+## Programar renovação automática dos certificados
+    sudo crontab -e
+
+    30 2 * * 1 /opt/letsencrypt/letsencrypt-auto renew >> /var/log/le-renew.log
 
 ## Verificar se o site está seguro
 * https://www.ssllabs.com/ssltest
