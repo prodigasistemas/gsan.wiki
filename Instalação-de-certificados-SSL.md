@@ -108,7 +108,7 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
 
         ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
         ssl_ciphers EECDH+AES128:RSA+AES128:EECDH+AES256:RSA+AES256:EECDH+3DES:RSA+3DES:!MD5;
-        ssl_prefer_server_ciphers On;
+        ssl_prefer_server_ciphers on;
 
         ssl_certificate /etc/letsencrypt/live/[meu-dominio]/fullchain.pem;
         ssl_certificate_key /etc/letsencrypt/live/[meu-dominio]/privkey.pem;
@@ -139,6 +139,8 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
     sudo crontab -e
 
     30 2 * * 1 /opt/letsencrypt/letsencrypt-auto renew >> /var/log/le-renew.log
+
+    35 2 * * 1 /etc/init.d/nginx reload
 
 ## Verificar se o site está seguro
 * https://www.ssllabs.com/ssltest
