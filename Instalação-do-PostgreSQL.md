@@ -17,4 +17,4 @@ http://www.postgresql.org/
 
 ### O comando abaixo instala e configura o PostgreSQL
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/postgresql/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/postgresql/linux.sh | sudo bash
