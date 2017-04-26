@@ -23,7 +23,7 @@ http://www.sonarqube.org/
 
 ### O comando abaixo instala o SonarQube
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/sonar/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/sonar/linux.sh | sudo bash
 
 ### Configurações de pós instalação
 
