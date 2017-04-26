@@ -22,7 +22,7 @@ https://jenkins.io/
 
 ### O comando abaixo instala o Jenkins
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/jenkins/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/jenkins/linux.sh | sudo bash
 
 ## Configurações
 
