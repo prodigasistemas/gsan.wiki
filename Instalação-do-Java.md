@@ -17,4 +17,4 @@ https://www.oracle.com/java/index.html
 
 ### O comando abaixo instala o Java
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/java/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/java/linux.sh | sudo bash
