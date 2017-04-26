@@ -17,4 +17,4 @@ https://www.ruby-lang.org/
 
 ### O comando abaixo instala o Ruby
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/ruby/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/ruby/linux.sh | sudo bash
