@@ -17,7 +17,7 @@ http://archiva.apache.org/
 
 ### O comando abaixo instala o Apache Archiva
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/archiva/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/archiva/linux.sh | sudo bash
 
 ### Criação do usuário admin
 http://archiva.[dominio]/#open-admin-create-box
