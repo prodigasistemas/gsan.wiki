@@ -17,4 +17,4 @@ http://nginx.org
 
 ### O comando abaixo instala o NGINX
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/nginx/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/nginx/linux.sh | sudo bash
