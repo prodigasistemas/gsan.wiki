@@ -17,4 +17,4 @@ https://www.mysql.com/
 
 ### O comando abaixo instala o MySQL
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/mysql/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/mysql/linux.sh | sudo bash
