@@ -17,7 +17,7 @@ http://www.redmine.org
 
 ### O comando abaixo instala o Redmine
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/redmine/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/redmine/linux.sh | sudo bash
 
 ## Testar a instalação
 
