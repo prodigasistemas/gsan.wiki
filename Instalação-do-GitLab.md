@@ -17,7 +17,7 @@ https://about.gitlab.com
 
 ### O comando abaixo instala o GitLab
 
-    curl -sS http://prodigasistemas.github.io/scripts/install/gitlab/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/scripts/install/gitlab/linux.sh | sudo bash
 
 ### Administração
 
