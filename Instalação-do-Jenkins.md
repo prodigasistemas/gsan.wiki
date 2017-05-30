@@ -30,19 +30,21 @@ https://jenkins.io/
 **no navegador, acessar: http://[ip-do-servidor]:8085/pluginManager/**
 
 ### Necessários
-    https://wiki.jenkins-ci.org/display/JENKINS/GitLab+Plugin
-    https://wiki.jenkins-ci.org/display/JENKINS/Gitlab+Hook+Plugin
-    https://wiki.jenkins-ci.org/display/JENKINS/SonarQube+plugin
-    https://wiki.jenkins-ci.org/display/JENKINS/Email-ext+plugin
-    https://wiki.jenkins-ci.org/display/JENKINS/Cobertura+Plugin
-    https://wiki.jenkins-ci.org/display/JENKINS/Build+Name+Setter+Plugin
-    https://wiki.jenkins-ci.org/display/JENKINS/Slack+Plugin
+    https://plugins.jenkins.io/gitlab-plugin
+    https://plugins.jenkins.io/gitlab-hook
+    https://plugins.jenkins.io/sonar
+    https://plugins.jenkins.io/email-ext
+    https://plugins.jenkins.io/emailext-template
+    https://plugins.jenkins.io/cobertura
+    https://plugins.jenkins.io/build-name-setter
+    https://plugins.jenkins.io/slack
 
 ### Para build de aplicações desenvolvidas em Ruby on Rails
-    https://wiki.jenkins-ci.org/display/JENKINS/Brakeman+Plugin
-    https://wiki.jenkins-ci.org/display/JENKINS/DocLinks+Plugin
-    https://wiki.jenkins-ci.org/display/JENKINS/RubyMetrics+plugin
-    https://wiki.jenkins-ci.org/display/JENKINS/Xvfb+Plugin
+    https://plugins.jenkins.io/rvm
+    https://plugins.jenkins.io/brakeman
+    https://plugins.jenkins.io/doclinks
+    https://plugins.jenkins.io/rubyMetrics
+    https://plugins.jenkins.io/xvfb
 
 ## Adicionar a chave pública nos servidores de homologação e produção
 ### No servidor do Jenkins 
