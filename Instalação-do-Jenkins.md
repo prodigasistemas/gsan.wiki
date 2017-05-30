@@ -39,13 +39,11 @@ https://jenkins.io/
     https://plugins.jenkins.io/build-name-setter
     https://plugins.jenkins.io/slack
     https://plugins.jenkins.io/ansicolor
-    https://plugins.jenkins.io/warnings
+    https://plugins.jenkins.io/checkstyle
+    https://plugins.jenkins.io/htmlpublisher
 
 ### Para build de aplicações desenvolvidas em Ruby on Rails
-    https://plugins.jenkins.io/rvm
     https://plugins.jenkins.io/brakeman
-    https://plugins.jenkins.io/doclinks
-    https://plugins.jenkins.io/rubyMetrics
     https://plugins.jenkins.io/xvfb
 
 ## Adicionar a chave pública nos servidores de homologação e produção
