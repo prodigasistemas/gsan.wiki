@@ -38,6 +38,8 @@ https://jenkins.io/
     https://plugins.jenkins.io/cobertura
     https://plugins.jenkins.io/build-name-setter
     https://plugins.jenkins.io/slack
+    https://plugins.jenkins.io/ansicolor
+    https://plugins.jenkins.io/warnings
 
 ### Para build de aplicações desenvolvidas em Ruby on Rails
     https://plugins.jenkins.io/rvm
