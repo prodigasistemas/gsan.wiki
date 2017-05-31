@@ -45,6 +45,7 @@ https://jenkins.io/
 ### Para build de aplicações desenvolvidas em Ruby on Rails
     https://plugins.jenkins.io/brakeman
     https://plugins.jenkins.io/xvfb
+    https://plugins.jenkins.io/rubyMetrics
 
 ## Adicionar a chave pública nos servidores de homologação e produção
 ### No servidor do Jenkins 
