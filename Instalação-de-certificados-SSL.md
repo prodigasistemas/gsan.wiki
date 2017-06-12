@@ -16,10 +16,6 @@
     sudo ./letsencrypt-auto
     sudo service nginx reload
 
-## Criar a pasta temporária
-
-    sudo mkdir -p /var/www/letsencrypt
-
 ## Configurar arquivos do Nginx
 
 ``
@@ -42,7 +38,7 @@ sudo vim /etc/letsencrypt/configs/[meu-dominio].conf
 
     authenticator = webroot
 
-    webroot-path = /var/www/letsencrypt/
+    webroot-path = /var/www/[PROJETO]/public
 
 ## Permitir Let's Encrypt acessar arquivos temporários
 
@@ -53,7 +49,7 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
     server {
         listen       80;
         server_name  [meu-dominio];
-        root         /var/www/letsencrypt;
+        root         /var/www/[PROJETO]/public;
 
         location ~ /.well-known/acme-challenge {
             allow all;
@@ -104,7 +100,7 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
         listen       80
         listen       443 ssl http2;
         server_name  [meu-dominio];
-        root         /var/www/letsencrypt;
+        root         /var/www/[PROJETO]/public;
 
         ssl_protocols TLSv1 TLSv1.1 TLSv1.2;
         ssl_ciphers EECDH+AES128:RSA+AES128:EECDH+AES256:RSA+AES256:EECDH+3DES:RSA+3DES:!MD5;
@@ -123,7 +119,7 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
         ssl_stapling on;
         ssl_stapling_verify on;
 
-        location / {        
+        location / {
             if ($scheme = http) {
                 return 301 https://$server_name$request_uri;
             }
