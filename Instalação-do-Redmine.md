@@ -1,7 +1,7 @@
 ## Gestão de projetos
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/ti/images/linux_support.png)
 
 ### Referências
 http://www.redmine.org
@@ -17,7 +17,7 @@ http://www.redmine.org
 
 ### O comando abaixo instala o Redmine
 
-    curl -sS https://prodigasistemas.github.io/scripts/install/redmine/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/install/redmine/linux.sh | sudo bash
 
 ## Testar a instalação
 
