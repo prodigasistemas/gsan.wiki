@@ -1,7 +1,7 @@
-## Servidor de Integração Contínua
+## Servidor de Automação
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/ti/images/linux_support.png)
 
 ### Referências
 https://jenkins.io/
@@ -22,7 +22,7 @@ https://jenkins.io/
 
 ### O comando abaixo instala o Jenkins
 
-    curl -sS https://prodigasistemas.github.io/scripts/install/jenkins/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/install/jenkins/linux.sh | sudo bash
 
 ## Configurações
 
