@@ -1,7 +1,7 @@
 ## Servidor Web
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/ti/images/linux_support.png)
 
 ### Referências
 http://nginx.org
@@ -17,4 +17,4 @@ http://nginx.org
 
 ### O comando abaixo instala o NGINX
 
-    curl -sS https://prodigasistemas.github.io/scripts/install/nginx/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/install/nginx/linux.sh | sudo bash
