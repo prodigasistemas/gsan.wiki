@@ -1,7 +1,7 @@
 ## Servidor de Banco de Dados
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/tiimages/linux_support.png)
 
 ### Referências
 http://www.postgresql.org/
@@ -17,4 +17,4 @@ http://www.postgresql.org/
 
 ### O comando abaixo instala e configura o PostgreSQL
 
-    curl -sS https://prodigasistemas.github.io/scripts/install/postgresql/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/install/postgresql/linux.sh | sudo bash
