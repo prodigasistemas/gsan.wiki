@@ -1,7 +1,7 @@
 ## Linguagem Java
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/ti/images/linux_support.png)
 
 ### Referências
 https://www.oracle.com/java/index.html
@@ -17,4 +17,4 @@ https://www.oracle.com/java/index.html
 
 ### O comando abaixo instala o Java
 
-    curl -sS https://prodigasistemas.github.io/scripts/install/java/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/install/java/linux.sh | sudo bash
