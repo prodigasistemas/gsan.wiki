@@ -1,7 +1,7 @@
 ## Servidor de Banco de Dados
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/ti/images/linux_support.png)
 
 ### Referências
 https://www.mysql.com/
@@ -17,4 +17,4 @@ https://www.mysql.com/
 
 ### O comando abaixo instala o MySQL
 
-    curl -sS https://prodigasistemas.github.io/scripts/install/mysql/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/install/mysql/linux.sh | sudo bash
