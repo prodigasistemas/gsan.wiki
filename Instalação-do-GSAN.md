@@ -24,11 +24,11 @@
 
 ##### Caso queira realizar a instalação automática, o comando abaixo baixa a receita do GSAN com todas suas dependências
 
-    curl -sS https://prodigasistemas.github.io/scripts/recipes/gsan/recipe.ti > recipe.ti
+    curl -sS https://prodigasistemas.github.io/ti/scripts/recipes/gsan/recipe.ti > recipe.ti
 
 ##### O comando abaixo instala o GSAN. Se o arquivo recipe.ti não for encontrado, será realizada a instalação manual
 
-    curl -sS https://prodigasistemas.github.io/scripts/menu/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/menu/linux.sh | sudo bash
 
 ##### Depois de instalado e configurado, no navegador web, acesse o endereço abaixo (Informando o Login: admin e Senha: gcom ):
 
