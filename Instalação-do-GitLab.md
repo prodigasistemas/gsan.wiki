@@ -1,7 +1,7 @@
 ## Gestão de mudanças
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/ti/images/linux_support.png)
 
 ### Referências
 https://about.gitlab.com
@@ -17,7 +17,7 @@ https://about.gitlab.com
 
 ### O comando abaixo instala o GitLab
 
-    curl -sS https://prodigasistemas.github.io/scripts/install/gitlab/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/install/gitlab/linux.sh | sudo bash
 
 ### Administração
 
