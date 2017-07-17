@@ -1,7 +1,7 @@
-## Análise estática de código
+## Qualidade de código
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/ti/images/linux_support.png)
 
 ### Referências
 http://www.sonarqube.org/
@@ -23,7 +23,7 @@ http://www.sonarqube.org/
 
 ### O comando abaixo instala o SonarQube
 
-    curl -sS https://prodigasistemas.github.io/scripts/install/sonar/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/install/sonar/linux.sh | sudo bash
 
 ### Configurações de pós instalação
 
