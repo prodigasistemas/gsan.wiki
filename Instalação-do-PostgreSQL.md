@@ -1,7 +1,7 @@
 ## Servidor de Banco de Dados
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/tiimages/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/ti/images/linux_support.png)
 
 ### Referências
 http://www.postgresql.org/
