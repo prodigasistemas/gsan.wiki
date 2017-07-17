@@ -1,7 +1,7 @@
 ## Servidor de Aplicações Java
 
 ### Distribuições Linux suportadas
-![distribuições Linux suportadas](http://prodigasistemas.github.io/images/linux_support.png)
+![distribuições Linux suportadas](http://prodigasistemas.github.io/ti/images/linux_support.png)
 
 ### Referências 
 https://www.jboss.org/
@@ -25,7 +25,7 @@ http://wildfly.org/
 
 ### O comando abaixo instala o JBoss ou Wildfly
 
-    curl -sS https://prodigasistemas.github.io/scripts/install/jboss/linux.sh | sudo bash
+    curl -sS https://prodigasistemas.github.io/ti/scripts/install/jboss/linux.sh | sudo bash
 
 ### Testar o JBoss
 **no navegador, acesse: [ip-do-servidor]:8080**
