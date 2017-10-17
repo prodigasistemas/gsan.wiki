@@ -120,6 +120,13 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
         ssl_stapling_verify on;
 
         location / {
+            proxy_set_header Host $host;
+            proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+            proxy_set_header X-Forwarded-Proto $scheme;
+            proxy_set_header X-Forwarded-Ssl on; # Optional
+            proxy_set_header X-Forwarded-Port $server_port;
+            proxy_set_header X-Forwarded-Host $host;
+
             if ($scheme = http) {
                 return 301 https://$server_name$request_uri;
             }
