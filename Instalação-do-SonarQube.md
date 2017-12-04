@@ -66,3 +66,6 @@ http://www.sonarqube.org/
 
 #### Para instalar plugins no Sonar
 **no navegador, acesse: http://sonar.[dominio]/updatecenter**
+
+#### Pós-atualização
+**no navegador, acesse: http://sonar.[dominio]/setup** e siga a orientação para atualizar a base de dados.
