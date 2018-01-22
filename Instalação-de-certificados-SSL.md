@@ -97,6 +97,7 @@ sudo vim /etc/nginx/conf.d/[meu-dominio].conf
     sudo vim /etc/nginx/conf.d/[meu-dominio].conf
    
     server {
+        listen       80;
         listen       443 ssl http2;
         server_name  [meu-dominio];
         root         /var/www/[PROJETO]/public;
