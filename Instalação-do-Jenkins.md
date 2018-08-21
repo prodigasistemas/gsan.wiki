@@ -9,7 +9,7 @@ https://jenkins.io/
 ### Requisitos
 * 10 GB de espaço em Disco Rígido
 * 4 GB de memória RAM
-* Java JDK 7
+* Java JDK 8
 
 ### OBS.: É preciso ter instalado o pacote _curl_
 #### No Debian ou Ubuntu
@@ -109,11 +109,7 @@ https://jenkins.io/
     Porta SMTP: 25
 
 ### Gitlab
-    Gitlab host URL: https://gitlab.[dominio]/
-
-    Ir para http://jenkins.[dominio]/configure
-
-    Na sessão Giltab: Clicar no botão 'Add' ao lado de 'API Token'
+    Ir para http://jenkins.[dominio]/credentials/store/system/domain/_/
 
     Na tela que se abre 'Add Credencials', no campo 'Kind' selecione a opção 'Secret text'
 
@@ -121,11 +117,19 @@ https://jenkins.io/
 
     No campo 'Description', informe: Private Token Jenkins user in GitLab
 
-    Clique no botão 'Add'
+    Clique no botão 'OK'
 
-    Marcar o checkbox ‘Ignore SSL Certificate Errors’
+    Ir para http://jenkins.[dominio]/configure
 
-    Clique no botão 'Teste connection'
+    No campo 'Description', informe: gitlab.com
+
+    No campo 'Gitlab host URL', informe: https://gitlab.com
+
+    No campo 'Credentials', selecione: Private Token Jenkins user in GitLab
+
+    Clique no botão 'Test Connection'
+
+    Se houver sucesso, Clique no botão 'Save'
 
 ### No console
     sudo service jenkins restart
