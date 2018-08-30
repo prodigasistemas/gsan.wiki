@@ -109,6 +109,15 @@ https://jenkins.io/
     Porta SMTP: 25
 
 ### Gitlab
+
+#### Obter o token privado do GitLab
+    Ir para http://gitlab.[dominio]/profile/personal_access_tokens
+
+    Preencha o campo 'Name' e clique no botão 'Create personal access token'
+
+    Copie e guarde o token gerado
+
+#### Adicionar o token em uma credencial no Jenkins
     Ir para http://jenkins.[dominio]/credentials/store/system/domain/_/
 
     Na tela que se abre 'Add Credencials', no campo 'Kind' selecione a opção 'Secret text'
@@ -119,17 +128,34 @@ https://jenkins.io/
 
     Clique no botão 'OK'
 
+#### Selecionar a credencial do GitLab no Jenkins
     Ir para http://jenkins.[dominio]/configure
 
-    No campo 'Description', informe: gitlab.com
+    No campo 'Description', informe: gitlab.[dominio]
 
-    No campo 'Gitlab host URL', informe: https://gitlab.com
+    No campo 'Gitlab host URL', informe: https://gitlab.[dominio]
 
     No campo 'Credentials', selecione: Private Token Jenkins user in GitLab
 
     Clique no botão 'Test Connection'
 
     Se houver sucesso, Clique no botão 'Save'
+
+#### Adicionar a chave pública ssh do usuário jenkins na conta do GitLab
+    Ir para http://gitlab.[dominio]/profile/keys
+
+    Colar a chave pública ssh gerada na conta do usuário jenkins no servidor na área 'Key'
+
+    Clicar no botão 'Add key'
+
+#### A primeira conexão do servidor Jenkins com o repositório do GitLab
+    Acesse, via ssh, o servidor que está instalado o jenkins
+
+    Mude para o usuário jenkins com o comando: sudo su - jenkins
+
+    Realize uma conexão com o GitLab: git ls-remote git@gitlab.[dominio]:grupo/projeto.git HEAD
+
+    Digite 'yes' para confirmar a conexão permanente
 
 ### No console
     sudo service jenkins restart
