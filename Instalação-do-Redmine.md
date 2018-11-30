@@ -15,17 +15,22 @@ http://www.redmine.org
 
     sudo yum -y install curl
 
-### O comando abaixo instala o Redmine
+### Preparação
 
-    curl -sS https://prodigasistemas.github.io/ti/scripts/install/redmine/linux.sh | sudo bash
+#### Baixe a receita de instalação
 
-## Testar a instalação
+    curl -sS https://prodigasistemas.github.io/ti/scripts/recipes/redmine/recipe.ti > recipe.ti
 
-    cd /opt/redmine
+#### Edite o arquivo recipe.ti
 
-    bundle exec rails server -e production -b [ip-do-servidor]
+- Mude as configurações de e-mail nas linhas: **redmine.email**
+- Mude as configurações do endereço da URL na linha: **redmine.nginx.domain**
 
-**no navegador, acessar: http://[ip-do-servidor]:3000/**
-    
-    login: admin
-    senha: admin
+#### Execute a instalação
+
+    curl -sS https://prodigasistemas.github.io/ti/scripts/menu/linux.sh | sudo bash
+
+### Testar a instalação
+
+- No navegador, acessar: http://[endereço-indicado-na-instalação]
+- Informe o login: **admin** e senha: **admin**
