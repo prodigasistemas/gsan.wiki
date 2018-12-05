@@ -21,9 +21,19 @@ http://www.sonarqube.org/
 
     sudo yum -y install curl
 
-### O comando abaixo instala o SonarQube
+### Preparação
 
-    curl -sS https://prodigasistemas.github.io/ti/scripts/install/sonar/linux.sh | sudo bash
+#### Baixe a receita de instalação
+
+    curl -sS https://prodigasistemas.github.io/ti/scripts/recipes/sonar/recipe.ti > recipe.ti
+
+#### Edite o arquivo recipe.ti
+
+- Mude as configurações do endereço da URL na linha: **redmine.nginx**
+
+#### Execute a instalação
+
+    curl -sS https://prodigasistemas.github.io/ti/scripts/menu/linux.sh | sudo bash
 
 ### Configurações de pós instalação
 
