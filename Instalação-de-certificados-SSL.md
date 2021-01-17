@@ -29,5 +29,5 @@
 
 ## Verificar se o site está seguro
 * https://www.ssllabs.com/ssltest
-* https://securityheaders.io
+* https://securityheaders.com
 * https://ssldecoder.org
