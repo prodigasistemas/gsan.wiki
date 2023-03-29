@@ -17,6 +17,7 @@ O GSAN é um software é livre e foi desenvolvido e disponibilizado pelo Minist�
 * [Mapeamento do Processo Faturar Grupo](https://github.com/prodigasistemas/gsan/wiki/Mapeamento-do-processo-FATURAR-GRUPO)
 * [Processo de Faturamento do Imóvel](https://github.com/prodigasistemas/gsan/wiki/Processo-de-faturamento-de-im%C3%B3vel)
 * [Validações do Recadastramento](https://github.com/prodigasistemas/gsan/wiki/Valida%C3%A7%C3%B5es-para-recadastramento)
+* [Resumo do Faturamento](https://github.com/prodigasistemas/gsan/wiki/Valida%C3%A7%C3%B5es-para-recadastramento)
 
 ## Instruções para montar o Ambiente de Desenvolvimento
 
