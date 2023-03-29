@@ -1,4 +1,4 @@
 
-## [Por origem de crédito](https://github.com/prodigasistemas/gsan/wiki/Resumo-do-Faturamento----Origem-de-Cr%C3%A9dito)
-## Por lançamento tipo
+## [Por origem de crédito](https://github.com/prodigasistemas/gsan/wiki/Resumo-Faturamento-Origem-Credito)
+## [Por lançamento tipo](https://github.com/prodigasistemas/gsan/wiki/Resumo-Faturamento-Lancamento-Tipo)
 ## Por código do lançamento
