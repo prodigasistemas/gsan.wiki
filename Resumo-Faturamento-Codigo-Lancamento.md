@@ -1,4 +1,4 @@
-##680
+## 680
 
 |Crédito Origem                                |Lancamento Tipo             |Item                                          |
 |----------------------------------------------|----------------------------|----------------------------------------------|
@@ -12,7 +12,7 @@
 |BOLSA_AGUA                                    |OUTROS_CREDITOS_CANCELADOS  |SUBSIDIO_AGUA_PARA                            |
 
 
-##2160
+## 2160
 
 |Crédito Origem       |Lancamento Tipo              |Item                          |
 |---------------------|-----------------------------|------------------------------|
@@ -20,7 +20,7 @@
 
 
 
-2200
+## 2200
 
 |Crédito Origem                                |Lancamento Tipo             |Item                                          |
 |----------------------------------------------|----------------------------|----------------------------------------------|
@@ -36,8 +36,16 @@
 
 
 
-3000
+## 3000
+
+|Crédito Origem                                |Lancamento Tipo             |Item                                          |
+|----------------------------------------------|----------------------------|----------------------------------------------|
+|DESCONTOS_CONCEDIDOS_NO_PARCELAMENTO       |OUTROS_CREDITOS_CANCELADOS_POR_REFATURAMENTO  |DESCONTOS_CONCEDIDOS_NO_PARCELAMENTO            |
+|CONTAS_PAGAS_EM_DUPLICIDADE_EXCESSO        |OUTROS_CREDITOS_CANCELADOS_POR_REFATURAMENTO  |CONTAS_PAGA_EM_DUPLICIDADE_EXCESSO          |
+|DESCONTOS_CONDICIONAIS                     |OUTROS_CREDITOS_CANCELADOS_POR_REFATURAMENTO  |DESCONTOS_CONDICIONAIS                        |
+|diferença contas retificadas               |OUTROS_CREDITOS_CANCELADOS_POR_REFATURAMENTO  |AJUSTES_PARA_ZERAR_CONTA                      |
+|DESCONTOS_CONCEDIDOS_PARCELAMENTO_FAIXA_CONTA |OUTROS_CREDITOS_CANCELADOS_POR_REFATURAMENTO  |DESCONTOS_CONCEDIDOS_PARCELAMENTO_FAIXA_CONTA |
 
 
 
-3100
+## 3100
