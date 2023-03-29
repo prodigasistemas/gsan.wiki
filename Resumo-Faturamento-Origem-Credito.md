@@ -1,6 +1,6 @@
  [ ID ]. [ DESCRIÇÃO ] 
 
-2. [[DEVOLUCAO_TARIFA_AGUA | https://github.com/prodigasistemas/gsan/wiki/Resumo-do-Faturamento----Origem-de-Cr%C3%A9dito]] 
+2. [[DEVOLUCAO_TARIFA_AGUA | https://github.com/prodigasistemas/gsan/wiki/Resumo-Faturamento-Origem-Credito#DEVOLUCAO_TARIFA_AGUA]] 
 3. DEVOLUCAO_TARIFA_ESGOTO 
 4. SERVICOS_INDIRETOS_PAGOS_INDEVIDAMENTE 
 5. DEVOLUCAO_JUROS_PARCELAMENTO 
