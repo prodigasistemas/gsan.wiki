@@ -113,9 +113,7 @@ Id: 16
 ## BOLSA_AGUA
 Id: 17
 
-###Lançamento Tipo:###
-
-|                                               |Item                      |Cód             |
+|Lançamento Tipo.                               |Item                      |Cód             |
 |-----------------------------------------------|--------------------------|----------------|
 |DEVOLUCAO__VALORES_EM_CONTA.                   |SUBSIDIO_AGUA_PARA        |2160            |
 |OUTROS_CREDITOS_CANCELADOS_POR_REFATURAMENTO   |SUBSIDIO_AGUA_PARA        |3000            |
