@@ -1,6 +1,4 @@
-# Resumo do faturamento
 
-
-## Por Origem de Crédito
-## Por Lançamento tipo
-## Por códico do lançamento
+## Por origem de crédito
+## Por lançamento tipo
+## Por código do lançamento
